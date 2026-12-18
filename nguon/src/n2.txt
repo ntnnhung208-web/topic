@@ -1,0 +1,637 @@
+# 4|Routines|Thói quen hằng ngày|⏰🌅🌙🚇
+> Hỏi và nói giờ làm từng việc; Nói cách giờ kém, giờ hơn; Kể việc hay làm buổi tối
+= Việc trong ngày
+get up|v|⏰|thức dậy|Nối âm: “ge-tup”.
+have breakfast|v|🥣|ăn sáng|ea trong breakfast đọc là e.
+go to work|v|🚇|đi làm|Không nói go to the work.
+go to bed|v|🛏️|đi ngủ|Khác fall asleep: ngủ thiếp đi.
+? What time do you [việc]?|I [việc] at [giờ].
+What time do you [get up]?|Bạn dậy lúc mấy giờ?|I [get up] at [six].|Tôi dậy lúc sáu giờ.
+What time do you [have breakfast]?|Bạn ăn sáng lúc mấy giờ?|I [have breakfast] at [seven].|Tôi ăn sáng lúc bảy giờ.
+What time do you [go to work]?|Bạn đi làm lúc mấy giờ?|I [go to work] at [eight].|Tôi đi làm lúc tám giờ.
+What time do you [go to bed]?|Bạn đi ngủ lúc mấy giờ?|I [go to bed] at [eleven].|Tôi đi ngủ lúc mười một giờ.
+@ Người dậy sớm
+A|What time do you get up?|Bạn dậy lúc mấy giờ?
+B|I get up at five.|Tôi dậy lúc năm giờ.
+A|Five? What time do you go to bed?|Năm giờ? Bạn đi ngủ lúc mấy giờ?
+B|I go to bed at ten.|Tôi đi ngủ lúc mười giờ.
+= Cách nói giờ
+ten after|phr|🔟|hơn 10 phút|after: hơn. Người Anh nói past.
+a quarter after|phr|🕒|hơn 15 phút|quarter là một phần tư giờ.
+half past|phr|🕡|rưỡi|half: chữ l câm.
+a quarter to|phr|🕘|kém 15 phút|to: kém, nói giờ sắp tới.
+? Is it [giờ] yet?|Yes. It's [cách nói giờ] [giờ].|Thứ tự: phút trước, giờ sau.
+Is it [six] yet?|Sáu giờ chưa?|Yes. It's [ten after] [six].|Rồi. Sáu giờ mười.
+Is it [seven] yet?|Bảy giờ chưa?|Yes. It's [a quarter after] [seven].|Rồi. Bảy giờ mười lăm.
+Is it [eight] yet?|Tám giờ chưa?|Yes. It's [half past] [eight].|Rồi. Tám giờ rưỡi.
+Is it [nine] yet?|Chín giờ chưa?|Yes. It's [a quarter to] [ten].|Rồi. Mười giờ kém mười lăm.
+@ Sắp muộn
+A|Is it eight yet?|Tám giờ chưa?
+B|Yes. It's ten after eight.|Rồi. Tám giờ mười.
+A|Oh no! I go to work at eight.|Ôi không! Tôi đi làm lúc tám giờ mà.
+B|Hurry up!|Nhanh lên!
+= Việc buổi tối
+watch TV|v|📺|xem ti vi|watch TV, không có the.
+play video games|v|🎮|chơi điện tử|game đọc có âm m cuối.
+text my friends|v|💬|nhắn tin cho bạn|text: nhắn tin, không có to.
+read the news|v|📰|đọc tin tức|news có s nhưng là số ít.
+? What do you do at night?|I usually [việc].|usually: thường, đứng trước động từ.
+What do you do at night?|Buổi tối bạn làm gì?|I usually [watch TV].|Tôi thường xem ti vi.
+What do you do at night?|Buổi tối bạn làm gì?|I usually [play video games].|Tôi thường chơi điện tử.
+What do you do at night?|Buổi tối bạn làm gì?|I usually [text my friends].|Tôi thường nhắn tin cho bạn.
+What do you do at night?|Buổi tối bạn làm gì?|I usually [read the news].|Tôi thường đọc tin tức.
+@ Cú đêm
+A|What do you do at night?|Buổi tối bạn làm gì?
+B|I usually play video games.|Tôi thường chơi điện tử.
+A|What time do you go to bed?|Bạn đi ngủ lúc mấy giờ?
+B|I go to bed at two.|Tôi đi ngủ lúc hai giờ.
+-- Nói về giờ giấc
+noon|12 giờ trưa
+midnight|12 giờ đêm
+twenty to two|2 giờ kém 20
+Do you have the time?|Mấy giờ rồi?
+-- Ngủ và thức
+fall asleep|ngủ thiếp đi
+stay up late|thức khuya
+a morning person|người hợp buổi sáng
+a night person|người hợp buổi tối
+night shift|ca đêm
+it depends|còn tùy
+-- Từ trong bài nghe
+cereal|ngũ cốc ăn sáng
+newspaper|báo giấy
+subway|tàu điện ngầm
+chat|trò chuyện
+hang out|đi chơi, tụ tập
+New Year|năm mới
+@@ Hai người bạn cùng phòng
+A|What time do you get up?|Bạn dậy lúc mấy giờ?
+B|I get up at ten.|Tôi dậy lúc mười giờ.
+A|Ten? What do you do at night?|Mười giờ? Buổi tối bạn làm gì?
+B|I usually watch TV. I go to bed at two.|Tôi thường xem ti vi. Tôi đi ngủ lúc hai giờ.
+A|I go to bed at ten. Is it ten yet?|Tôi đi ngủ lúc mười giờ. Mười giờ chưa?
+B|Yes. It's a quarter after ten. Good night!|Rồi. Mười giờ mười lăm. Ngủ ngon!
+
+# 5|Dates|Ngày tháng|📅🎂✈️🎄
+> Hỏi và nói ngày của sự kiện; Nói ngày đi, ngày đến; Hẹn lịch với người khác
+= Các sự kiện
+birthday|n|🎂|sinh nhật|Nhấn BIRTH, có âm th giữa từ.
+party|n|🎉|bữa tiệc|Nhấn PAR.
+exam|n|✍️|kỳ thi|Nhấn âm hai: e-XAM.
+wedding|n|💒|đám cưới|Nhấn WED.
+? When is your [sự kiện]?|My [sự kiện] is on [tháng + số thứ tự].|Ngày cụ thể luôn dùng on.
+When is your [birthday]?|Sinh nhật bạn ngày nào?|My [birthday] is on [May first].|Sinh nhật tôi ngày 1 tháng 5.
+When is your [party]?|Bữa tiệc của bạn ngày nào?|My [party] is on [June second].|Bữa tiệc của tôi ngày 2 tháng 6.
+When is your [exam]?|Kỳ thi của bạn ngày nào?|My [exam] is on [July third].|Kỳ thi của tôi ngày 3 tháng 7.
+When is your [wedding]?|Đám cưới của bạn ngày nào?|My [wedding] is on [August fifth].|Đám cưới của tôi ngày 5 tháng 8.
+@ Sinh nhật bạn
+A|When is your birthday?|Sinh nhật bạn ngày nào?
+B|My birthday is on June third.|Sinh nhật tôi ngày 3 tháng 6.
+A|That's soon! When is your party?|Sắp rồi! Bữa tiệc của bạn ngày nào?
+B|My party is on June fifth. Please come!|Bữa tiệc của tôi ngày 5 tháng 6. Bạn đến nhé!
+= Một chuyến đi
+leave|v|🛫|khởi hành, rời đi|Âm i dài. Ngắn lại sẽ thành live.
+arrive|v|🛬|đến nơi|Nhấn âm hai: a-RRIVE.
+check in|v|🏨|nhận phòng|check in: nhận, check out: trả.
+come back|v|🏠|trở về|come, came.
+? When do you [động từ]?|I [động từ] on the [số thứ tự].
+When do you [leave]?|Khi nào bạn khởi hành?|I [leave] on the [tenth].|Tôi khởi hành ngày mười.
+When do you [arrive]?|Khi nào bạn đến nơi?|I [arrive] on the [eleventh].|Tôi đến nơi ngày mười một.
+When do you [check in]?|Khi nào bạn nhận phòng?|I [check in] on the [twelfth].|Tôi nhận phòng ngày mười hai.
+When do you [come back]?|Khi nào bạn về?|I [come back] on the [twentieth].|Tôi về ngày hai mươi.
+@ Đi Đà Nẵng
+A|When do you leave?|Khi nào bạn khởi hành?
+B|I leave on the fifth.|Tôi khởi hành ngày năm.
+A|When do you come back?|Khi nào bạn về?
+B|I come back on the fifteenth.|Tôi về ngày mười lăm.
+= Đặt lịch
+meet|v|🤝|gặp|meet, met.
+study|v|📖|học bài|study, studied.
+have lunch|v|🍜|ăn trưa|have breakfast, lunch, dinner.
+see a movie|v|🎬|xem phim|Ở rạp dùng see.
+? Are you free to [việc] on [thứ]?|Sure. Let's [việc] on [thứ].|free ở đây là rảnh, không phải miễn phí.
+Are you free to [meet] on [Monday]?|Thứ Hai bạn rảnh gặp nhau không?|Sure. Let's [meet] on [Monday].|Được. Thứ Hai gặp nhau nhé.
+Are you free to [study] on [Tuesday]?|Thứ Ba bạn rảnh học bài không?|Sure. Let's [study] on [Tuesday].|Được. Thứ Ba học bài nhé.
+Are you free to [have lunch] on [Friday]?|Thứ Sáu bạn rảnh ăn trưa không?|Sure. Let's [have lunch] on [Friday].|Được. Thứ Sáu ăn trưa nhé.
+Are you free to [see a movie] on [Sunday]?|Chủ nhật bạn rảnh xem phim không?|Sure. Let's [see a movie] on [Sunday].|Được. Chủ nhật xem phim nhé.
+@ Hẹn ăn trưa
+A|Are you free to have lunch on Monday?|Thứ Hai bạn rảnh ăn trưa không?
+B|Sorry, I'm busy on Monday.|Xin lỗi, thứ Hai tôi bận.
+A|Are you free to have lunch on Friday?|Thứ Sáu bạn rảnh ăn trưa không?
+B|Sure. Let's have lunch on Friday.|Được. Thứ Sáu ăn trưa nhé.
+-- Số thứ tự
+first|thứ nhất
+second|thứ hai
+third|thứ ba
+fourth|thứ tư
+fifth|thứ năm
+sixth|thứ sáu
+tenth|thứ mười
+thirteenth|thứ mười ba
+fourteenth|thứ mười bốn
+sixteenth|thứ mười sáu
+thirty-first|thứ ba mươi mốt
+-- Lịch hẹn và vé
+appointment|cuộc hẹn
+dental|thuộc về răng
+book a flight|đặt vé máy bay
+confirm|xác nhận
+leave from|khởi hành từ
+Let me know.|Cho tôi biết nhé.
+-- Mốc thời gian
+vacation|kỳ nghỉ
+this month|tháng này
+next month|tháng sau
+in two months|hai tháng nữa
+family party|tiệc gia đình
+@@ Lên lịch gặp nhau
+A|When is your exam?|Kỳ thi của bạn ngày nào?
+B|My exam is on June tenth.|Kỳ thi của tôi ngày 10 tháng 6.
+A|Are you free to study on Sunday?|Chủ nhật bạn rảnh học bài không?
+B|Sure. Let's study on Sunday. When do you leave for your vacation?|Được. Chủ nhật học bài nhé. Khi nào bạn đi nghỉ?
+A|I leave on the fifteenth.|Tôi đi ngày mười lăm.
+B|Great. Let's see a movie on the twelfth!|Tuyệt. Ngày mười hai đi xem phim nhé!
+
+# 6|Jobs|Nghề nghiệp|👩‍🍳👨‍⚕️👷‍♀️🚕
+> Hỏi và nói nghề nghiệp; Hỏi nơi làm việc; Nhận xét công việc
+= Nghề nghiệp
+nurse|n|👩‍⚕️|y tá|Cong lưỡi âm r.
+chef|n|👨‍🍳|đầu bếp|ch đọc là “sh”.
+taxi driver|n|🚕|tài xế taxi|Nhấn TA.
+receptionist|n|🛎️|lễ tân|Nhấn CEP: re-CEP-tion-ist.
+? What does she do?|She's a [nghề].|What does she do? là hỏi nghề, không phải hỏi đang làm gì.
+What does she do?|Cô ấy làm nghề gì?|She's a [nurse].|Cô ấy là y tá.
+What does she do?|Cô ấy làm nghề gì?|She's a [chef].|Cô ấy là đầu bếp.
+What does she do?|Cô ấy làm nghề gì?|She's a [taxi driver].|Cô ấy là tài xế taxi.
+What does she do?|Cô ấy làm nghề gì?|She's a [receptionist].|Cô ấy là lễ tân.
+@ Chị gái bạn
+A|Is this your sister? What does she do?|Đây là chị gái bạn à? Chị ấy làm nghề gì?
+B|She's a nurse.|Chị ấy là y tá.
+A|And your mother? What does she do?|Còn mẹ bạn? Bác làm nghề gì?
+B|She's a chef.|Mẹ tôi là đầu bếp.
+= Nơi làm việc
+hospital|n|🏥|bệnh viện|Nhấn HOS.
+restaurant|n|🍽️|nhà hàng|Đọc “RES-trənt”.
+hotel|n|🏨|khách sạn|Nhấn âm hai: ho-TEL.
+bookstore|n|📚|hiệu sách|book + store.
+? Do you still work at the [nơi]?|Yes. I still work at the [nơi].|still: vẫn còn, đứng trước động từ.
+Do you still work at the [hospital]?|Bạn vẫn làm ở bệnh viện chứ?|Yes. I still work at the [hospital].|Vâng. Tôi vẫn làm ở bệnh viện.
+Do you still work at the [restaurant]?|Bạn vẫn làm ở nhà hàng chứ?|Yes. I still work at the [restaurant].|Vâng. Tôi vẫn làm ở nhà hàng.
+Do you still work at the [hotel]?|Bạn vẫn làm ở khách sạn chứ?|Yes. I still work at the [hotel].|Vâng. Tôi vẫn làm ở khách sạn.
+Do you still work at the [bookstore]?|Bạn vẫn làm ở hiệu sách chứ?|Yes. I still work at the [bookstore].|Vâng. Tôi vẫn làm ở hiệu sách.
+@ Gặp lại đồng nghiệp cũ
+A|Do you still work at the hotel?|Bạn vẫn làm ở khách sạn chứ?
+B|Yes. I still work at the hotel. And you?|Vâng. Tôi vẫn làm ở khách sạn. Còn bạn?
+A|I work at a restaurant now.|Giờ tôi làm ở nhà hàng.
+B|That's great!|Hay quá!
+= Nhận xét công việc
+easy|adj|👌|dễ|Âm s đọc /z/.
+tiring|adj|🥱|gây mệt|Việc thì tiring, người thì tired.
+interesting|adj|🤩|thú vị|Việc thì interesting, người thì interested.
+well-paid|adj|💰|lương cao|Trái nghĩa: low-paid.
+? Is your job [tính từ]?|Yes, it's really [tính từ].
+Is your job [easy]?|Công việc của bạn có dễ không?|Yes, it's really [easy].|Có, dễ lắm.
+Is your job [tiring]?|Công việc của bạn có mệt không?|Yes, it's really [tiring].|Có, mệt lắm.
+Is your job [interesting]?|Công việc của bạn có thú vị không?|Yes, it's really [interesting].|Có, thú vị lắm.
+Is your job [well-paid]?|Công việc của bạn lương có cao không?|Yes, it's really [well-paid].|Có, lương rất cao.
+@ Hỏi về việc mới
+A|Is your job interesting?|Công việc của bạn có thú vị không?
+B|Yes, it's really interesting.|Có, thú vị lắm.
+A|Is it well-paid?|Lương có cao không?
+B|No, but I love it.|Không, nhưng tôi rất thích.
+-- Nghề khác
+actor|diễn viên
+musician|nhạc công
+doctor|bác sĩ
+lawyer|luật sư
+architect|kiến trúc sư
+electrician|thợ điện
+salesperson|nhân viên bán hàng
+office worker|nhân viên văn phòng
+businessperson|người kinh doanh
+police officer|cảnh sát
+flight attendant|tiếp viên hàng không
+construction worker|công nhân xây dựng
+-- Điều kiện làm việc
+boss|sếp
+uniform|đồng phục
+tips|tiền boa
+long hours|làm nhiều giờ
+outside|ngoài trời
+distance|quãng đường
+be on your feet|phải đứng suốt
+be sick of something|chán ngấy điều gì
+-- Tìm việc, đổi việc
+graduate|tốt nghiệp
+find a job|tìm được việc
+my first week|tuần đầu của tôi
+not anymore|không còn nữa
+just started|vừa mới bắt đầu
+perfect|hoàn hảo
+@@ Ngày họp lớp
+A|Hi, Minh! Do you still work at the hospital?|Chào Minh! Bạn vẫn làm ở bệnh viện chứ?
+B|Yes. I still work at the hospital.|Vâng. Tôi vẫn làm ở bệnh viện.
+A|Is your job tiring?|Công việc của bạn có mệt không?
+B|Yes, it's really tiring. How's your sister? What does she do?|Có, mệt lắm. Chị bạn thế nào? Chị ấy làm nghề gì?
+A|She's a chef.|Chị ấy là đầu bếp.
+B|Wow, that's a great job!|Ôi, nghề hay quá!
+
+# 7|Favorites|Điều yêu thích|⭐🎬🎵🌐
+> Hỏi người mình hâm mộ; Hỏi thứ mình thích nhất; Nêu lý do bằng because
+= Người yêu thích: Who
+actor|n|🎭|diễn viên|Nhấn AC.
+singer|n|🎤|ca sĩ|ng đọc /ŋ/, không thêm âm g.
+athlete|n|🏃|vận động viên|Chỉ hai âm: ATH-lete.
+writer|n|✍️|nhà văn|Chữ w câm.
+? Who's your favorite [người]?|My favorite [người] is [tên].|Không nói most favorite.
+Who's your favorite [actor]?|Diễn viên bạn thích nhất là ai?|My favorite [actor] is [Tom Hanks].|Diễn viên tôi thích nhất là Tom Hanks.
+Who's your favorite [singer]?|Ca sĩ bạn thích nhất là ai?|My favorite [singer] is [Adele].|Ca sĩ tôi thích nhất là Adele.
+Who's your favorite [athlete]?|Vận động viên bạn thích nhất là ai?|My favorite [athlete] is [Messi].|Vận động viên tôi thích nhất là Messi.
+Who's your favorite [writer]?|Nhà văn bạn thích nhất là ai?|My favorite [writer] is [Nam Cao].|Nhà văn tôi thích nhất là Nam Cao.
+@ Nghe nhạc
+A|Who's your favorite singer?|Ca sĩ bạn thích nhất là ai?
+B|My favorite singer is Adele.|Ca sĩ tôi thích nhất là Adele.
+A|Me too! Who's your favorite actor?|Tôi cũng vậy! Diễn viên bạn thích nhất là ai?
+B|My favorite actor is Tom Hanks.|Diễn viên tôi thích nhất là Tom Hanks.
+= Thứ yêu thích: What
+movie|n|🎬|phim|Người Anh nói film.
+TV show|n|📺|chương trình truyền hình|Nói xem: watch a TV show.
+website|n|🌐|trang web|web + site, nhấn WEB.
+restaurant|n|🍽️|nhà hàng|Đọc “RES-trənt”.
+? What's your favorite [thứ]?|This is my favorite [thứ].
+What's your favorite [movie]?|Phim bạn thích nhất là gì?|This is my favorite [movie].|Đây là phim tôi thích nhất.
+What's your favorite [TV show]?|Chương trình bạn thích nhất là gì?|This is my favorite [TV show].|Đây là chương trình tôi thích nhất.
+What's your favorite [website]?|Trang web bạn thích nhất là gì?|This is my favorite [website].|Đây là trang web tôi thích nhất.
+What's your favorite [restaurant]?|Nhà hàng bạn thích nhất là gì?|This is my favorite [restaurant].|Đây là nhà hàng tôi thích nhất.
+@ Tối thứ Bảy
+A|What's your favorite TV show?|Chương trình bạn thích nhất là gì?
+B|Look! This is my favorite TV show.|Nhìn này! Đây là chương trình tôi thích nhất.
+A|Oh, it's starting now!|Ồ, đang bắt đầu kìa!
+B|Sit down. Let's watch it.|Ngồi đi. Cùng xem nào.
+= Lý do: because
+funny|adj|😂|hài hước|fun: vui. funny: gây cười.
+popular|adj|🔥|được ưa chuộng|Nhấn POP.
+exciting|adj|🤩|hấp dẫn|Chữ c câm: ek-SIGH-ting.
+awesome|adj|👏|tuyệt vời|Đọc “AW-səm”, thân mật.
+? Why do you like it?|Because it's [tính từ].
+Why do you like it?|Sao bạn thích nó?|Because it's [funny].|Vì nó hài hước.
+Why do you like it?|Sao bạn thích nó?|Because it's [popular].|Vì nó được ưa chuộng.
+Why do you like it?|Sao bạn thích nó?|Because it's [exciting].|Vì nó hấp dẫn.
+Why do you like it?|Sao bạn thích nó?|Because it's [awesome].|Vì nó tuyệt vời.
+@ Phim hay
+A|This is my favorite movie.|Đây là phim tôi thích nhất.
+B|Why do you like it?|Sao bạn thích nó?
+A|Because it's exciting.|Vì nó hấp dẫn.
+B|I like it, too. It's funny.|Tôi cũng thích. Nó hài hước.
+-- Nơi và thứ yêu thích khác
+store|cửa hàng
+mall|trung tâm thương mại
+radio station|đài phát thanh
+sports team|đội thể thao
+video game|trò chơi điện tử
+talk show|chương trình trò chuyện
+selection|nhiều đồ để chọn
+-- Khen và phản ứng
+incredible|khó tin, cực hay
+beautiful voice|giọng hay
+You're kidding!|Bạn đùa à!
+Good luck!|Chúc may mắn!
+-- Cụm trong bài nghe
+score a goal|ghi bàn
+the finals|trận chung kết
+professional career|sự nghiệp chuyên nghiệp
+take a break|nghỉ giải lao
+sneak out|lẻn ra ngoài
+gossip|chuyện phiếm
+stay in touch|giữ liên lạc
+post a video|đăng video
+@@ Làm quen qua sở thích
+A|What's your favorite movie?|Phim bạn thích nhất là gì?
+B|My favorite movie is Toy Story.|Phim tôi thích nhất là Toy Story.
+A|Why do you like it?|Sao bạn thích nó?
+B|Because it's funny. Who's your favorite actor?|Vì nó hài hước. Diễn viên bạn thích nhất là ai?
+A|My favorite actor is Tom Hanks.|Diễn viên tôi thích nhất là Tom Hanks.
+B|You're kidding! He's in Toy Story!|Đùa à! Anh ấy đóng trong Toy Story đấy!
+
+# 9|Locations|Vị trí đồ vật|🛋️🛏️🪴🪟
+> Hỏi đồ ở đâu với is; Hỏi đồ số nhiều với are; Hỏi nên kê đồ ở đâu
+= Giới từ vị trí
+on|phr|⬆️|ở trên|Chạm vào mặt đồ vật.
+under|phr|⬇️|ở dưới|Nhấn UN.
+next to|phr|↔️|bên cạnh|Âm t cuối của next gần như câm.
+behind|phr|🫣|phía sau|Nhấn âm hai: be-HIND.
+? Where's my [đồ]?|It's [giới từ] the [đồ nội thất].|Một món: Where's … và It's …
+Where's my [phone]?|Điện thoại của tôi đâu?|It's [on] the [table].|Nó ở trên bàn.
+Where's my [bag]?|Túi của tôi đâu?|It's [under] the [chair].|Nó ở dưới ghế.
+Where's my [book]?|Sách của tôi đâu?|It's [next to] the [lamp].|Nó ở cạnh cái đèn.
+Where's my [umbrella]?|Ô của tôi đâu?|It's [behind] the [door].|Nó ở sau cửa.
+@ Sắp đi làm
+A|Where's my bag?|Túi của tôi đâu?
+B|It's under the table.|Nó ở dưới bàn.
+A|Thanks. Where's my phone?|Cảm ơn. Điện thoại của tôi đâu?
+B|It's next to the computer.|Nó ở cạnh máy tính.
+= Đồ hay tìm: số nhiều
+keys|n|🔑|chìa khóa|s cuối đọc /z/.
+glasses|n|👓|kính mắt|Một chiếc kính cũng dùng số nhiều.
+shoes|n|👞|giày|s cuối đọc /z/.
+batteries|n|🔋|pin|Số ít: battery.
+? Where are my [đồ]?|Your [đồ] are in the [nơi cất].|Nhiều món hoặc một đôi: dùng are.
+Where are my [keys]?|Chìa khóa của tôi đâu?|Your [keys] are in the [drawer].|Chìa khóa của bạn ở trong ngăn kéo.
+Where are my [glasses]?|Kính của tôi đâu?|Your [glasses] are in the [case].|Kính của bạn ở trong hộp kính.
+Where are my [shoes]?|Giày của tôi đâu?|Your [shoes] are in the [closet].|Giày của bạn ở trong tủ.
+Where are my [batteries]?|Pin của tôi đâu?|Your [batteries] are in the [box].|Pin của bạn ở trong hộp.
+@ Tìm kính
+A|Where are my glasses?|Kính của tôi đâu?
+B|Your glasses are in the drawer.|Kính của bạn ở trong ngăn kéo.
+A|No, they aren't there.|Không, không có ở đó.
+B|Look! They're on your head.|Nhìn kìa! Kính ở trên đầu bạn.
+= Kê đồ trong phòng
+sofa|n|🛋️|ghế sofa|Nhấn SO.
+bookcase|n|📚|tủ sách|bookcase là cả tủ, bookshelf là kệ.
+plant|n|🪴|chậu cây|Đủ cụm pl và nt.
+TV|n|📺|ti vi|Nhấn chữ sau: tee-VEE.
+? Where should I put the [đồ]?|Put the [đồ] [vị trí], please.
+Where should I put the [sofa]?|Tôi nên đặt ghế sofa ở đâu?|Put the [sofa] [against the wall], please.|Đặt ghế sofa sát tường giúp nhé.
+Where should I put the [bookcase]?|Tôi nên đặt tủ sách ở đâu?|Put the [bookcase] [in the corner], please.|Đặt tủ sách ở góc giúp nhé.
+Where should I put the [plant]?|Tôi nên đặt chậu cây ở đâu?|Put the [plant] [by the window], please.|Đặt chậu cây cạnh cửa sổ giúp nhé.
+Where should I put the [TV]?|Tôi nên đặt ti vi ở đâu?|Put the [TV] [across from the sofa], please.|Đặt ti vi đối diện ghế sofa giúp nhé.
+@ Chuyển nhà
+A|Where should I put the bookcase?|Tôi nên đặt tủ sách ở đâu?
+B|Put the bookcase against the wall, please.|Đặt tủ sách sát tường giúp nhé.
+A|Where should I put the plant?|Tôi nên đặt chậu cây ở đâu?
+B|Put the plant in the corner, please.|Đặt chậu cây ở góc giúp nhé.
+-- Cụm chỉ vị trí
+on top of|trên nóc
+between|ở giữa (hai thứ)
+across from|đối diện
+in the corner|ở trong góc
+against the wall|sát tường
+on the right|ở bên phải
+on the left|ở bên trái
+bottom|phần dưới cùng
+-- Đồ nội thất
+bed|giường
+bedside table|tủ đầu giường
+coffee table|bàn trà
+dinner table|bàn ăn
+drawer|ngăn kéo
+bookshelf|kệ sách
+plant stand|kệ để cây
+magazine rack|giá để tạp chí
+window|cửa sổ
+doorknob|tay nắm cửa
+-- Đồ nhỏ
+remote control|điều khiển từ xa
+cushions|gối tựa
+tennis racket|vợt tennis
+dictionary|từ điển
+belt|thắt lưng
+case|hộp đựng
+hook|cái móc
+-- Động từ, tính từ
+hang|treo
+remind|nhắc nhở
+empty|trống rỗng
+@@ Dọn phòng
+A|Where should I put the sofa?|Tôi nên đặt ghế sofa ở đâu?
+B|Put the sofa by the window, please.|Đặt ghế sofa cạnh cửa sổ giúp nhé.
+A|Okay. Where are my keys?|Được. Chìa khóa của tôi đâu?
+B|Your keys are in the drawer.|Chìa khóa của bạn ở trong ngăn kéo.
+A|And where's my phone?|Còn điện thoại của tôi đâu?
+B|It's under the sofa!|Nó ở dưới ghế sofa!
+
+# 10|The Family|Gia đình|👨👵👧🏡
+> Hỏi nhà có mấy người; So sánh tuổi trong nhà; Nói ai giống ai
+= Đếm người thân
+brothers|n|👦|anh em trai|th rung, s cuối đọc /z/.
+sisters|n|👧|chị em gái|Nhấn SIS.
+cousins|n|👭|anh chị em họ|Đọc “CƠ-znz”.
+children|n|👶|con cái|Số ít: child.
+? How many [người thân] do you have?|I have [số] [người thân].
+How many [brothers] do you have?|Bạn có mấy anh em trai?|I have [two] [brothers].|Tôi có hai anh em trai.
+How many [sisters] do you have?|Bạn có mấy chị em gái?|I have [three] [sisters].|Tôi có ba chị em gái.
+How many [cousins] do you have?|Bạn có mấy anh chị em họ?|I have [ten] [cousins].|Tôi có mười anh chị em họ.
+How many [children] do you have?|Bạn có mấy người con?|I have [two] [children].|Tôi có hai con.
+@ Nhà đông người
+A|How many brothers do you have?|Bạn có mấy anh em trai?
+B|I have three brothers.|Tôi có ba anh em trai.
+A|Wow! How many sisters do you have?|Ôi! Bạn có mấy chị em gái?
+B|I have two sisters.|Tôi có hai chị em gái.
+= Họ hàng: ai lớn tuổi hơn
+aunt|n|👩|cô, dì, bác gái|Mỹ đọc giống ant.
+uncle|n|👨|chú, cậu, bác trai|Đọc “ÂNG-kl”.
+cousin|n|👭|anh chị em họ|Dùng cho cả nam và nữ.
+husband|n|🤵|chồng|Nhấn HUS. Vợ là wife.
+? Is your [họ hàng] older than you?|Yes. My [họ hàng] is older than me.|So sánh: tính từ + er + than.
+Is your [aunt] older than you?|Dì bạn lớn tuổi hơn bạn à?|Yes. My [aunt] is older than me.|Có. Dì tôi lớn tuổi hơn tôi.
+Is your [uncle] older than you?|Chú bạn lớn tuổi hơn bạn à?|Yes. My [uncle] is older than me.|Có. Chú tôi lớn tuổi hơn tôi.
+Is your [cousin] older than you?|Anh họ bạn lớn tuổi hơn bạn à?|Yes. My [cousin] is older than me.|Có. Anh họ tôi lớn tuổi hơn tôi.
+Is your [husband] older than you?|Chồng bạn lớn tuổi hơn bạn à?|Yes. My [husband] is older than me.|Có. Chồng tôi lớn tuổi hơn tôi.
+@ Dì trẻ
+A|Is that your sister?|Kia là chị bạn à?
+B|No, that's my aunt.|Không, dì tôi đấy.
+A|Your aunt? Is your aunt older than you?|Dì bạn á? Dì bạn lớn tuổi hơn bạn à?
+B|No. My aunt is younger than me!|Không. Dì tôi nhỏ tuổi hơn tôi!
+= Giống ai
+mother|n|👩|mẹ|th rung /ð/.
+father|n|👨|bố|th rung /ð/.
+grandmother|n|👵|bà|Nói thân mật: grandma.
+grandfather|n|👴|ông|Nói thân mật: grandpa.
+? Do you look like your [người thân]?|Yes. I look like my [người thân].|look like: giống về ngoại hình.
+Do you look like your [mother]?|Bạn có giống mẹ không?|Yes. I look like my [mother].|Có. Tôi giống mẹ.
+Do you look like your [father]?|Bạn có giống bố không?|Yes. I look like my [father].|Có. Tôi giống bố.
+Do you look like your [grandmother]?|Bạn có giống bà không?|Yes. I look like my [grandmother].|Có. Tôi giống bà.
+Do you look like your [grandfather]?|Bạn có giống ông không?|Yes. I look like my [grandfather].|Có. Tôi giống ông.
+@ Xem ảnh cũ
+A|Do you look like your mother?|Bạn có giống mẹ không?
+B|No. I look like my grandmother.|Không. Tôi giống bà.
+A|Is this your grandmother?|Đây là bà của bạn à?
+B|Yes. She's twenty in this photo.|Ừ. Trong ảnh này bà hai mươi tuổi.
+-- Người thân khác
+niece|cháu gái
+nephew|cháu trai
+grandparents|ông bà
+great-grandfather|cụ ông
+mother-in-law|mẹ vợ, mẹ chồng
+twins|cặp song sinh
+only child|con một
+the oldest|lớn tuổi nhất
+the youngest|nhỏ tuổi nhất
+-- Sở thích của người nhà
+be really into something|rất mê điều gì
+bird watching|ngắm chim
+parrot|con vẹt
+cage|cái lồng
+library|thư viện
+software|phần mềm
+free time|thời gian rảnh
+countryside|vùng quê
+-- Cụm trong bài nghe
+look young for sixty|trông trẻ so với tuổi 60
+boss someone around|sai khiến ai
+wish|ước
+wild|nghịch ngợm
+@@ Ảnh gia đình
+A|Is this your family? How many sisters do you have?|Đây là gia đình bạn à? Bạn có mấy chị em gái?
+B|I have one sister. She's on the left.|Tôi có một em gái. Em ấy ở bên trái.
+A|Is your sister older than you?|Em ấy lớn tuổi hơn bạn à?
+B|No. My sister is younger than me.|Không. Em gái tôi nhỏ tuổi hơn tôi.
+A|Do you look like your father?|Bạn có giống bố không?
+B|Yes. I look like my father.|Có. Tôi giống bố.
+
+# 11|Entertainment|Giải trí|🎬🍿💃🛼
+> Rủ bạn đi chơi; Hẹn thời gian; Từ chối lịch sự kèm lý do
+= Rủ đi chơi
+see a movie|v|🍿|xem phim ở rạp|Ở rạp dùng see, ở nhà dùng watch.
+eat out|v|🍜|đi ăn ngoài|Trái nghĩa: eat in.
+go dancing|v|💃|đi nhảy|go + V-ing cho hoạt động giải trí.
+go for coffee|v|☕|đi cà phê|go for a walk: đi dạo.
+? Do you want to [việc]?|Sure. Let's [việc]!|Sau want to và let's là động từ nguyên mẫu.
+Do you want to [see a movie]?|Bạn muốn đi xem phim không?|Sure. Let's [see a movie]!|Được. Đi xem phim thôi!
+Do you want to [eat out]?|Bạn muốn đi ăn ngoài không?|Sure. Let's [eat out]!|Được. Đi ăn ngoài thôi!
+Do you want to [go dancing]?|Bạn muốn đi nhảy không?|Sure. Let's [go dancing]!|Được. Đi nhảy thôi!
+Do you want to [go for coffee]?|Bạn muốn đi cà phê không?|Sure. Let's [go for coffee]!|Được. Đi cà phê thôi!
+@ Tan làm
+A|Do you want to eat out?|Bạn muốn đi ăn ngoài không?
+B|Sure. Let's eat out!|Được. Đi ăn ngoài thôi!
+A|Do you want to see a movie, too?|Bạn muốn xem phim luôn không?
+B|Sure. Let's see a movie!|Được. Đi xem phim luôn!
+= Thời gian hẹn
+tonight|adv|🌙|tối nay|Không có giới từ phía trước.
+tomorrow|adv|📅|ngày mai|Nhấn MOR: to-MOR-row.
+on Saturday|adv|🗓️|vào thứ Bảy|Thứ trong tuần dùng on.
+this afternoon|adv|🌤️|chiều nay|this không cần giới từ.
+? Can you come [thời gian]?|Yes, I can come [thời gian].
+Can you come [tonight]?|Tối nay bạn đến được không?|Yes, I can come [tonight].|Được, tối nay tôi đến được.
+Can you come [tomorrow]?|Ngày mai bạn đến được không?|Yes, I can come [tomorrow].|Được, ngày mai tôi đến được.
+Can you come [on Saturday]?|Thứ Bảy bạn đến được không?|Yes, I can come [on Saturday].|Được, thứ Bảy tôi đến được.
+Can you come [this afternoon]?|Chiều nay bạn đến được không?|Yes, I can come [this afternoon].|Được, chiều nay tôi đến được.
+@ Chọn ngày
+A|I'm having a party. Can you come tonight?|Tôi có tiệc. Tối nay bạn đến được không?
+B|No, I can't come tonight.|Không, tối nay tôi không đến được.
+A|Can you come on Saturday?|Thứ Bảy bạn đến được không?
+B|Yes, I can come on Saturday.|Được, thứ Bảy tôi đến được.
+= Lý do từ chối
+work|v|💼|làm việc|Cong lưỡi âm r.
+study|v|📖|học bài|Nhấn STU.
+see a doctor|v|👩‍⚕️|đi khám bác sĩ|see hoặc go to the doctor.
+help my mom|v|🤝|giúp mẹ|Người Anh nói mum.
+? Would you like to join us?|I'd love to, but I have to [việc].|Từ chối lịch sự: luôn kèm lý do.
+Would you like to join us?|Bạn đi cùng chúng tôi nhé?|I'd love to, but I have to [work].|Thích lắm, nhưng tôi phải làm việc.
+Would you like to join us?|Bạn đi cùng chúng tôi nhé?|I'd love to, but I have to [study].|Thích lắm, nhưng tôi phải học bài.
+Would you like to join us?|Bạn đi cùng chúng tôi nhé?|I'd love to, but I have to [see a doctor].|Thích lắm, nhưng tôi phải đi khám.
+Would you like to join us?|Bạn đi cùng chúng tôi nhé?|I'd love to, but I have to [help my mom].|Thích lắm, nhưng tôi phải giúp mẹ.
+@ Không đi được
+A|We're going for coffee. Would you like to join us?|Chúng tôi đi cà phê. Bạn đi cùng nhé?
+B|I'd love to, but I have to study.|Thích lắm, nhưng tôi phải học bài.
+A|Some other time, maybe.|Để khi khác nhé.
+B|Yes. Have fun!|Ừ. Đi chơi vui nhé!
+-- Hoạt động khác
+play computer games|chơi trò chơi máy tính
+exercise|tập thể dục
+go to the gym|đi phòng tập
+rollerblading|trượt patin
+go for a ride|đi dạo bằng xe
+-- Nhận lời và từ chối
+Sounds great.|Nghe hay đấy.
+Fine with me.|Tôi thì được.
+Some other time, maybe.|Để khi khác nhé.
+I'm free.|Tôi rảnh.
+-- Từ trong bài nghe
+park|công viên
+downtown|trung tâm thành phố
+action movie|phim hành động
+sand|cát
+appointment|cuộc hẹn
+@@ Kế hoạch thứ Bảy
+A|Do you want to see a movie?|Bạn muốn đi xem phim không?
+B|Sure. Let's see a movie!|Được. Đi xem phim thôi!
+A|Can you come tonight?|Tối nay bạn đi được không?
+B|I'd love to, but I have to work.|Thích lắm, nhưng tôi phải làm việc.
+A|Can you come on Saturday?|Thứ Bảy bạn đi được không?
+B|Yes, I can come on Saturday.|Được, thứ Bảy tôi đi được.
+~~ can và can't|can đọc lướt /kən/, can't nhấn mạnh /kænt/ rồi ngắt.
+I can come tonight.|nhấn come, tonight
+I can't come tonight.|nhấn cả can't và come
+Can you come tomorrow?|can đọc lướt
+
+# 12|Prices|Giá cả|💵🏷️💻👟
+> Hỏi giá một món; Hỏi giá đồ số nhiều; So sánh giá hai nơi
+= Giá một món: is
+laptop|n|💻|máy tính xách tay|Nhấn LAP.
+camera|n|📷|máy ảnh|Đọc “CAM-rə”.
+watch|n|⌚|đồng hồ đeo tay|Âm ch cuối phải nghe thấy.
+magazine|n|📖|tạp chí|Nhấn MAG hoặc ZINE.
+? How much is this [đồ]?|This [đồ] is [giá].
+How much is this [laptop]?|Máy tính này bao nhiêu tiền?|This [laptop] is [nine hundred dollars].|Máy tính này chín trăm đô.
+How much is this [camera]?|Máy ảnh này bao nhiêu tiền?|This [camera] is [two hundred dollars].|Máy ảnh này hai trăm đô.
+How much is this [watch]?|Đồng hồ này bao nhiêu tiền?|This [watch] is [fifty dollars].|Đồng hồ này năm mươi đô.
+How much is this [magazine]?|Tạp chí này bao nhiêu tiền?|This [magazine] is [five dollars].|Tạp chí này năm đô.
+@ Ở cửa hàng điện tử
+A|How much is this camera?|Máy ảnh này bao nhiêu tiền?
+B|This camera is two hundred dollars.|Máy ảnh này hai trăm đô.
+A|How much is this laptop?|Máy tính này bao nhiêu tiền?
+B|This laptop is nine hundred dollars.|Máy tính này chín trăm đô.
+= Giá đồ số nhiều: are
+sneakers|n|👟|giày thể thao|Một đôi: a pair of sneakers.
+earrings|n|💎|khuyên tai|ear + rings.
+sunglasses|n|🕶️|kính râm|Luôn số nhiều.
+socks|n|🧦|tất|cks đọc /ks/.
+? How much are these [đồ]?|These [đồ] are [giá].
+How much are these [sneakers]?|Đôi giày này bao nhiêu tiền?|These [sneakers] are [sixty dollars].|Đôi giày này sáu mươi đô.
+How much are these [earrings]?|Đôi khuyên tai này bao nhiêu tiền?|These [earrings] are [thirty dollars].|Đôi khuyên tai này ba mươi đô.
+How much are these [sunglasses]?|Kính râm này bao nhiêu tiền?|These [sunglasses] are [fifteen dollars].|Kính râm này mười lăm đô.
+How much are these [socks]?|Đôi tất này bao nhiêu tiền?|These [socks] are [four dollars].|Đôi tất này bốn đô.
+@ Mua giày
+A|How much are these sneakers?|Đôi giày này bao nhiêu tiền?
+B|These sneakers are sixty dollars.|Đôi giày này sáu mươi đô.
+A|How much are these socks?|Đôi tất này bao nhiêu tiền?
+B|These socks are four dollars.|Đôi tất này bốn đô.
+= Giá cả sinh hoạt: so sánh
+food|n|🍜|đồ ăn|Âm u dài.
+rent|n|🔑|tiền thuê nhà|Đủ cụm nt cuối.
+gas|n|⛽|xăng|Người Anh nói petrol.
+housing|n|🏘️|nhà ở|Âm s đọc /z/.
+? Is [thứ] cheaper in your city?|Yes. [Thứ] is cheaper in my city.|cheap thành cheaper, expensive thành more expensive.
+Is [food] cheaper in your city?|Đồ ăn ở thành phố bạn có rẻ hơn không?|Yes. [Food] is cheaper in my city.|Có. Đồ ăn ở thành phố tôi rẻ hơn.
+Is [rent] cheaper in your city?|Tiền thuê nhà ở thành phố bạn có rẻ hơn không?|Yes. [Rent] is cheaper in my city.|Có. Tiền thuê nhà ở thành phố tôi rẻ hơn.
+Is [gas] cheaper in your city?|Xăng ở thành phố bạn có rẻ hơn không?|Yes. [Gas] is cheaper in my city.|Có. Xăng ở thành phố tôi rẻ hơn.
+Is [housing] cheaper in your city?|Nhà ở thành phố bạn có rẻ hơn không?|Yes. [Housing] is cheaper in my city.|Có. Nhà ở thành phố tôi rẻ hơn.
+@ Hai thành phố
+A|Everything here is so expensive! Is food cheaper in your city?|Ở đây cái gì cũng đắt! Đồ ăn ở thành phố bạn có rẻ hơn không?
+B|Yes. Food is cheaper in my city.|Có. Đồ ăn ở thành phố tôi rẻ hơn.
+A|Is rent cheaper in your city?|Tiền thuê nhà ở thành phố bạn có rẻ hơn không?
+B|Yes. Rent is cheaper, too.|Có. Tiền thuê nhà cũng rẻ hơn.
+-- Khi mua hàng
+just looking|chỉ xem thôi
+I'll take it.|Tôi lấy cái này.
+on sale|đang giảm giá
+try something|thử
+change|tiền thừa
+altogether|tổng cộng
+That comes to...|Tổng là…
+two for a dollar|hai cái một đô
+-- Chi phí và nơi trả tiền
+tuition|học phí
+private school|trường tư
+public school|trường công
+hospital|bệnh viện
+clinic|phòng khám
+movie ticket|vé xem phim
+newspaper|báo giấy
+-- Đắt, rẻ, đủ tiền
+reasonable|hợp lý
+afford|đủ tiền mua
+rich|giàu
+own|sở hữu
+twice that|gấp đôi số đó
+keep the price down|giữ giá thấp
+neighborhood|khu dân cư
+population|dân số
+@@ Mua quà
+A|Excuse me. How much is this watch?|Xin lỗi. Đồng hồ này bao nhiêu tiền?
+B|This watch is fifty dollars.|Đồng hồ này năm mươi đô.
+A|Hmm. How much are these earrings?|Ừm. Đôi khuyên tai này bao nhiêu tiền?
+B|These earrings are thirty dollars.|Đôi khuyên tai này ba mươi đô.
+A|Great. I'll take them.|Tốt quá. Tôi lấy đôi này.
+B|That comes to thirty dollars, please.|Tổng là ba mươi đô ạ.

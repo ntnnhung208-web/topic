@@ -1,0 +1,500 @@
+# 13|Restaurants|Nhà hàng|🍽️🥗🍝🍰
+> Gọi món; Hỏi món ăn có ngon không; Phàn nàn lịch sự
+= Gọi món chính
+steak|n|🥩|bít tết|Đọc “stayk”, vần với cake.
+chicken|n|🍗|thịt gà|chicken là gà, kitchen là bếp.
+fish|n|🐟|cá|Âm sh cuối phải nghe thấy.
+spaghetti|n|🍝|mì Ý|Nhấn GHE: spa-GHE-tti.
+? What would you like?|I'd like the [món], please.|I'd like lịch sự hơn I want.
+What would you like?|Bạn dùng gì ạ?|I'd like the [steak], please.|Cho tôi món bít tết.
+What would you like?|Bạn dùng gì ạ?|I'd like the [chicken], please.|Cho tôi món gà.
+What would you like?|Bạn dùng gì ạ?|I'd like the [fish], please.|Cho tôi món cá.
+What would you like?|Bạn dùng gì ạ?|I'd like the [spaghetti], please.|Cho tôi món mì Ý.
+@ Gọi bữa tối
+A|What would you like?|Anh chị dùng gì ạ?
+B|I'd like the fish, please.|Cho tôi món cá.
+A|And what would your wife like?|Còn vợ anh dùng gì ạ?
+B|She'd like the steak, please.|Cho cô ấy món bít tết.
+= Gọi món phụ, đồ uống
+salad|n|🥗|sa lát|Nhấn SA.
+soup|n|🍲|súp|Đọc “suup”, âm u dài.
+iced tea|n|🧋|trà đá|iced có âm t cuối: “aist”.
+ice cream|n|🍨|kem|Nhấn ICE.
+? Would you like some [món]?|Yes. I'd like some [món].|some: một ít, dùng khi mời và gọi món.
+Would you like some [salad]?|Bạn dùng chút sa lát không?|Yes. I'd like some [salad].|Có. Cho tôi một ít sa lát.
+Would you like some [soup]?|Bạn dùng chút súp không?|Yes. I'd like some [soup].|Có. Cho tôi một ít súp.
+Would you like some [iced tea]?|Bạn dùng trà đá không?|Yes. I'd like some [iced tea].|Có. Cho tôi trà đá.
+Would you like some [ice cream]?|Bạn dùng kem không?|Yes. I'd like some [ice cream].|Có. Cho tôi kem.
+@ Món tráng miệng
+A|Would you like some ice cream?|Anh dùng kem không ạ?
+B|No, thanks.|Không, cảm ơn.
+A|Would you like some iced tea?|Anh dùng trà đá không ạ?
+B|Yes. I'd like some iced tea.|Có. Cho tôi trà đá.
+= Nhận xét món ăn
+spicy|adj|🌶️|cay|hot cũng có nghĩa là cay.
+salty|adj|🧂|mặn|salt: muối.
+dry|adj|🍞|khô|Trái nghĩa: juicy (mọng nước).
+oily|adj|🍟|nhiều dầu mỡ|oil: dầu.
+? How's your food?|It's a little too [tính từ].|a little giúp lời chê nhẹ hơn.
+How's your food?|Món ăn thế nào ạ?|It's a little too [spicy].|Hơi cay quá.
+How's your food?|Món ăn thế nào ạ?|It's a little too [salty].|Hơi mặn quá.
+How's your food?|Món ăn thế nào ạ?|It's a little too [dry].|Hơi khô quá.
+How's your food?|Món ăn thế nào ạ?|It's a little too [oily].|Hơi nhiều dầu quá.
+@ Món súp mặn
+A|How's your food?|Món ăn thế nào ạ?
+B|The fish is delicious, but the soup is a little too salty.|Cá rất ngon, nhưng súp hơi mặn quá.
+A|I'm sorry. Would you like some salad?|Tôi xin lỗi. Anh dùng sa lát thay nhé?
+B|Yes, please.|Vâng.
+-- Các phần trong thực đơn
+appetizer|món khai vị
+main dish|món chính
+vegetables|rau củ
+dessert|món tráng miệng
+drinks|đồ uống
+special|món đặc biệt
+-- Món ăn
+shrimp cocktail|tôm cocktail
+egg rolls|nem rán
+stir-fry|món xào
+seafood|hải sản
+roast chicken|gà quay
+fries|khoai tây chiên
+slice of pizza|miếng pizza
+broccoli|súp lơ xanh
+carrots|cà rốt
+peas|đậu Hà Lan
+-- Tráng miệng và đồ uống
+apple pie|bánh táo
+cake|bánh ngọt
+coffee|cà phê
+juice|nước ép
+soda|nước ngọt
+tea|trà
+-- Khen, chê và phàn nàn
+fresh|tươi
+frozen|đông lạnh
+delicious|rất ngon
+tasty|ngon miệng
+creamy|béo ngậy
+tough|dai
+awful|dở tệ
+starving|đói lả
+order|gọi món
+send food back|trả lại món
+@@ Bữa tối ở nhà hàng
+A|What would you like?|Anh dùng gì ạ?
+B|I'd like the chicken, please.|Cho tôi món gà.
+A|Would you like some soup?|Anh dùng súp không ạ?
+B|Yes. I'd like some soup.|Có. Cho tôi một ít súp.
+A|Here you are. How's your food?|Món của anh đây. Món ăn thế nào ạ?
+B|It's a little too spicy, but I like it!|Hơi cay quá, nhưng tôi thích!
+~~ wasn't và weren't|Âm t cuối gần như không bật, nhưng âm n phải rõ.
+The fish was salty.|was đọc lướt
+The fish wasn't salty.|nhấn wasn't
+The fries were oily.|were đọc lướt
+The fries weren't oily.|nhấn weren't
+
+# 14|Small Talk|Trò chuyện xã giao|👋💬😊👋
+> Hỏi thăm nhau; Hỏi chuyện đã qua; Kết thúc câu chuyện lịch sự
+= Trả lời khi được hỏi thăm
+great|adj|😄|rất tốt|Đọc “grayt”.
+pretty good|adj|🙂|khá ổn|pretty ở đây là khá, không phải xinh.
+not too bad|adj|😐|cũng ổn|Dùng khi mọi việc bình thường.
+busy|adj|🏃|bận|Đọc “BI-zi”.
+? How have you been?|I've been [tính từ], thanks.|Hỏi từ lần gặp trước đến giờ.
+How have you been?|Dạo này bạn thế nào?|I've been [great], thanks.|Dạo này tôi rất tốt, cảm ơn.
+How have you been?|Dạo này bạn thế nào?|I've been [pretty good], thanks.|Dạo này tôi khá ổn, cảm ơn.
+How have you been?|Dạo này bạn thế nào?|I've been [not too bad], thanks.|Dạo này tôi cũng ổn, cảm ơn.
+How have you been?|Dạo này bạn thế nào?|I've been [busy], thanks.|Dạo này tôi bận, cảm ơn.
+@ Gặp ở siêu thị
+A|Hi, Tom! How have you been?|Chào Tom! Dạo này bạn thế nào?
+B|I've been great, thanks. How have you been?|Dạo này tôi rất tốt, cảm ơn. Còn bạn?
+A|I've been busy. I have a new job.|Dạo này tôi bận. Tôi có việc mới.
+B|That's great!|Hay quá!
+= Hỏi chuyện đã qua: How was
+trip|n|🧳|chuyến đi|travel là động từ, trip là chuyến đi.
+weekend|n|🏖️|cuối tuần|Nhấn WEEK.
+meeting|n|👥|cuộc họp|Nhấn MEET.
+party|n|🎉|bữa tiệc|Nhấn PAR.
+? How was your [việc]?|My [việc] was great!|Chuyện đã xong dùng was.
+How was your [trip]?|Chuyến đi của bạn thế nào?|My [trip] was great!|Chuyến đi của tôi rất vui!
+How was your [weekend]?|Cuối tuần của bạn thế nào?|My [weekend] was great!|Cuối tuần của tôi rất vui!
+How was your [meeting]?|Cuộc họp của bạn thế nào?|My [meeting] was great!|Cuộc họp của tôi rất tốt!
+How was your [party]?|Bữa tiệc của bạn thế nào?|My [party] was great!|Bữa tiệc của tôi rất vui!
+@ Sáng thứ Hai
+A|How was your weekend?|Cuối tuần của bạn thế nào?
+B|My weekend was great! How was your party?|Cuối tuần của tôi rất vui! Bữa tiệc của bạn thế nào?
+A|My party was great! Everyone came.|Bữa tiệc của tôi rất vui! Ai cũng đến.
+B|Sounds fun!|Nghe vui quá!
+= Lý do phải đi
+go to a meeting|v|👥|đi họp|Người Anh cũng nói have a meeting.
+pick up my kids|v|👧|đón con|pick up: đón.
+catch my bus|v|🚌|bắt kịp xe buýt|catch đọc “kætch”.
+get back to work|v|💼|quay lại làm việc|get back: quay lại.
+? Do you have to go?|Yes. I have to [việc]. See you soon!|Báo lý do trước khi tạm biệt.
+Do you have to go?|Bạn phải đi rồi à?|Yes. I have to [go to a meeting]. See you soon!|Ừ. Tôi phải đi họp. Hẹn sớm gặp lại!
+Do you have to go?|Bạn phải đi rồi à?|Yes. I have to [pick up my kids]. See you soon!|Ừ. Tôi phải đón con. Hẹn sớm gặp lại!
+Do you have to go?|Bạn phải đi rồi à?|Yes. I have to [catch my bus]. See you soon!|Ừ. Tôi phải bắt xe buýt. Hẹn sớm gặp lại!
+Do you have to go?|Bạn phải đi rồi à?|Yes. I have to [get back to work]. See you soon!|Ừ. Tôi phải quay lại làm việc. Hẹn sớm gặp lại!
+@ Muộn rồi
+A|Oh, look at the time!|Ôi, muộn rồi!
+B|Do you have to go?|Bạn phải đi rồi à?
+A|Yes. I have to pick up my kids. See you soon!|Ừ. Tôi phải đón con. Hẹn sớm gặp lại!
+B|Okay. Talk to you later.|Ừ. Nói chuyện sau nhé.
+-- Câu chào khi gặp lại
+How's everything?|Mọi việc thế nào?
+Nice to see you again.|Rất vui gặp lại bạn.
+I haven't seen you for a long time.|Lâu lắm không gặp bạn.
+in ages|lâu lắm rồi
+these days|dạo này
+-- Câu tạm biệt
+It's been great seeing you again.|Gặp lại bạn vui quá.
+It's been nice talking to you.|Nói chuyện với bạn vui lắm.
+Hope to see you again soon.|Mong sớm gặp lại bạn.
+Keep in touch.|Giữ liên lạc nhé.
+Talk to you later.|Nói chuyện sau nhé.
+I've got to run.|Tôi phải đi đây.
+-- Từ trong bài nghe
+greet|chào hỏi
+end a conversation|kết thúc cuộc trò chuyện
+guests|khách
+work late|làm muộn
+leave the company|nghỉ công ty
+look forward to|mong chờ
+surprise|điều bất ngờ
+You're kidding!|Đùa à!
+@@ Gặp bạn cũ
+A|Tom? I haven't seen you in ages! How have you been?|Tom à? Lâu lắm không gặp! Dạo này bạn thế nào?
+B|I've been great, thanks. How have you been?|Dạo này tôi rất tốt, cảm ơn. Còn bạn?
+A|I've been pretty good. How was your trip?|Dạo này tôi khá ổn. Chuyến đi của bạn thế nào?
+B|My trip was great! Oh, look at the time.|Chuyến đi của tôi rất vui! Ôi, muộn rồi.
+A|Do you have to go?|Bạn phải đi rồi à?
+B|Yes. I have to catch my bus. See you soon!|Ừ. Tôi phải bắt xe buýt. Hẹn sớm gặp lại!
+
+# 15|Vacations|Kỳ nghỉ|🏖️🏕️🏛️🎿
+> Kể đã đi đâu; Kể đã làm gì; Khen, chê chuyến đi
+= Đã đi đâu: went to
+the beach|n|🏖️|bãi biển|Âm i dài, đọc ngắn sẽ thành từ khác.
+the mountains|n|⛰️|vùng núi|Số nhiều, có the.
+the countryside|n|🌾|vùng quê|Nhấn COUN.
+the city|n|🏙️|thành phố|Nhấn CI.
+? Where did you go?|We went to [nơi].|Có did thì động từ về nguyên mẫu: go. Câu trả lời dùng went.
+Where did you go?|Bạn đã đi đâu?|We went to [the beach].|Chúng tôi đã đi biển.
+Where did you go?|Bạn đã đi đâu?|We went to [the mountains].|Chúng tôi đã đi núi.
+Where did you go?|Bạn đã đi đâu?|We went to [the countryside].|Chúng tôi đã về quê.
+Where did you go?|Bạn đã đi đâu?|We went to [the city].|Chúng tôi đã đến thành phố.
+@ Hè vừa rồi
+A|Where did you go last summer?|Hè vừa rồi bạn đi đâu?
+B|We went to the beach. Where did you go?|Chúng tôi đi biển. Còn bạn đi đâu?
+A|We went to the mountains.|Chúng tôi đi núi.
+B|That sounds nice!|Nghe thích nhỉ!
+= Đã làm gì: went + V-ing
+camping|n|🏕️|cắm trại|Nhấn CAM.
+sightseeing|n|🗽|ngắm cảnh|gh câm: “SIGHT-see-ing”.
+skiing|n|⛷️|trượt tuyết|Hai chữ i.
+shopping|n|🛍️|mua sắm|Hai chữ p.
+? Did you go [hoạt động]?|Yes. We went [hoạt động] every day.
+Did you go [camping]?|Bạn có đi cắm trại không?|Yes. We went [camping] every day.|Có. Ngày nào chúng tôi cũng đi cắm trại.
+Did you go [sightseeing]?|Bạn có đi ngắm cảnh không?|Yes. We went [sightseeing] every day.|Có. Ngày nào chúng tôi cũng đi ngắm cảnh.
+Did you go [skiing]?|Bạn có đi trượt tuyết không?|Yes. We went [skiing] every day.|Có. Ngày nào chúng tôi cũng đi trượt tuyết.
+Did you go [shopping]?|Bạn có đi mua sắm không?|Yes. We went [shopping] every day.|Có. Ngày nào chúng tôi cũng đi mua sắm.
+@ Chuyến đi Singapore
+A|Did you go sightseeing?|Bạn có đi ngắm cảnh không?
+B|Yes. We went sightseeing every day.|Có. Ngày nào chúng tôi cũng đi ngắm cảnh.
+A|Did you go shopping?|Bạn có đi mua sắm không?
+B|No, it was too expensive.|Không, đắt quá.
+= Khen, chê: It was
+fantastic|adj|🎉|tuyệt vời|Nhấn TAS: fan-TAS-tic.
+all right|adj|😐|tạm ổn|Không hay cũng không dở.
+boring|adj|😑|chán|Chuyện thì boring, người thì bored.
+terrible|adj|👎|rất tệ|Nhấn TER. Khác terrific: tuyệt vời.
+? How was your vacation?|It was [tính từ].
+How was your vacation?|Kỳ nghỉ của bạn thế nào?|It was [fantastic].|Tuyệt vời.
+How was your vacation?|Kỳ nghỉ của bạn thế nào?|It was [all right].|Tạm ổn.
+How was your vacation?|Kỳ nghỉ của bạn thế nào?|It was [boring].|Chán.
+How was your vacation?|Kỳ nghỉ của bạn thế nào?|It was [terrible].|Rất tệ.
+@ Mưa cả tuần
+A|How was your vacation?|Kỳ nghỉ của bạn thế nào?
+B|It was terrible. It rained every day.|Rất tệ. Ngày nào cũng mưa.
+A|Oh no! How was the hotel?|Ôi! Khách sạn thế nào?
+B|It was all right.|Tạm ổn.
+-- Khen nhiều
+terrific|tuyệt vời
+wonderful|tuyệt diệu
+really great|rất tuyệt
+peaceful|yên bình
+-- Bình thường
+not bad|không tệ
+so-so|bình thường
+nothing special|không có gì đặc biệt
+-- Chê
+awful|kinh khủng
+pretty boring|khá chán
+very disappointing|rất thất vọng
+crowded|đông đúc
+-- Hoạt động khi đi nghỉ
+go away|đi xa
+go out of town|ra khỏi thành phố
+stay home|ở nhà
+visit relatives|thăm họ hàng
+museum|bảo tàng
+cooking course|khóa học nấu ăn
+get a tan|tắm nắng
+-- Nắng, tuyết
+sunshine|ánh nắng
+sunburn|cháy nắng
+keep warm|giữ ấm
+fall off|ngã khỏi
+stay on|giữ thăng bằng trên
+hard|khó
+quiet|yên tĩnh
+@@ Sau kỳ nghỉ
+A|How was your vacation?|Kỳ nghỉ của bạn thế nào?
+B|It was fantastic!|Tuyệt vời!
+A|Where did you go?|Bạn đã đi đâu?
+B|We went to the mountains.|Chúng tôi đi núi.
+A|Did you go camping?|Bạn có đi cắm trại không?
+B|Yes. We went camping every day.|Có. Ngày nào chúng tôi cũng cắm trại.
+
+# 16|Apartment Living|Nhà ở|🛋️🛁🍳🛏️
+> Hỏi nhà có gì với there is; Tả các phòng; Nói còn thiếu đồ gì
+= Đồ trong nhà: there's a
+stove|n|🔥|bếp nấu|Âm v cuối phải rung.
+microwave|n|♨️|lò vi sóng|Nhấn MI: MI-cro-wave.
+bathtub|n|🛁|bồn tắm|bath + tub.
+refrigerator|n|🧊|tủ lạnh|Nói gọn: fridge.
+? Is there a [đồ]?|Yes, there's a [đồ].|Số ít dùng there's, số nhiều dùng there are.
+Is there a [stove]?|Có bếp nấu không?|Yes, there's a [stove].|Có, có bếp nấu.
+Is there a [microwave]?|Có lò vi sóng không?|Yes, there's a [microwave].|Có, có lò vi sóng.
+Is there a [bathtub]?|Có bồn tắm không?|Yes, there's a [bathtub].|Có, có bồn tắm.
+Is there a [refrigerator]?|Có tủ lạnh không?|Yes, there's a [refrigerator].|Có, có tủ lạnh.
+@ Thuê nhà
+A|Is there a stove?|Có bếp nấu không ạ?
+B|Yes, there's a stove.|Có, có bếp nấu.
+A|Is there a bathtub?|Có bồn tắm không ạ?
+B|No, but there's a shower.|Không, nhưng có vòi sen.
+= Các phòng
+kitchen|n|🍳|nhà bếp|kitchen là bếp, chicken là gà.
+bedroom|n|🛏️|phòng ngủ|bed + room.
+bathroom|n|🚿|phòng tắm|Người Mỹ cũng dùng chỉ nhà vệ sinh.
+living room|n|🛋️|phòng khách|Nhấn LIV.
+? What's the [phòng] like?|The [phòng] is small but nice.|What's … like? hỏi đặc điểm, không phải hỏi thích gì.
+What's the [kitchen] like?|Nhà bếp thế nào?|The [kitchen] is small but nice.|Nhà bếp nhỏ nhưng đẹp.
+What's the [bedroom] like?|Phòng ngủ thế nào?|The [bedroom] is small but nice.|Phòng ngủ nhỏ nhưng đẹp.
+What's the [bathroom] like?|Phòng tắm thế nào?|The [bathroom] is small but nice.|Phòng tắm nhỏ nhưng đẹp.
+What's the [living room] like?|Phòng khách thế nào?|The [living room] is small but nice.|Phòng khách nhỏ nhưng đẹp.
+@ Căn hộ mới
+A|What's the living room like?|Phòng khách thế nào?
+B|The living room is big and comfortable.|Phòng khách rộng và thoải mái.
+A|What's the kitchen like?|Nhà bếp thế nào?
+B|The kitchen is small but nice.|Nhà bếp nhỏ nhưng đẹp.
+= Đồ còn thiếu
+bed|n|🛏️|giường|Âm e ngắn. Khác bad (tệ).
+sofa|n|🛋️|ghế sofa|Nhấn SO.
+desk|n|🖥️|bàn làm việc|Đủ cụm sk cuối.
+dresser|n|🗄️|tủ ngăn kéo|Nhấn DRE.
+? Do you have a [đồ]?|No. I need a [đồ].
+Do you have a [bed]?|Bạn có giường chưa?|No. I need a [bed].|Chưa. Tôi cần một cái giường.
+Do you have a [sofa]?|Bạn có ghế sofa chưa?|No. I need a [sofa].|Chưa. Tôi cần một cái ghế sofa.
+Do you have a [desk]?|Bạn có bàn làm việc chưa?|No. I need a [desk].|Chưa. Tôi cần một cái bàn làm việc.
+Do you have a [dresser]?|Bạn có tủ ngăn kéo chưa?|No. I need a [dresser].|Chưa. Tôi cần một cái tủ ngăn kéo.
+@ Đi mua đồ
+A|Do you have a bed?|Bạn có giường chưa?
+B|Yes, I do.|Có rồi.
+A|Do you have a sofa?|Bạn có ghế sofa chưa?
+B|No. I need a sofa.|Chưa. Tôi cần một cái ghế sofa.
+-- Đồ đạc khác
+furniture|đồ nội thất
+mattress|đệm
+coffee table|bàn trà
+dinner table|bàn ăn
+bookshelf|kệ sách
+piano|đàn piano
+toilet|bồn cầu
+shower|vòi sen
+MP3 player|máy nghe nhạc MP3
+-- Tả căn hộ
+huge|rất rộng
+small|nhỏ
+cheap|rẻ
+comfortable|thoải mái
+floor|sàn, tầng
+apartment|căn hộ
+-- Tìm và mua đồ
+find|tìm
+check out|xem thử
+pick up|mua, đón
+manage to|xoay xở được
+take a bath|tắm bồn
+@@ Khoe nhà mới
+A|How's your new apartment? What's the bedroom like?|Căn hộ mới thế nào? Phòng ngủ ra sao?
+B|The bedroom is small but nice.|Phòng ngủ nhỏ nhưng đẹp.
+A|Is there a refrigerator?|Có tủ lạnh không?
+B|Yes, there's a refrigerator.|Có, có tủ lạnh.
+A|Do you have a sofa?|Bạn có ghế sofa chưa?
+B|No. I need a sofa.|Chưa. Tôi cần một cái ghế sofa.
+
+# 17|Hopes and Plans|Ước mơ và dự định|🌟🎓✈️💍
+> Nói ước mơ với want to; Nói kế hoạch với going to; Nói việc chưa chắc với might
+= Ước mơ: want to
+travel|v|🌍|đi du lịch|Nhấn TRA.
+get married|v|💍|kết hôn|get married to + ai, không dùng with.
+have children|v|👶|có con|children là số nhiều của child.
+be famous|v|🌟|nổi tiếng|famous for + điều gì.
+? Do you want to [ước mơ]?|Yes. I want to [ước mơ] someday.|someday: một ngày nào đó.
+Do you want to [travel]?|Bạn có muốn đi du lịch không?|Yes. I want to [travel] someday.|Có. Tôi muốn một ngày nào đó được đi du lịch.
+Do you want to [get married]?|Bạn có muốn kết hôn không?|Yes. I want to [get married] someday.|Có. Tôi muốn một ngày nào đó kết hôn.
+Do you want to [have children]?|Bạn có muốn có con không?|Yes. I want to [have children] someday.|Có. Tôi muốn một ngày nào đó có con.
+Do you want to [be famous]?|Bạn có muốn nổi tiếng không?|Yes. I want to [be famous] someday.|Có. Tôi muốn một ngày nào đó nổi tiếng.
+@ Nói chuyện tương lai
+A|Do you want to get married?|Bạn có muốn kết hôn không?
+B|Yes. I want to get married someday.|Có. Tôi muốn một ngày nào đó kết hôn.
+A|Do you want to have children?|Bạn có muốn có con không?
+B|Yes. I want to have two children.|Có. Tôi muốn có hai con.
+= Kế hoạch hè: going to
+relax|v|🧘|thư giãn|Nhấn âm hai: re-LAX.
+make money|v|💵|kiếm tiền|make, không dùng do.
+get a job|v|💼|tìm được việc|a part-time job: việc bán thời gian.
+stay home|v|🏠|ở nhà|Không cần giới từ at.
+? What are you going to do this summer?|I'm going to [kế hoạch].|going to: kế hoạch đã định.
+What are you going to do this summer?|Hè này bạn định làm gì?|I'm going to [relax].|Tôi sẽ thư giãn.
+What are you going to do this summer?|Hè này bạn định làm gì?|I'm going to [make money].|Tôi sẽ kiếm tiền.
+What are you going to do this summer?|Hè này bạn định làm gì?|I'm going to [get a job].|Tôi sẽ tìm một công việc.
+What are you going to do this summer?|Hè này bạn định làm gì?|I'm going to [stay home].|Tôi sẽ ở nhà.
+@ Sắp nghỉ hè
+A|What are you going to do this summer?|Hè này bạn định làm gì?
+B|I'm going to get a job. And you?|Tôi sẽ tìm một công việc. Còn bạn?
+A|I'm going to stay home.|Tôi sẽ ở nhà.
+B|Lucky you!|Sướng thế!
+= Sau khi tốt nghiệp: might
+be a doctor|v|👩‍⚕️|làm bác sĩ|Nghề số ít luôn có a, an.
+be a singer|v|🎤|làm ca sĩ|ng đọc /ŋ/.
+study abroad|v|🎓|đi du học|abroad: ở nước ngoài, không có in.
+start a business|v|🏢|mở công ty|business đọc “BIZ-nəs”.
+? What are you going to do after school?|I'm not sure. I might [việc].|might + động từ: có thể sẽ, chưa chắc.
+What are you going to do after school?|Học xong bạn định làm gì?|I'm not sure. I might [be a doctor].|Tôi chưa chắc. Có thể tôi sẽ làm bác sĩ.
+What are you going to do after school?|Học xong bạn định làm gì?|I'm not sure. I might [be a singer].|Tôi chưa chắc. Có thể tôi sẽ làm ca sĩ.
+What are you going to do after school?|Học xong bạn định làm gì?|I'm not sure. I might [study abroad].|Tôi chưa chắc. Có thể tôi sẽ đi du học.
+What are you going to do after school?|Học xong bạn định làm gì?|I'm not sure. I might [start a business].|Tôi chưa chắc. Có thể tôi sẽ mở công ty.
+@ Năm cuối
+A|What are you going to do after school?|Học xong bạn định làm gì?
+B|I'm not sure. I might study abroad.|Tôi chưa chắc. Có thể tôi sẽ đi du học.
+A|That sounds exciting!|Nghe hấp dẫn quá!
+B|What are you going to do?|Bạn định làm gì?
+-- Cột mốc cuộc đời
+graduate from college|tốt nghiệp đại học
+be rich|giàu có
+medical school|trường y
+medical degree|bằng y khoa
+professional|chuyên nghiệp
+dream about|mơ về
+-- Việc mùa hè
+part-time job|việc bán thời gian
+take it easy|thư giãn
+hang around|la cà
+hang out with friends|đi chơi với bạn
+spend time with someone|dành thời gian cho ai
+surf|lướt sóng
+-- Cảm xúc và phản ứng
+excited|háo hức
+nervous|hồi hộp
+dangerous|nguy hiểm
+unfortunately|thật không may
+Better you than me!|May mà là bạn chứ không phải tôi!
+-- Từ trong bài nghe
+at the moment|hiện tại
+right away|ngay lập tức
+break up with someone|chia tay ai
+clothing store|cửa hàng quần áo
+movie theater|rạp chiếu phim
+yard|sân vườn
+garage|nhà để xe
+pool|bể bơi
+@@ Kế hoạch của hai người bạn
+A|What are you going to do this summer?|Hè này bạn định làm gì?
+B|I'm going to make money.|Tôi sẽ kiếm tiền.
+A|Really? Do you want to travel?|Thật à? Bạn có muốn đi du lịch không?
+B|Yes. I want to travel someday. What are you going to do after school?|Có. Tôi muốn một ngày nào đó được đi du lịch. Học xong bạn định làm gì?
+A|I'm not sure. I might study abroad.|Tôi chưa chắc. Có thể tôi sẽ đi du học.
+B|Great! I can visit you.|Tuyệt! Tôi sẽ đến thăm bạn.
+
+# 18|The Weather|Thời tiết|☀️🌧️❄️💨
+> Hỏi và tả thời tiết; Nói thời tiết đang thay đổi; Nhắc mang đồ
+= Thời tiết hôm nay
+sunny|adj|☀️|nắng|sun + ny.
+cloudy|adj|☁️|nhiều mây|cloud + y.
+windy|adj|💨|nhiều gió|wind + y.
+rainy|adj|🌧️|có mưa|rain + y.
+? What's the weather like?|It's [thời tiết] today.|Nói thời tiết luôn bắt đầu bằng It's.
+What's the weather like?|Thời tiết thế nào?|It's [sunny] today.|Hôm nay trời nắng.
+What's the weather like?|Thời tiết thế nào?|It's [cloudy] today.|Hôm nay trời nhiều mây.
+What's the weather like?|Thời tiết thế nào?|It's [windy] today.|Hôm nay trời nhiều gió.
+What's the weather like?|Thời tiết thế nào?|It's [rainy] today.|Hôm nay trời mưa.
+@ Gọi điện cho bạn
+A|What's the weather like in Da Nang?|Thời tiết ở Đà Nẵng thế nào?
+B|It's sunny today. What's the weather like in Hanoi?|Hôm nay trời nắng. Thời tiết ở Hà Nội thế nào?
+A|It's rainy today.|Hôm nay trời mưa.
+B|Come to Da Nang!|Vào Đà Nẵng đi!
+= Đang thay đổi: getting + er
+colder|adj|🥶|lạnh hơn|cold + er.
+warmer|adj|🌡️|ấm hơn|warm + er.
+cooler|adj|🍃|mát hơn|cool + er.
+hotter|adj|🥵|nóng hơn|hot + t + er: thêm một chữ t.
+? Is it getting [tính từ + er]?|Yes, it's getting [tính từ + er].|get + tính từ so sánh: trở nên … hơn.
+Is it getting [colder]?|Trời đang lạnh hơn à?|Yes, it's getting [colder].|Ừ, trời đang lạnh hơn.
+Is it getting [warmer]?|Trời đang ấm hơn à?|Yes, it's getting [warmer].|Ừ, trời đang ấm hơn.
+Is it getting [cooler]?|Trời đang mát hơn à?|Yes, it's getting [cooler].|Ừ, trời đang mát hơn.
+Is it getting [hotter]?|Trời đang nóng hơn à?|Yes, it's getting [hotter].|Ừ, trời đang nóng hơn.
+@ Mùa đông đến
+A|Is it getting colder?|Trời đang lạnh hơn à?
+B|Yes, it's getting colder.|Ừ, trời đang lạnh hơn.
+A|What's the weather like tomorrow?|Ngày mai thời tiết thế nào?
+B|It's cold and windy.|Lạnh và nhiều gió.
+= Đồ cần mang
+umbrella|n|☂️|ô|Nhấn BREL: um-BREL-la.
+jacket|n|🧥|áo khoác|Nhấn JACK.
+hat|n|👒|mũ|Âm a bẹt /æ/.
+raincoat|n|🌧️|áo mưa|rain + coat.
+? Do I need my [đồ]?|Yes. Take your [đồ] with you.
+Do I need my [umbrella]?|Tôi có cần mang ô không?|Yes. Take your [umbrella] with you.|Có. Mang ô theo đi.
+Do I need my [jacket]?|Tôi có cần mang áo khoác không?|Yes. Take your [jacket] with you.|Có. Mang áo khoác theo đi.
+Do I need my [hat]?|Tôi có cần mang mũ không?|Yes. Take your [hat] with you.|Có. Mang mũ theo đi.
+Do I need my [raincoat]?|Tôi có cần mang áo mưa không?|Yes. Take your [raincoat] with you.|Có. Mang áo mưa theo đi.
+@ Trước khi ra ngoài
+A|Do I need my umbrella?|Tôi có cần mang ô không?
+B|Yes. Take your umbrella with you. It's rainy today.|Có. Mang ô theo đi. Hôm nay trời mưa.
+A|Do I need my jacket?|Tôi có cần mang áo khoác không?
+B|No, it's warm.|Không, trời ấm.
+-- Nóng, lạnh, khô, ẩm
+hot|nóng
+cold|lạnh
+warm|ấm
+cool|mát
+dry|khô
+wet|ướt, mưa nhiều
+humid|ẩm, nồm
+snowy|có tuyết
+-- Mưa, bão, tuyết
+rain|mưa
+heavy rain|mưa to
+heavy snow|tuyết dày
+storm|bão, dông
+snowstorm|bão tuyết
+snowball fight|trò ném tuyết
+-- Dự báo
+weather forecast|dự báo thời tiết
+the high|nhiệt độ cao nhất
+the low|nhiệt độ thấp nhất
+go down|giảm xuống
+temperature|nhiệt độ
+-- Cụm khác
+put on a coat|mặc áo khoác
+go to the pool|đi bể bơi
+No way!|Không đời nào!
+@@ Đi dã ngoại
+A|What's the weather like?|Thời tiết thế nào?
+B|It's cloudy today.|Hôm nay trời nhiều mây.
+A|Is it getting warmer?|Trời đang ấm hơn à?
+B|No, it's getting colder.|Không, trời đang lạnh hơn.
+A|Do I need my jacket?|Tôi có cần mang áo khoác không?
+B|Yes. Take your jacket with you.|Có. Mang áo khoác theo đi.

@@ -1,0 +1,561 @@
+# 11
+> Hỏi sở thích phim; Hẹn chỗ gặp
+= Thể loại phim
+action movies|n|💥|phim hành động|Nhấn AC.
+comedies|n|😂|phim hài|Số ít: comedy.
+horror movies|n|👻|phim kinh dị|Nhấn HO.
+cartoons|n|🐭|phim hoạt hình|Nhấn âm hai: car-TOONS.
+? Do you like [thể loại]?|Yes. I really like [thể loại].|Nói chung về thể loại: dùng số nhiều, không có the.
+Do you like [action movies]?|Bạn có thích phim hành động không?|Yes. I really like [action movies].|Có. Tôi rất thích phim hành động.
+Do you like [comedies]?|Bạn có thích phim hài không?|Yes. I really like [comedies].|Có. Tôi rất thích phim hài.
+Do you like [horror movies]?|Bạn có thích phim kinh dị không?|Yes. I really like [horror movies].|Có. Tôi rất thích phim kinh dị.
+Do you like [cartoons]?|Bạn có thích phim hoạt hình không?|Yes. I really like [cartoons].|Có. Tôi rất thích phim hoạt hình.
+@ Chọn phim
+A|Do you like horror movies?|Bạn có thích phim kinh dị không?
+B|No, I don't. They're too scary.|Không. Sợ lắm.
+A|Do you like comedies?|Bạn có thích phim hài không?
+B|Yes. I really like comedies.|Có. Tôi rất thích phim hài.
+= Nơi hẹn gặp
+park|n|🌳|công viên|Âm k cuối phải nghe thấy.
+mall|n|🏬|trung tâm thương mại|Đọc “mawl”.
+bus stop|n|🚏|trạm xe buýt|bus station là bến xe lớn.
+coffee shop|n|☕|quán cà phê|Nhấn COF.
+? Where should we meet?|Let's meet at the [nơi].|Điểm hẹn dùng at.
+Where should we meet?|Mình gặp nhau ở đâu?|Let's meet at the [park].|Gặp nhau ở công viên nhé.
+Where should we meet?|Mình gặp nhau ở đâu?|Let's meet at the [mall].|Gặp nhau ở trung tâm thương mại nhé.
+Where should we meet?|Mình gặp nhau ở đâu?|Let's meet at the [bus stop].|Gặp nhau ở trạm xe buýt nhé.
+Where should we meet?|Mình gặp nhau ở đâu?|Let's meet at the [coffee shop].|Gặp nhau ở quán cà phê nhé.
+@ Chốt chỗ hẹn
+A|Where should we meet?|Mình gặp nhau ở đâu?
+B|Let's meet at the mall.|Gặp nhau ở trung tâm thương mại nhé.
+A|What time?|Mấy giờ?
+B|At seven. See you there!|Bảy giờ. Gặp ở đó nhé!
+@@ Hẹn xem phim
+A|Let's see a movie. Do you like action movies?|Đi xem phim đi. Bạn có thích phim hành động không?
+B|Yes. I really like action movies.|Có. Tôi rất thích phim hành động.
+A|Great. Can you come on Saturday?|Tuyệt. Thứ Bảy bạn đi được không?
+B|Yes, I can come on Saturday. Where should we meet?|Được, thứ Bảy tôi đi được. Mình gặp nhau ở đâu?
+A|Let's meet at the coffee shop.|Gặp nhau ở quán cà phê nhé.
+B|Sounds great!|Nghe hay đấy!
+
+# 12
+> Hỏi cách trả tiền; Nhận xét giá
+= Cách trả tiền
+in cash|phr|💵|bằng tiền mặt|Tiền mặt dùng in.
+by card|phr|💳|bằng thẻ|by card, không có the.
+by phone|phr|📱|bằng điện thoại|by + phương tiện.
+by bank transfer|phr|🏦|bằng chuyển khoản|Danh từ nhấn TRANS.
+? Can I pay [cách trả]?|Sure. You can pay [cách trả].
+Can I pay [in cash]?|Tôi trả tiền mặt được không?|Sure. You can pay [in cash].|Được ạ. Anh chị trả tiền mặt được.
+Can I pay [by card]?|Tôi trả bằng thẻ được không?|Sure. You can pay [by card].|Được ạ. Anh chị trả bằng thẻ được.
+Can I pay [by phone]?|Tôi trả bằng điện thoại được không?|Sure. You can pay [by phone].|Được ạ. Anh chị trả bằng điện thoại được.
+Can I pay [by bank transfer]?|Tôi chuyển khoản được không?|Sure. You can pay [by bank transfer].|Được ạ. Anh chị chuyển khoản được.
+@ Ở quầy thanh toán
+A|That comes to twenty dollars.|Tổng là hai mươi đô ạ.
+B|Can I pay by card?|Tôi trả bằng thẻ được không?
+A|Sorry, the machine is broken. You can pay in cash.|Xin lỗi, máy hỏng rồi ạ. Anh trả tiền mặt được.
+B|Okay. Here you are.|Được. Tiền đây.
+= Nhận xét giá
+fair|adj|⚖️|phải chăng|Cong lưỡi âm r.
+reasonable|adj|👌|hợp lý|Nhấn REA.
+a good deal|n|🏷️|giá hời|Có a vì deal là danh từ.
+too high|adj|📈|quá cao|Giá cao dùng high, món đồ đắt dùng expensive.
+? What do you think of the price?|I think it's [nhận xét].|I think: tôi nghĩ là.
+What do you think of the price?|Bạn thấy giá thế nào?|I think it's [fair].|Tôi thấy phải chăng.
+What do you think of the price?|Bạn thấy giá thế nào?|I think it's [reasonable].|Tôi thấy hợp lý.
+What do you think of the price?|Bạn thấy giá thế nào?|I think it's [a good deal].|Tôi thấy giá hời.
+What do you think of the price?|Bạn thấy giá thế nào?|I think it's [too high].|Tôi thấy cao quá.
+@ Mua máy tính cũ
+A|This laptop is two hundred dollars. What do you think of the price?|Máy tính này hai trăm đô. Bạn thấy giá thế nào?
+B|I think it's a good deal.|Tôi thấy giá hời.
+A|And this camera? It's five hundred.|Còn máy ảnh này? Năm trăm.
+B|I think it's too high.|Tôi thấy cao quá.
+@@ Mua hay không mua
+A|How much is this watch?|Đồng hồ này bao nhiêu tiền?
+B|This watch is fifty dollars.|Đồng hồ này năm mươi đô.
+A|What do you think of the price, Lan?|Lan thấy giá thế nào?
+B|I think it's reasonable.|Tôi thấy hợp lý.
+A|Okay, I'll take it. Can I pay by card?|Được, tôi lấy cái này. Tôi trả bằng thẻ được không?
+B|Sure. You can pay by card.|Được ạ. Chị trả bằng thẻ được.
+
+# 13
+> Chọn cách nấu; Nhờ phục vụ mang đồ
+= Cách nấu
+grilled|adj|🔥|nướng vỉ|Một âm, ed đọc /d/.
+fried|adj|🍳|chiên, rán|Một âm, ed đọc /d/.
+steamed|adj|♨️|hấp|Một âm, ed đọc /d/.
+baked|adj|🥧|nướng lò|Một âm, ed đọc /t/.
+? How would you like your fish?|I'd like it [cách nấu], please.
+How would you like your fish?|Anh chị muốn làm cá thế nào ạ?|I'd like it [grilled], please.|Cho tôi cá nướng vỉ.
+How would you like your fish?|Anh chị muốn làm cá thế nào ạ?|I'd like it [fried], please.|Cho tôi cá rán.
+How would you like your fish?|Anh chị muốn làm cá thế nào ạ?|I'd like it [steamed], please.|Cho tôi cá hấp.
+How would you like your fish?|Anh chị muốn làm cá thế nào ạ?|I'd like it [baked], please.|Cho tôi cá nướng lò.
+@ Gọi món cá
+A|I'd like the fish, please.|Cho tôi món cá.
+B|How would you like your fish?|Anh muốn làm cá thế nào ạ?
+A|I'd like it steamed, please.|Cho tôi cá hấp.
+B|Great choice!|Món này ngon lắm ạ!
+= Nhờ phục vụ mang đồ
+a menu|n|📖|thực đơn|Nhấn ME.
+a fork|n|🍴|cái nĩa|Đừng đọc lẫn với pork (thịt lợn).
+a spoon|n|🥄|cái thìa|Âm u dài.
+a knife|n|🔪|con dao|Chữ k câm: “naif”.
+? Could I have [đồ], please?|Sure. I'll get you [đồ].|Could I have …? lịch sự hơn Give me …
+Could I have [a menu], please?|Cho tôi xin thực đơn được không?|Sure. I'll get you [a menu].|Vâng. Tôi mang thực đơn cho anh chị ngay.
+Could I have [a fork], please?|Cho tôi xin cái nĩa được không?|Sure. I'll get you [a fork].|Vâng. Tôi mang nĩa cho anh chị ngay.
+Could I have [a spoon], please?|Cho tôi xin cái thìa được không?|Sure. I'll get you [a spoon].|Vâng. Tôi mang thìa cho anh chị ngay.
+Could I have [a knife], please?|Cho tôi xin con dao được không?|Sure. I'll get you [a knife].|Vâng. Tôi mang dao cho anh chị ngay.
+@ Thiếu thìa
+A|Excuse me. Could I have a spoon, please?|Xin lỗi. Cho tôi xin cái thìa được không?
+B|Sure. I'll get you a spoon.|Vâng. Tôi mang thìa cho chị ngay.
+A|And could I have a knife, please?|Và cho tôi xin con dao nữa nhé?
+B|Of course.|Vâng ạ.
+@@ Ăn trưa một mình
+A|Could I have a menu, please?|Cho tôi xin thực đơn được không?
+B|Sure. I'll get you a menu. What would you like?|Vâng. Tôi mang thực đơn cho anh ngay. Anh dùng gì ạ?
+A|I'd like the chicken, please.|Cho tôi món gà.
+B|How would you like your chicken?|Anh muốn làm gà thế nào ạ?
+A|I'd like it grilled, please.|Cho tôi gà nướng.
+B|Would you like some salad, too?|Anh dùng thêm sa lát không ạ?
+
+# 14
+> Hỏi thăm người nhà; Kể tin mới
+= Hỏi thăm người nhà
+family|n|👪|gia đình|Nhấn FA.
+wife|n|👰|vợ|Số nhiều: wives.
+son|n|👦|con trai|Đọc giống sun.
+daughter|n|👧|con gái|gh câm: “DAW-tər”.
+? How's your [người nhà]?|My [người nhà] is doing well.|doing well: vẫn khỏe, vẫn ổn.
+How's your [family]?|Gia đình bạn thế nào?|My [family] is doing well.|Gia đình tôi vẫn khỏe.
+How's your [wife]?|Vợ bạn thế nào?|My [wife] is doing well.|Vợ tôi vẫn khỏe.
+How's your [son]?|Con trai bạn thế nào?|My [son] is doing well.|Con trai tôi vẫn khỏe.
+How's your [daughter]?|Con gái bạn thế nào?|My [daughter] is doing well.|Con gái tôi vẫn khỏe.
+@ Hỏi thăm nhau
+A|How's your wife?|Vợ bạn thế nào?
+B|My wife is doing well, thanks.|Vợ tôi vẫn khỏe, cảm ơn.
+A|And how's your son?|Còn con trai bạn?
+B|He's great. He's six now.|Cháu khỏe lắm. Giờ cháu sáu tuổi rồi.
+= Kể tin mới: just + quá khứ
+got a new job|v|💼|có việc mới|get, got.
+moved house|v|📦|chuyển nhà|ed đọc /d/.
+got married|v|💍|kết hôn|get married to + ai.
+had a baby|v|👶|sinh em bé|have, had.
+? What's new with you?|I just [tin mới]!|just + quá khứ: vừa mới. Kiểu nói của người Mỹ.
+What's new with you?|Bạn có gì mới không?|I just [got a new job]!|Tôi vừa có việc mới!
+What's new with you?|Bạn có gì mới không?|I just [moved house]!|Tôi vừa chuyển nhà!
+What's new with you?|Bạn có gì mới không?|I just [got married]!|Tôi vừa kết hôn!
+What's new with you?|Bạn có gì mới không?|I just [had a baby]!|Tôi vừa sinh em bé!
+@ Tin vui
+A|What's new with you?|Bạn có gì mới không?
+B|I just got married!|Tôi vừa kết hôn!
+A|Congratulations!|Chúc mừng bạn!
+B|Thank you! What's new with you?|Cảm ơn! Bạn có gì mới không?
+@@ Uống cà phê với bạn cũ
+A|It's so nice to see you! What's new with you?|Gặp bạn vui quá! Bạn có gì mới không?
+B|I just moved house! I live near here now.|Tôi vừa chuyển nhà! Giờ tôi ở gần đây.
+A|That's great! How's your family?|Hay quá! Gia đình bạn thế nào?
+B|My family is doing well. How's your daughter?|Gia đình tôi vẫn khỏe. Con gái bạn thế nào?
+A|My daughter is doing well. Oh, I have to go to a meeting.|Con gái tôi vẫn khỏe. Ôi, tôi phải đi họp rồi.
+B|Okay. See you soon!|Ừ. Hẹn sớm gặp lại!
+
+# 15
+> Nói chỗ ở, phương tiện
+= Nơi ở
+hotel|n|🏨|khách sạn|Nhấn âm hai: ho-TEL.
+hostel|n|🛏️|nhà nghỉ giường tầng|Nhấn HOS. Khác hotel.
+resort|n|🏝️|khu nghỉ dưỡng|Nhấn âm hai: re-SORT.
+campsite|n|⛺|khu cắm trại|camp + site.
+? Where did you stay?|We stayed at a [nơi ở].|Ở lại đâu dùng stay at.
+Where did you stay?|Bạn đã ở đâu?|We stayed at a [hotel].|Chúng tôi ở khách sạn.
+Where did you stay?|Bạn đã ở đâu?|We stayed at a [hostel].|Chúng tôi ở nhà nghỉ giường tầng.
+Where did you stay?|Bạn đã ở đâu?|We stayed at a [resort].|Chúng tôi ở khu nghỉ dưỡng.
+Where did you stay?|Bạn đã ở đâu?|We stayed at a [campsite].|Chúng tôi ở khu cắm trại.
+@ Ngủ ở đâu
+A|Where did you stay?|Bạn đã ở đâu?
+B|We stayed at a resort.|Chúng tôi ở khu nghỉ dưỡng.
+A|Wow! Was it expensive?|Ôi! Có đắt không?
+B|Yes, but it was fantastic.|Có, nhưng tuyệt vời.
+= Phương tiện
+plane|n|✈️|máy bay|Âm n cuối phải rõ.
+train|n|🚆|tàu hỏa|tr đọc gần như “ch” cong lưỡi.
+bus|n|🚌|xe buýt, xe khách|Âm s cuối phải nghe thấy.
+boat|n|⛴️|thuyền, tàu thủy|Âm t cuối phải ngắt.
+? How did you get there?|We went by [phương tiện].|by + phương tiện, không có a, the.
+How did you get there?|Bạn đến đó bằng gì?|We went by [plane].|Chúng tôi đi máy bay.
+How did you get there?|Bạn đến đó bằng gì?|We went by [train].|Chúng tôi đi tàu hỏa.
+How did you get there?|Bạn đến đó bằng gì?|We went by [bus].|Chúng tôi đi xe khách.
+How did you get there?|Bạn đến đó bằng gì?|We went by [boat].|Chúng tôi đi tàu thủy.
+@ Ra đảo
+A|We went to Phu Quoc.|Chúng tôi đi Phú Quốc.
+B|How did you get there?|Bạn đến đó bằng gì?
+A|We went by boat.|Chúng tôi đi tàu thủy.
+B|Next time, go by plane!|Lần sau đi máy bay đi!
+@@ Chuyến đi Sa Pa
+A|Where did you go last month?|Tháng trước bạn đi đâu?
+B|We went to Sa Pa.|Chúng tôi đi Sa Pa.
+A|How did you get there?|Bạn đến đó bằng gì?
+B|We went by train. It was fun.|Chúng tôi đi tàu hỏa. Vui lắm.
+A|Where did you stay?|Bạn đã ở đâu?
+B|We stayed at a small hotel.|Chúng tôi ở một khách sạn nhỏ.
+
+# 16
+> Dùng there are some; Tả căn hộ
+= Đồ số nhiều: there are some
+chairs|n|🪑|ghế|s cuối đọc /z/.
+lamps|n|💡|đèn bàn|ps đọc /ps/.
+shelves|n|📚|giá, kệ|Số ít: shelf.
+windows|n|🪟|cửa sổ|Nhấn WIN.
+? Are there any [đồ]?|Yes, there are some [đồ].|Câu hỏi dùng any, câu khẳng định dùng some.
+Are there any [chairs]?|Có ghế không?|Yes, there are some [chairs].|Có, có vài cái ghế.
+Are there any [lamps]?|Có đèn bàn không?|Yes, there are some [lamps].|Có, có vài cái đèn bàn.
+Are there any [shelves]?|Có kệ không?|Yes, there are some [shelves].|Có, có vài cái kệ.
+Are there any [windows]?|Có cửa sổ không?|Yes, there are some [windows].|Có, có vài cửa sổ.
+@ Hỏi thêm về phòng
+A|Are there any windows?|Có cửa sổ không ạ?
+B|Yes, there are some windows in the living room.|Có, phòng khách có vài cửa sổ.
+A|Are there any shelves?|Có kệ không ạ?
+B|No, there aren't.|Không có.
+= Tả căn hộ
+bright|adj|☀️|sáng sủa|gh câm: “brait”.
+comfortable|adj|🛋️|thoải mái|Ba âm: “CUMF-tər-bəl”.
+cheap|adj|💰|rẻ|Âm i dài.
+modern|adj|🏙️|hiện đại|Nhấn MOD.
+? Is your apartment [tính từ]?|Yes, it's very [tính từ].
+Is your apartment [bright]?|Căn hộ của bạn có sáng không?|Yes, it's very [bright].|Có, sáng lắm.
+Is your apartment [comfortable]?|Căn hộ của bạn có thoải mái không?|Yes, it's very [comfortable].|Có, thoải mái lắm.
+Is your apartment [cheap]?|Căn hộ của bạn có rẻ không?|Yes, it's very [cheap].|Có, rẻ lắm.
+Is your apartment [modern]?|Căn hộ của bạn có hiện đại không?|Yes, it's very [modern].|Có, hiện đại lắm.
+@ Chỗ ở mới
+A|Is your apartment modern?|Căn hộ của bạn có hiện đại không?
+B|No, but it's very comfortable.|Không, nhưng thoải mái lắm.
+A|Is it cheap?|Có rẻ không?
+B|Yes, it's very cheap.|Có, rẻ lắm.
+@@ Tìm người ở ghép
+A|I need a roommate.|Tôi cần tìm người ở ghép.
+B|Is your apartment bright?|Căn hộ của bạn có sáng không?
+A|Yes, it's very bright. There are some big windows.|Có, sáng lắm. Có vài cửa sổ lớn.
+B|Is there a microwave?|Có lò vi sóng không?
+A|Yes, there's a microwave.|Có, có lò vi sóng.
+B|Great! When can I see it?|Tuyệt! Khi nào tôi đến xem được?
+
+# 17
+> Nói hy vọng với hope to; Nói cảm xúc
+= Hy vọng: hope to
+buy a house|v|🏡|mua nhà|buy, bought.
+learn to drive|v|🚗|học lái xe|learn to + động từ.
+speak good English|v|🗣️|nói tiếng Anh tốt|speak + ngôn ngữ, không có the.
+live near the sea|v|🌊|sống gần biển|near, không có to.
+? What do you hope to do?|I hope to [việc].|hope to + động từ: hy vọng sẽ.
+What do you hope to do?|Bạn hy vọng sẽ làm gì?|I hope to [buy a house].|Tôi hy vọng sẽ mua nhà.
+What do you hope to do?|Bạn hy vọng sẽ làm gì?|I hope to [learn to drive].|Tôi hy vọng sẽ học lái xe.
+What do you hope to do?|Bạn hy vọng sẽ làm gì?|I hope to [speak good English].|Tôi hy vọng sẽ nói tiếng Anh tốt.
+What do you hope to do?|Bạn hy vọng sẽ làm gì?|I hope to [live near the sea].|Tôi hy vọng sẽ sống gần biển.
+@ Năm mới
+A|It's almost New Year. What do you hope to do?|Sắp năm mới rồi. Bạn hy vọng sẽ làm gì?
+B|I hope to speak good English.|Tôi hy vọng sẽ nói tiếng Anh tốt.
+A|Me too! And I hope to learn to drive.|Tôi cũng vậy! Và tôi hy vọng sẽ học lái xe.
+B|Good luck!|Chúc may mắn!
+= Cảm xúc về tương lai
+excited|adj|🤩|háo hức|Nhấn CI: ex-CI-ted.
+nervous|adj|😬|hồi hộp|Nhấn NER.
+worried|adj|😟|lo lắng|worried about + điều gì.
+happy|adj|😊|vui|Nhấn HA.
+? How do you feel about it?|I'm really [cảm xúc].|feel about + điều gì: cảm thấy thế nào về việc gì.
+How do you feel about it?|Bạn thấy thế nào về việc đó?|I'm really [excited].|Tôi rất háo hức.
+How do you feel about it?|Bạn thấy thế nào về việc đó?|I'm really [nervous].|Tôi rất hồi hộp.
+How do you feel about it?|Bạn thấy thế nào về việc đó?|I'm really [worried].|Tôi rất lo.
+How do you feel about it?|Bạn thấy thế nào về việc đó?|I'm really [happy].|Tôi rất vui.
+@ Ngày đầu đi làm
+A|I start my new job tomorrow.|Ngày mai tôi bắt đầu việc mới.
+B|How do you feel about it?|Bạn thấy thế nào về việc đó?
+A|I'm really excited, but I'm a little nervous, too.|Tôi rất háo hức, nhưng cũng hơi hồi hộp.
+B|You'll be great!|Bạn sẽ làm tốt thôi!
+@@ Sắp đi du học
+A|I'm going to study abroad.|Tôi sắp đi du học.
+B|Wow! How do you feel about it?|Ôi! Bạn thấy thế nào về việc đó?
+A|I'm really happy, but I'm a little worried, too.|Tôi rất vui, nhưng cũng hơi lo.
+B|What do you hope to do there?|Bạn hy vọng sẽ làm gì ở đó?
+A|I hope to speak good English and get a job.|Tôi hy vọng sẽ nói tiếng Anh tốt và tìm được việc.
+B|You can do it!|Bạn làm được mà!
+
+# 18
+> Nói về bốn mùa; Nghe dự báo thời tiết
+= Bốn mùa
+spring|n|🌸|mùa xuân|Ba phụ âm đầu: s-p-r.
+summer|n|🏖️|mùa hè|Nhấn SUM.
+fall|n|🍂|mùa thu|Người Anh nói autumn.
+winter|n|⛄|mùa đông|Nhấn WIN.
+? Do you like [mùa]?|Yes. [Mùa] is my favorite season.|season: mùa.
+Do you like [spring]?|Bạn có thích mùa xuân không?|Yes. [Spring] is my favorite season.|Có. Mùa xuân là mùa tôi thích nhất.
+Do you like [summer]?|Bạn có thích mùa hè không?|Yes. [Summer] is my favorite season.|Có. Mùa hè là mùa tôi thích nhất.
+Do you like [fall]?|Bạn có thích mùa thu không?|Yes. [Fall] is my favorite season.|Có. Mùa thu là mùa tôi thích nhất.
+Do you like [winter]?|Bạn có thích mùa đông không?|Yes. [Winter] is my favorite season.|Có. Mùa đông là mùa tôi thích nhất.
+@ Mùa yêu thích
+A|Do you like winter?|Bạn có thích mùa đông không?
+B|No, it's too cold.|Không, lạnh lắm.
+A|Do you like fall?|Bạn có thích mùa thu không?
+B|Yes. Fall is my favorite season.|Có. Mùa thu là mùa tôi thích nhất.
+= Dự báo thời tiết xấu
+a storm|n|⛈️|cơn bão|Cong lưỡi âm r.
+heavy rain|n|🌧️|mưa to|Mưa to dùng heavy, không dùng big.
+strong wind|n|🌬️|gió mạnh|Đủ cụm str.
+thick fog|n|🌫️|sương mù dày|th vô thanh /θ/.
+? Will there be [thời tiết xấu]?|Yes. There will be [thời tiết xấu] tonight.|There will be: sẽ có.
+Will there be [a storm]?|Sẽ có bão à?|Yes. There will be [a storm] tonight.|Ừ. Tối nay sẽ có bão.
+Will there be [heavy rain]?|Sẽ có mưa to à?|Yes. There will be [heavy rain] tonight.|Ừ. Tối nay sẽ có mưa to.
+Will there be [strong wind]?|Sẽ có gió mạnh à?|Yes. There will be [strong wind] tonight.|Ừ. Tối nay sẽ có gió mạnh.
+Will there be [thick fog]?|Sẽ có sương mù dày à?|Yes. There will be [thick fog] tonight.|Ừ. Tối nay sẽ có sương mù dày.
+@ Nghe dự báo
+A|Will there be a storm?|Sẽ có bão à?
+B|Yes. There will be a storm tonight.|Ừ. Tối nay sẽ có bão.
+A|Oh no. I have to work tonight.|Ôi không. Tối nay tôi phải đi làm.
+B|Take your raincoat with you.|Mang áo mưa theo đi.
+@@ Hoãn chuyến đi
+A|I love summer! Let's go to the beach tonight.|Tôi thích mùa hè lắm! Tối nay ra biển đi.
+B|Wait. Will there be heavy rain?|Khoan đã. Tối nay có mưa to không?
+A|Yes. There will be heavy rain tonight.|Có. Tối nay sẽ có mưa to.
+B|What's the weather like tomorrow?|Ngày mai thời tiết thế nào?
+A|It's sunny and hot.|Nắng và nóng.
+B|Good. Let's go tomorrow.|Tốt. Mai đi nhé.
+
+# 19
+> Nói đồ đang tìm; Hỏi cỡ đồ
+= Đồ đang tìm
+a gift|n|🎁|món quà|Đủ cụm ft cuối.
+a tie|n|👔|cà vạt|Đọc “tai”.
+a scarf|n|🧣|khăn quàng|Số nhiều: scarves.
+a belt|n|👖|thắt lưng|Đủ cụm lt cuối.
+? Can I help you?|Yes, I'm looking for [đồ].|Chỉ xem thôi thì nói: No, thanks. Just looking.
+Can I help you?|Tôi giúp gì được cho anh chị ạ?|Yes, I'm looking for [a gift].|Vâng, tôi đang tìm một món quà.
+Can I help you?|Tôi giúp gì được cho anh chị ạ?|Yes, I'm looking for [a tie].|Vâng, tôi đang tìm một cái cà vạt.
+Can I help you?|Tôi giúp gì được cho anh chị ạ?|Yes, I'm looking for [a scarf].|Vâng, tôi đang tìm một cái khăn quàng.
+Can I help you?|Tôi giúp gì được cho anh chị ạ?|Yes, I'm looking for [a belt].|Vâng, tôi đang tìm một cái thắt lưng.
+@ Vào cửa hàng
+A|Can I help you?|Tôi giúp gì được cho anh ạ?
+B|Yes, I'm looking for a tie.|Vâng, tôi đang tìm một cái cà vạt.
+A|How about this one? It's silk.|Cái này thì sao ạ? Nó bằng lụa.
+B|It's beautiful. How much is it?|Đẹp quá. Bao nhiêu tiền?
+= Cỡ đồ
+small|adj|🐭|cỡ nhỏ (S)|Âm a đọc như “aw”.
+medium|adj|🐱|cỡ vừa (M)|Nhấn ME.
+large|adj|🐘|cỡ lớn (L)|Âm cuối /dʒ/.
+extra large|adj|🦖|cỡ rất lớn (XL)|Nhấn EX.
+? Do you have this in [cỡ]?|Yes, we have it in [cỡ].|Hỏi cỡ, hỏi màu đều dùng in.
+Do you have this in [small]?|Cái này có cỡ nhỏ không?|Yes, we have it in [small].|Có, chúng tôi có cỡ nhỏ.
+Do you have this in [medium]?|Cái này có cỡ vừa không?|Yes, we have it in [medium].|Có, chúng tôi có cỡ vừa.
+Do you have this in [large]?|Cái này có cỡ lớn không?|Yes, we have it in [large].|Có, chúng tôi có cỡ lớn.
+Do you have this in [extra large]?|Cái này có cỡ rất lớn không?|Yes, we have it in [extra large].|Có, chúng tôi có cỡ rất lớn.
+@ Áo hơi chật
+A|This shirt is too tight. Do you have this in large?|Áo này chật quá. Có cỡ lớn không?
+B|Sorry, we don't have it in large.|Xin lỗi, cỡ lớn hết rồi ạ.
+A|Do you have this in extra large?|Có cỡ rất lớn không?
+B|Yes, we have it in extra large.|Có, chúng tôi có cỡ rất lớn.
+@@ Mua áo tặng bố
+A|Can I help you?|Tôi giúp gì được cho chị ạ?
+B|Yes, I'm looking for a gift for my father.|Vâng, tôi đang tìm một món quà cho bố.
+A|How about this shirt?|Áo này thì sao ạ?
+B|It's nice. Do you have this in medium?|Đẹp đấy. Có cỡ vừa không?
+A|Yes, we have it in medium.|Có, chúng tôi có cỡ vừa.
+B|Great. I'll take it.|Tuyệt. Tôi lấy cái này.
+
+# 20
+> Tả hình dạng; Kể đồ trong túi
+= Hình dạng
+round|adj|🔵|tròn|Đủ cụm nd cuối.
+square|adj|🟦|vuông|Đọc “skwer”.
+heart-shaped|adj|❤️|hình trái tim|danh từ + shaped: có hình …
+star-shaped|adj|⭐|hình ngôi sao|ed đọc /t/.
+? What shape is it?|It's [hình dạng].|shape: hình dạng.
+What shape is it?|Nó hình gì?|It's [round].|Nó hình tròn.
+What shape is it?|Nó hình gì?|It's [square].|Nó hình vuông.
+What shape is it?|Nó hình gì?|It's [heart-shaped].|Nó hình trái tim.
+What shape is it?|Nó hình gì?|It's [star-shaped].|Nó hình ngôi sao.
+@ Mất móc khóa
+A|I lost my key ring.|Tôi làm mất móc khóa.
+B|What shape is it?|Nó hình gì?
+A|It's heart-shaped.|Nó hình trái tim.
+B|Is this yours?|Cái này của bạn à?
+= Đồ bên trong
+credit card|n|💳|thẻ tín dụng|Nhấn CRE.
+notebook|n|📓|sổ tay|note + book. Không phải máy tính.
+camera|n|📷|máy ảnh|Đọc “CAM-rə”.
+headphones|n|🎧|tai nghe|Luôn số nhiều, nhấn HEAD.
+? What's in your bag?|I have my [đồ] and some money.|What's = What is.
+What's in your bag?|Trong túi của bạn có gì?|I have my [credit card] and some money.|Tôi có thẻ tín dụng và một ít tiền.
+What's in your bag?|Trong túi của bạn có gì?|I have my [notebook] and some money.|Tôi có sổ tay và một ít tiền.
+What's in your bag?|Trong túi của bạn có gì?|I have my [camera] and some money.|Tôi có máy ảnh và một ít tiền.
+What's in your bag?|Trong túi của bạn có gì?|I have my [headphones] and some money.|Tôi có tai nghe và một ít tiền.
+@ Kiểm tra túi
+A|I think this is my bag.|Tôi nghĩ đây là túi của tôi.
+B|What's in your bag?|Trong túi của chị có gì?
+A|I have my camera and some money.|Tôi có máy ảnh và một ít tiền.
+B|Yes, this is yours.|Vâng, đúng túi của chị.
+@@ Nhận lại túi
+A|I left my bag on the bus.|Tôi để quên túi trên xe buýt.
+B|What does it look like?|Nó trông thế nào ạ?
+A|It's a small, plain bag.|Đó là cái túi nhỏ, trơn một màu.
+B|What shape is it?|Nó hình gì ạ?
+A|It's round.|Nó hình tròn.
+B|What's in your bag?|Trong túi của chị có gì?
+A|I have my credit card and some money.|Tôi có thẻ tín dụng và một ít tiền.
+B|Here you are!|Của chị đây!
+
+# 21
+> Hỏi cách đi tiện nhất; Hỏi bước tiếp theo
+= Cách đi
+walk|v|🚶|đi bộ|Chữ l câm: “wawk”.
+take a taxi|v|🚕|đi taxi|Đi xe nào cũng dùng take.
+take the bus|v|🚌|đi xe buýt|Tuyến quen thuộc dùng the.
+take the subway|v|🚇|đi tàu điện ngầm|Nhấn SUB.
+? What's the best way to get there?|You should [cách đi].|the best way: cách tốt nhất.
+What's the best way to get there?|Đến đó bằng cách nào tiện nhất?|You should [walk].|Bạn nên đi bộ.
+What's the best way to get there?|Đến đó bằng cách nào tiện nhất?|You should [take a taxi].|Bạn nên đi taxi.
+What's the best way to get there?|Đến đó bằng cách nào tiện nhất?|You should [take the bus].|Bạn nên đi xe buýt.
+What's the best way to get there?|Đến đó bằng cách nào tiện nhất?|You should [take the subway].|Bạn nên đi tàu điện ngầm.
+@ Gần hay xa
+A|What's the best way to get to the museum?|Đến bảo tàng bằng cách nào tiện nhất?
+B|You should walk. It's close.|Bạn nên đi bộ. Gần lắm.
+A|What's the best way to get to the airport?|Đến sân bay bằng cách nào tiện nhất?
+B|You should take the bus.|Bạn nên đi xe buýt.
+= Bước tiếp theo
+cross the street|v|🚸|băng qua đường|Đủ cụm str.
+go through the park|v|🌳|đi xuyên qua công viên|through đọc “thru”.
+go past the school|v|🏫|đi qua trường học|past: đi ngang qua.
+go over the bridge|v|🌉|đi qua cầu|over: đi lên trên và qua.
+? What do I do next?|Next, [bước đi].|Câu chỉ đường bắt đầu thẳng bằng động từ.
+What do I do next?|Tiếp theo tôi làm gì?|Next, [cross the street].|Tiếp theo, băng qua đường.
+What do I do next?|Tiếp theo tôi làm gì?|Next, [go through the park].|Tiếp theo, đi xuyên qua công viên.
+What do I do next?|Tiếp theo tôi làm gì?|Next, [go past the school].|Tiếp theo, đi qua trường học.
+What do I do next?|Tiếp theo tôi làm gì?|Next, [go over the bridge].|Tiếp theo, đi qua cầu.
+@ Chỉ đường qua điện thoại
+A|I'm at the corner. What do I do next?|Tôi đang ở góc đường. Tiếp theo tôi làm gì?
+B|Next, cross the street.|Tiếp theo, băng qua đường.
+A|Okay. And then?|Được. Rồi sao nữa?
+B|Go past the school. My house is on the left.|Đi qua trường học. Nhà tôi ở bên trái.
+@@ Đến siêu thị mới
+A|What's the best way to get to the supermarket?|Đến siêu thị bằng cách nào tiện nhất?
+B|You should walk. Go straight for two blocks.|Bạn nên đi bộ. Đi thẳng hai dãy phố.
+A|What do I do next?|Tiếp theo tôi làm gì?
+B|Next, go through the park.|Tiếp theo, đi xuyên qua công viên.
+A|Do I turn left at the traffic light?|Tôi rẽ trái ở đèn giao thông à?
+B|Yes. It's across from the bank.|Vâng. Nó đối diện ngân hàng.
+
+# 22
+> Giới thiệu người quen; Nói ai dễ gần
+= Người quanh ta
+neighbor|n|🏘️|hàng xóm|gh câm: “NAY-bər”.
+roommate|n|🛏️|bạn cùng phòng|room + mate.
+coworker|n|👔|đồng nghiệp|Nhấn CO.
+classmate|n|🎒|bạn cùng lớp|class + mate.
+? Who's that?|That's my [quan hệ], Nam.
+Who's that?|Kia là ai thế?|That's my [neighbor], Nam.|Đó là Nam, hàng xóm của tôi.
+Who's that?|Kia là ai thế?|That's my [roommate], Nam.|Đó là Nam, bạn cùng phòng của tôi.
+Who's that?|Kia là ai thế?|That's my [coworker], Nam.|Đó là Nam, đồng nghiệp của tôi.
+Who's that?|Kia là ai thế?|That's my [classmate], Nam.|Đó là Nam, bạn cùng lớp của tôi.
+@ Ở bữa tiệc
+A|Who's that?|Kia là ai thế?
+B|That's my coworker, Nam.|Đó là Nam, đồng nghiệp của tôi.
+A|Is he serious?|Anh ấy có nghiêm túc không?
+B|No, he's really funny!|Không, anh ấy rất hài hước!
+= Dễ gần hay không: easy to
+talk to|v|💬|nói chuyện cùng|Giữ to ở cuối câu.
+work with|v|🤝|làm việc cùng|Giữ with ở cuối câu.
+live with|v|🏠|sống cùng|live đọc /lɪv/, i ngắn.
+get along with|v|🫂|hòa hợp với|get along with + ai.
+? Is he easy to [động từ]?|Yes, he's very easy to [động từ].|Động từ giữ nguyên to hoặc with ở cuối.
+Is he easy to [talk to]?|Anh ấy có dễ nói chuyện không?|Yes, he's very easy to [talk to].|Có, anh ấy rất dễ nói chuyện.
+Is he easy to [work with]?|Anh ấy có dễ làm việc cùng không?|Yes, he's very easy to [work with].|Có, anh ấy rất dễ làm việc cùng.
+Is he easy to [live with]?|Anh ấy có dễ sống cùng không?|Yes, he's very easy to [live with].|Có, anh ấy rất dễ sống cùng.
+Is he easy to [get along with]?|Anh ấy có dễ hòa hợp không?|Yes, he's very easy to [get along with].|Có, anh ấy rất dễ hòa hợp.
+@ Đồng nghiệp mới
+A|How's your new coworker? Is he easy to work with?|Đồng nghiệp mới thế nào? Anh ấy có dễ làm việc cùng không?
+B|Yes, he's very easy to work with.|Có, anh ấy rất dễ làm việc cùng.
+A|Is he easy to talk to?|Anh ấy có dễ nói chuyện không?
+B|Not really. He's a little shy.|Không hẳn. Anh ấy hơi nhút nhát.
+@@ Xem ảnh lớp
+A|Who's that?|Kia là ai thế?
+B|That's my classmate, Nam.|Đó là Nam, bạn cùng lớp của tôi.
+A|What's he like?|Anh ấy là người thế nào?
+B|He's really kind. He always helps people.|Anh ấy rất tốt bụng. Anh ấy luôn giúp người khác.
+A|Is he easy to talk to?|Anh ấy có dễ nói chuyện không?
+B|Yes, he's very easy to talk to.|Có, anh ấy rất dễ nói chuyện.
+
+# 23
+> Nói điểm chưa hay; Nói nơi nổi tiếng về gì
+= Điểm chưa hay
+traffic|n|🚗|xe cộ|Không đếm được, không thêm s.
+noise|n|📢|tiếng ồn|Âm cuối /z/.
+pollution|n|🏭|ô nhiễm|Nhấn LU: po-LU-tion.
+crime|n|🚓|tội phạm|Âm m cuối phải khép môi.
+? Is there a lot of [vấn đề]?|Yes, there's a lot of [vấn đề].|a lot of: nhiều, dùng được với danh từ không đếm được.
+Is there a lot of [traffic]?|Có đông xe không?|Yes, there's a lot of [traffic].|Có, đông xe lắm.
+Is there a lot of [noise]?|Có ồn không?|Yes, there's a lot of [noise].|Có, ồn lắm.
+Is there a lot of [pollution]?|Có ô nhiễm nhiều không?|Yes, there's a lot of [pollution].|Có, ô nhiễm nhiều lắm.
+Is there a lot of [crime]?|Có nhiều tội phạm không?|Yes, there's a lot of [crime].|Có, nhiều tội phạm lắm.
+@ Sống ở trung tâm
+A|Is there a lot of noise in your area?|Khu bạn ở có ồn không?
+B|Yes, there's a lot of noise.|Có, ồn lắm.
+A|Is there a lot of crime?|Có nhiều tội phạm không?
+B|No, it's very safe.|Không, an toàn lắm.
+= Nổi tiếng về gì
+food|n|🍜|đồ ăn|Âm u dài.
+beaches|n|🏖️|bãi biển|es đọc /ɪz/.
+old buildings|n|🏛️|nhà cổ|Chữ u câm: “BIL-dings”.
+festivals|n|🎆|lễ hội|Nhấn FES.
+? What's your city famous for?|It's famous for its [điểm nổi tiếng].|famous for + danh từ.
+What's your city famous for?|Thành phố bạn nổi tiếng về gì?|It's famous for its [food].|Nổi tiếng về đồ ăn.
+What's your city famous for?|Thành phố bạn nổi tiếng về gì?|It's famous for its [beaches].|Nổi tiếng về bãi biển.
+What's your city famous for?|Thành phố bạn nổi tiếng về gì?|It's famous for its [old buildings].|Nổi tiếng về nhà cổ.
+What's your city famous for?|Thành phố bạn nổi tiếng về gì?|It's famous for its [festivals].|Nổi tiếng về lễ hội.
+@ Quê tôi
+A|What's your city famous for?|Thành phố bạn nổi tiếng về gì?
+B|It's famous for its food. What's your city famous for?|Nổi tiếng về đồ ăn. Còn thành phố của bạn?
+A|It's famous for its beaches.|Nổi tiếng về bãi biển.
+B|Let's visit your city!|Đi thăm thành phố của bạn đi!
+@@ Du khách hỏi chuyện
+A|This is my first time here. What's Hoi An famous for?|Đây là lần đầu tôi đến. Hội An nổi tiếng về gì?
+B|It's famous for its old buildings.|Nổi tiếng về nhà cổ.
+A|Is there a lot of traffic?|Có đông xe không?
+B|No, it's very quiet.|Không, yên tĩnh lắm.
+A|What should I see?|Tôi nên xem gì?
+B|You should see the night market.|Bạn nên đi chợ đêm.
+
+# 24
+> Kể chuyện đã xảy ra; Nói cách giữ sức khỏe
+= Kể lại tai nạn nhỏ
+fell down|v|🤸|bị ngã|fall, fell.
+cut my finger|v|🔪|đứt tay|cut: quá khứ vẫn là cut.
+twisted my ankle|v|🦶|trẹo mắt cá chân|ed đọc /ɪd/.
+burned my hand|v|🔥|bỏng tay|ed đọc /d/.
+? What happened?|I [việc đã xảy ra].|Kể việc đã xảy ra: dùng quá khứ.
+What happened?|Có chuyện gì thế?|I [fell down].|Tôi bị ngã.
+What happened?|Có chuyện gì thế?|I [cut my finger].|Tôi bị đứt tay.
+What happened?|Có chuyện gì thế?|I [twisted my ankle].|Tôi bị trẹo mắt cá chân.
+What happened?|Có chuyện gì thế?|I [burned my hand].|Tôi bị bỏng tay.
+@ Trong bếp
+A|Ouch!|Ối!
+B|What happened?|Có chuyện gì thế?
+A|I cut my finger.|Tôi bị đứt tay.
+B|Sit down. I'll help you.|Ngồi xuống. Tôi giúp cho.
+= Giữ sức khỏe
+exercise|v|🏋️|tập thể dục|Nhấn EX.
+eat fruit|v|🍎|ăn hoa quả|fruit: không thêm s.
+take vitamins|v|💊|uống vitamin|Uống thuốc dùng take, không dùng drink.
+go for a walk|v|🚶|đi dạo|Chữ l trong walk câm.
+? How do you stay healthy?|I [thói quen] every day.|stay healthy: giữ sức khỏe.
+How do you stay healthy?|Bạn giữ sức khỏe thế nào?|I [exercise] every day.|Ngày nào tôi cũng tập thể dục.
+How do you stay healthy?|Bạn giữ sức khỏe thế nào?|I [eat fruit] every day.|Ngày nào tôi cũng ăn hoa quả.
+How do you stay healthy?|Bạn giữ sức khỏe thế nào?|I [take vitamins] every day.|Ngày nào tôi cũng uống vitamin.
+How do you stay healthy?|Bạn giữ sức khỏe thế nào?|I [go for a walk] every day.|Ngày nào tôi cũng đi dạo.
+@ Bí quyết của bà
+A|Grandma, how do you stay healthy?|Bà ơi, bà giữ sức khỏe thế nào?
+B|I eat fruit every day.|Ngày nào bà cũng ăn hoa quả.
+A|Do you exercise?|Bà có tập thể dục không?
+B|Yes. I go for a walk every day.|Có. Ngày nào bà cũng đi dạo.
+@@ Sau giờ tập
+A|Are you okay? What happened?|Bạn ổn không? Có chuyện gì thế?
+B|I fell down. My arm hurts.|Tôi bị ngã. Tôi đau cánh tay.
+A|You should see a doctor.|Bạn nên đi khám.
+B|Okay. You're never sick. How do you stay healthy?|Được. Bạn chẳng ốm bao giờ. Bạn giữ sức khỏe thế nào?
+A|I exercise every day.|Ngày nào tôi cũng tập thể dục.
+B|I should do that, too!|Tôi cũng nên làm thế!

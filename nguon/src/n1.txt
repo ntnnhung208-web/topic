@@ -1,0 +1,316 @@
+# 1|Introductions and Names|Giới thiệu và tên|👋🪪📧📱
+> Hỏi và nói tên, email, số điện thoại; Nhờ nhắc lại khi nghe chưa rõ; Nhận ra người quen
+= Thông tin cá nhân
+first name|n|🪪|tên|Tên đứng trước ở Mỹ: Trang Nguyen, Trang là first name.
+last name|n|👨‍👩‍👧|họ|Còn gọi là family name hoặc surname.
+email address|n|📧|địa chỉ email|@ đọc là “at”, dấu chấm đọc là “dot”.
+phone number|n|📱|số điện thoại|Đọc từng số một. Số 0 đọc là “zero” hoặc “oh”.
+? What's your [thông tin]?|My [thông tin] is [câu trả lời].
+What's your [first name]?|Tên bạn là gì?|My [first name] is [Trang].|Tên tôi là Trang.
+What's your [last name]?|Họ của bạn là gì?|My [last name] is [Nguyen].|Họ của tôi là Nguyễn.
+What's your [email address]?|Địa chỉ email của bạn là gì?|My [email address] is [trang@mail.com].|Email của tôi là trang@mail.com.
+What's your [phone number]?|Số điện thoại của bạn là gì?|My [phone number] is [555-0142].|Số của tôi là 555-0142.
+@ Đăng ký lớp yoga
+A|Hi. What's your first name?|Chào bạn. Tên bạn là gì?
+B|My first name is Nam.|Tên tôi là Nam.
+A|And what's your phone number?|Còn số điện thoại của bạn?
+B|My phone number is 555-0142.|Số của tôi là 555-0142.
+= Nhờ giúp khi nghe chưa rõ
+spell|v|🔤|đánh vần|Giữ lưỡi ở âm l cuối.
+repeat|v|🔁|nhắc lại|Nhấn âm hai: re-PEAT.
+check|v|✅|kiểm tra|Âm ch bật hơi, âm k cuối nhẹ.
+type|v|⌨️|gõ (bàn phím)|Đọc “taip”, có âm p cuối.
+? Could you [động từ] that, please?|Sure. I'll [động từ] it for you.
+Could you [spell] that, please?|Bạn đánh vần giúp tôi nhé?|Sure. I'll [spell] it for you.|Được. Để tôi đánh vần cho bạn.
+Could you [repeat] that, please?|Bạn nhắc lại giúp tôi nhé?|Sure. I'll [repeat] it for you.|Được. Để tôi nhắc lại cho bạn.
+Could you [check] that, please?|Bạn kiểm tra giúp tôi nhé?|Sure. I'll [check] it for you.|Được. Để tôi kiểm tra cho bạn.
+Could you [type] that, please?|Bạn gõ giúp tôi nhé?|Sure. I'll [type] it for you.|Được. Để tôi gõ cho bạn.
+@ Nghe nhầm tên
+A|What's your last name?|Họ của bạn là gì?
+B|My last name is Nguyen.|Họ của tôi là Nguyễn.
+A|Could you spell that, please?|Bạn đánh vần giúp tôi nhé?
+B|Sure. I'll spell it for you. N, G, U, Y, E, N.|Được. Để tôi đánh vần cho bạn. N, G, U, Y, E, N.
+= Nơi đã gặp nhau
+work|n|💼|chỗ làm|at work: ở chỗ làm, không có the.
+university|n|🎓|trường đại học|Nhấn VER: u-ni-VER-si-ty.
+the gym|n|🏋️|phòng tập|gym đọc “dʒim”, luôn đi với the.
+a party|n|🎉|bữa tiệc|Nhấn PAR.
+? Do I know you from [nơi]?|Yes. We met at [nơi].
+Do I know you from [work]?|Mình quen nhau ở chỗ làm phải không?|Yes. We met at [work].|Đúng rồi. Mình gặp nhau ở chỗ làm.
+Do I know you from [university]?|Mình quen nhau ở đại học phải không?|Yes. We met at [university].|Đúng rồi. Mình gặp nhau ở đại học.
+Do I know you from [the gym]?|Mình quen nhau ở phòng tập phải không?|Yes. We met at [the gym].|Đúng rồi. Mình gặp nhau ở phòng tập.
+Do I know you from [a party]?|Mình quen nhau ở bữa tiệc phải không?|Yes. We met at [a party].|Đúng rồi. Mình gặp nhau ở một bữa tiệc.
+@ Gặp người quen
+A|Hi! Do I know you from work?|Chào bạn! Mình quen nhau ở chỗ làm phải không?
+B|No, we met at the gym. I'm Nam.|Không, mình gặp nhau ở phòng tập. Mình là Nam.
+A|Oh, right! Nice to see you again, Nam.|À đúng rồi! Rất vui gặp lại bạn, Nam.
+B|Nice to see you too.|Mình cũng rất vui gặp lại bạn.
+-- Đăng ký, đặt chỗ
+register|đăng ký
+reservation|đặt chỗ trước
+check in|làm thủ tục nhận phòng
+assignment|bài tập được giao
+semester|học kỳ
+department|phòng ban
+accounting|kế toán
+weekend|cuối tuần
+-- Câu xã giao
+It's nice to meet you.|Rất vui được gặp bạn.
+Pretty good.|Khá ổn.
+Wait a minute.|Đợi chút đã.
+by the way|nhân tiện
+give someone a call|gọi điện cho ai
+get together|gặp gỡ, tụ tập
+@@ Buổi đầu ở lớp yoga
+A|Hi! Do I know you from university?|Chào bạn! Mình quen nhau ở đại học phải không?
+B|Yes. We met at university. My first name is Ken.|Đúng rồi. Mình gặp nhau ở đại học. Tên mình là Ken.
+A|Ben? Could you repeat that, please?|Ben à? Bạn nhắc lại giúp mình nhé?
+B|Sure. I'll spell it for you. K, E, N.|Được. Để mình đánh vần cho bạn. K, E, N.
+A|Got it, Ken! What's your phone number?|Nhớ rồi, Ken! Số điện thoại của bạn là gì?
+B|My phone number is 555-0142.|Số của mình là 555-0142.
+~~ Nối âm|Phụ âm cuối nối thẳng sang nguyên âm đầu của từ sau.
+My name is Ken.|name is đọc liền: “nây-miz”
+We met at work.|met at đọc liền: “me-tət”
+I'll spell it for you.|spell it đọc liền: “spe-lit”
+
+# 2|Describing People|Miêu tả người|👩‍🦱🧔👓📏
+> Tả dáng người với be; Tả mái tóc với have; Đoán tuổi của người khác
+= Dáng người
+tall|adj|🦒|cao|Dùng cho người, cây, tòa nhà.
+short|adj|📏|thấp|Cũng có nghĩa là ngắn (tóc, quần áo).
+slim|adj|🧍|thon gọn|Lịch sự hơn thin (gầy).
+good-looking|adj|😎|ưa nhìn|Dùng được cho cả nam và nữ.
+? Is he [tính từ]?|Yes, he's very [tính từ].
+Is he [tall]?|Anh ấy có cao không?|Yes, he's very [tall].|Có, anh ấy rất cao.
+Is he [short]?|Anh ấy có thấp không?|Yes, he's very [short].|Có, anh ấy rất thấp.
+Is he [slim]?|Anh ấy có thon gọn không?|Yes, he's very [slim].|Có, anh ấy rất thon gọn.
+Is he [good-looking]?|Anh ấy có ưa nhìn không?|Yes, he's very [good-looking].|Có, anh ấy rất ưa nhìn.
+@ Anh trai của bạn
+A|Tell me about your brother. Is he tall?|Kể về anh trai bạn đi. Anh ấy có cao không?
+B|Yes, he's very tall.|Có, anh ấy rất cao.
+A|Is he good-looking?|Anh ấy có ưa nhìn không?
+B|Yes, he's very good-looking!|Có, anh ấy rất ưa nhìn!
+= Mái tóc
+long|adj|💇|dài|Trái nghĩa: short.
+straight|adj|➖|thẳng|gh câm, đọc “strate”.
+curly|adj|👩‍🦱|xoăn|Nhấn CUR, cong lưỡi âm r.
+blond|adj|👱|vàng (tóc)|Âm d cuối rất nhẹ.
+? Does she have [tính từ] hair?|Yes, she has [tính từ] hair.
+Does she have [long] hair?|Cô ấy có tóc dài không?|Yes, she has [long] hair.|Có, cô ấy có tóc dài.
+Does she have [straight] hair?|Cô ấy có tóc thẳng không?|Yes, she has [straight] hair.|Có, cô ấy có tóc thẳng.
+Does she have [curly] hair?|Cô ấy có tóc xoăn không?|Yes, she has [curly] hair.|Có, cô ấy có tóc xoăn.
+Does she have [blond] hair?|Cô ấy có tóc vàng không?|Yes, she has [blond] hair.|Có, cô ấy có tóc vàng.
+@ Cô giáo mới
+A|Is that your new teacher? Does she have long hair?|Kia là cô giáo mới của bạn à? Cô ấy có tóc dài không?
+B|Yes, she has long hair.|Có, cô ấy có tóc dài.
+A|Does she have curly hair?|Cô ấy có tóc xoăn không?
+B|No, she has straight hair.|Không, cô ấy có tóc thẳng.
+= Độ tuổi
+teens|n|🧒|tuổi 13 đến 19|Các số có đuôi -teen: thirteen … nineteen.
+twenties|n|🧑|tuổi 20 đến 29|Luôn có s: twenties, không phải twenty.
+thirties|n|🧔|tuổi 30 đến 39|Âm th: đặt lưỡi giữa hai răng.
+forties|n|👨|tuổi 40 đến 49|Viết forty, không có chữ u.
+? Is he in his [độ tuổi]?|I think he's in his [độ tuổi].
+Is he in his [teens]?|Cậu ấy ở tuổi 13 đến 19 à?|I think he's in his [teens].|Tôi nghĩ cậu ấy ở tuổi 13 đến 19.
+Is he in his [twenties]?|Anh ấy ngoài hai mươi à?|I think he's in his [twenties].|Tôi nghĩ anh ấy ngoài hai mươi.
+Is he in his [thirties]?|Anh ấy ngoài ba mươi à?|I think he's in his [thirties].|Tôi nghĩ anh ấy ngoài ba mươi.
+Is he in his [forties]?|Anh ấy ngoài bốn mươi à?|I think he's in his [forties].|Tôi nghĩ anh ấy ngoài bốn mươi.
+@ Sếp mới
+A|Is your new boss in his forties?|Sếp mới của bạn ngoài bốn mươi à?
+B|No. I think he's in his thirties.|Không. Tôi nghĩ anh ấy ngoài ba mươi.
+A|Is he tall?|Anh ấy có cao không?
+B|Yes, he's very tall.|Có, anh ấy rất cao.
+-- Tóc: màu và độ dài
+shoulder-length|dài ngang vai
+dark brown|nâu đậm
+light brown|nâu nhạt
+short hair|tóc ngắn
+-- Từ chỉ người và ngoại hình
+age|tuổi
+height|chiều cao
+average height|cao trung bình
+glasses|kính mắt
+cute|dễ thương
+pretty|xinh
+cousin|anh chị em họ
+kid|đứa trẻ
+-- Cụm trong bài nghe
+almost 25|gần 25 tuổi
+look about 17|trông tầm 17 tuổi
+lost|bị lạc
+rock band|ban nhạc rock
+drive someone crazy|làm ai phát điên
+wear glasses|đeo kính
+@@ Đón em họ ở sân bay
+A|Can you pick up my cousin? She's at the airport.|Bạn đón em họ mình được không? Em ấy ở sân bay.
+B|Sure. Is she tall?|Được. Em ấy có cao không?
+A|Yes, she's very tall.|Có, em ấy rất cao.
+B|Does she have long hair?|Em ấy có tóc dài không?
+A|Yes, she has long hair. She has curly hair, too.|Có, em ấy có tóc dài. Tóc cũng xoăn nữa.
+B|Is she in her teens?|Em ấy ở tuổi 13 đến 19 à?
+A|No, she's in her twenties.|Không, em ấy ngoài hai mươi.
+~~ Lên giọng, xuống giọng|Câu hỏi Yes/No lên giọng ở cuối, câu trả lời xuống giọng.
+Is he tall?|lên giọng ở tall
+Yes, he's very tall.|xuống giọng ở tall
+Does she have long hair?|lên giọng ở hair
+
+# 3|Clothes|Quần áo|👕👖👗🧣
+> Xin thử một món đồ; Xin thử đồ đi theo đôi, theo bộ; Nói đồ chật, rộng, dài, ngắn
+= Đồ số ít: dùng this
+shirt|n|👔|áo sơ mi|Cong lưỡi âm r, đừng đọc thành “short”.
+jacket|n|🧥|áo khoác|Nhấn JACK, âm t cuối nhẹ.
+dress|n|👗|váy liền|skirt là chân váy, dress là váy liền.
+suit|n|🤵|bộ com lê|Đọc “sut” dài, chữ i câm.
+? Can I try on this [đồ]?|Sure. This [đồ] looks great on you.|Một món thì dùng this và looks, có s.
+Can I try on this [shirt]?|Tôi thử áo sơ mi này được không?|Sure. This [shirt] looks great on you.|Được. Áo sơ mi này rất hợp với bạn.
+Can I try on this [jacket]?|Tôi thử áo khoác này được không?|Sure. This [jacket] looks great on you.|Được. Áo khoác này rất hợp với bạn.
+Can I try on this [dress]?|Tôi thử váy này được không?|Sure. This [dress] looks great on you.|Được. Váy này rất hợp với bạn.
+Can I try on this [suit]?|Tôi thử bộ com lê này được không?|Sure. This [suit] looks great on you.|Được. Bộ com lê này rất hợp với bạn.
+@ Chọn váy
+A|Hi. Can I try on this dress?|Chào bạn. Tôi thử váy này được không?
+B|Sure. Here you are.|Được ạ. Của bạn đây.
+A|What do you think?|Bạn thấy sao?
+B|This dress looks great on you.|Váy này rất hợp với bạn.
+= Đồ số nhiều: dùng these
+jeans|n|👖|quần bò|Một chiếc quần cũng dùng số nhiều.
+shorts|n|🩳|quần soóc|Luôn có s.
+sneakers|n|👟|giày thể thao|Một đôi: a pair of sneakers.
+sandals|n|👡|dép quai, xăng đan|Nhấn SAN.
+? Can I try on these [đồ]?|Sure. These [đồ] look great on you.|Đồ theo đôi thì dùng these và look, không có s.
+Can I try on these [jeans]?|Tôi thử quần bò này được không?|Sure. These [jeans] look great on you.|Được. Quần bò này rất hợp với bạn.
+Can I try on these [shorts]?|Tôi thử quần soóc này được không?|Sure. These [shorts] look great on you.|Được. Quần soóc này rất hợp với bạn.
+Can I try on these [sneakers]?|Tôi thử đôi giày thể thao này được không?|Sure. These [sneakers] look great on you.|Được. Đôi giày thể thao này rất hợp với bạn.
+Can I try on these [sandals]?|Tôi thử đôi xăng đan này được không?|Sure. These [sandals] look great on you.|Được. Đôi xăng đan này rất hợp với bạn.
+@ Thử giày
+A|Can I try on these sneakers?|Tôi thử đôi giày thể thao này được không?
+B|Sure. What size are you?|Được ạ. Bạn đi cỡ bao nhiêu?
+A|I'm a size eight.|Tôi đi cỡ tám.
+B|Here you are. These sneakers look great on you.|Của bạn đây. Đôi giày này rất hợp với bạn.
+= Vừa hay không vừa
+tight|adj|🤏|chật|Trái nghĩa: loose (rộng).
+big|adj|🐘|rộng, to|Nói về cỡ quần áo.
+long|adj|📏|dài|ng cuối đọc /ŋ/, không thêm âm g.
+short|adj|✂️|ngắn|Trái nghĩa: long.
+? Are they too [tính từ]?|Yes, they're too [tính từ].|too là “quá” theo nghĩa không ổn.
+Are they too [tight]?|Nó có chật quá không?|Yes, they're too [tight].|Có, chật quá.
+Are they too [big]?|Nó có rộng quá không?|Yes, they're too [big].|Có, rộng quá.
+Are they too [long]?|Nó có dài quá không?|Yes, they're too [long].|Có, dài quá.
+Are they too [short]?|Nó có ngắn quá không?|Yes, they're too [short].|Có, ngắn quá.
+@ Trong phòng thử đồ
+A|How are the jeans? Are they too tight?|Quần bò thế nào? Có chật quá không?
+B|No, but they're too long.|Không, nhưng dài quá.
+A|Do you want to try on these shorts?|Bạn muốn thử quần soóc này không?
+B|Yes, please.|Có, cảm ơn.
+-- Đồ mặc khác
+T-shirt|áo phông
+blouse|áo kiểu nữ
+skirt|chân váy
+pants|quần dài
+windbreaker|áo gió
+boots|bốt
+-- Phụ kiện
+hat|mũ
+scarf|khăn quàng
+tie|cà vạt
+glasses|kính mắt
+shoulder bag|túi đeo vai
+necklace|vòng cổ
+earrings|khuyên tai
+ring|nhẫn
+-- Khi thử đồ
+try on|mặc thử
+fit|vừa người
+comfortable|thoải mái
+muscles|cơ bắp
+@@ Mua đồ đi tiệc
+A|Can I try on this shirt?|Tôi thử áo sơ mi này được không?
+B|Sure. This shirt looks great on you.|Được ạ. Áo này rất hợp với bạn.
+A|Thanks. Can I try on these jeans?|Cảm ơn. Tôi thử quần bò này được không?
+B|Sure. Are they too tight?|Được ạ. Có chật quá không?
+A|Yes, they're too tight.|Có, chật quá.
+B|Here's a bigger size. These jeans look great on you.|Cỡ lớn hơn đây ạ. Quần này rất hợp với bạn.
+~~ Đuôi s số nhiều|Sau âm vô thanh đọc /s/, sau âm hữu thanh đọc /z/, sau s, sh, ch, x đọc /ɪz/.
+jackets|/s/
+shorts|/s/
+jeans|/z/
+sandals|/z/
+dresses|/ɪz/
+watches|/ɪz/
+
+# 8|Sports and Exercise|Thể thao và tập luyện|⚽🏀🏊🚴
+> Nói môn bóng với play; Nói tần suất tập với go; Nói mức độ thích
+= Môn có bóng: play
+soccer|n|⚽|bóng đá|Người Anh gọi là football.
+basketball|n|🏀|bóng rổ|Nhấn BAS.
+volleyball|n|🏐|bóng chuyền|Âm v: răng trên chạm môi dưới.
+tennis|n|🎾|quần vợt|Nhấn TEN.
+? Do you play [môn có bóng]?|Yes. I play [môn có bóng] after work.
+Do you play [soccer]?|Bạn có chơi bóng đá không?|Yes. I play [soccer] after work.|Có. Tôi chơi bóng đá sau giờ làm.
+Do you play [basketball]?|Bạn có chơi bóng rổ không?|Yes. I play [basketball] after work.|Có. Tôi chơi bóng rổ sau giờ làm.
+Do you play [volleyball]?|Bạn có chơi bóng chuyền không?|Yes. I play [volleyball] after work.|Có. Tôi chơi bóng chuyền sau giờ làm.
+Do you play [tennis]?|Bạn có chơi quần vợt không?|Yes. I play [tennis] after work.|Có. Tôi chơi quần vợt sau giờ làm.
+@ Đồng nghiệp mới
+A|Do you play soccer?|Bạn có chơi bóng đá không?
+B|No, I don't. Do you?|Không. Còn bạn?
+A|Yes. I play soccer after work. Do you play tennis?|Có. Tôi chơi bóng đá sau giờ làm. Bạn có chơi quần vợt không?
+B|Yes. I play tennis after work, too.|Có. Tôi cũng chơi quần vợt sau giờ làm.
+= Môn không có bóng: go
+swimming|n|🏊|bơi|Đi với go: go swimming.
+running|n|🏃|chạy bộ|Viết hai chữ n: running.
+cycling|n|🚴|đạp xe|Nói cách khác: ride a bike.
+skiing|n|⛷️|trượt tuyết|Viết hai chữ i: skiing.
+? How often do you go [hoạt động]?|I go [hoạt động] [tần suất].
+How often do you go [swimming]?|Bạn đi bơi bao lâu một lần?|I go [swimming] [twice a week].|Tôi đi bơi hai lần một tuần.
+How often do you go [running]?|Bạn đi chạy bộ bao lâu một lần?|I go [running] [every day].|Tôi đi chạy bộ mỗi ngày.
+How often do you go [cycling]?|Bạn đi đạp xe bao lâu một lần?|I go [cycling] [once a week].|Tôi đi đạp xe một lần một tuần.
+How often do you go [skiing]?|Bạn đi trượt tuyết bao lâu một lần?|I go [skiing] [once a year].|Tôi đi trượt tuyết một lần một năm.
+@ Giữ dáng
+A|You look great! How often do you go running?|Trông bạn khỏe quá! Bạn đi chạy bộ bao lâu một lần?
+B|I go running every day.|Tôi đi chạy bộ mỗi ngày.
+A|Wow! How often do you go swimming?|Ôi! Bạn đi bơi bao lâu một lần?
+B|I go swimming once a week.|Tôi đi bơi một lần một tuần.
+= Mức độ thích: + V-ing
+love|v|😍|rất thích|Mức cao nhất.
+like|v|🙂|thích|Âm k cuối phải nghe thấy.
+don't like|v|🙅|không thích|Âm t trong don't gần như câm.
+can't stand|v|😖|không chịu nổi|Mạnh hơn don't like rất nhiều.
+? Do you like [V-ing]?|I [mức độ thích] [V-ing].
+Do you like [swimming]?|Bạn có thích bơi không?|I [love] [swimming].|Tôi rất thích bơi.
+Do you like [cycling]?|Bạn có thích đạp xe không?|I [like] [cycling].|Tôi thích đạp xe.
+Do you like [running]?|Bạn có thích chạy bộ không?|I [don't like] [running].|Tôi không thích chạy bộ.
+Do you like [skiing]?|Bạn có thích trượt tuyết không?|I [can't stand] [skiing].|Tôi không chịu nổi trượt tuyết.
+@ Rủ đi bơi
+A|Do you like running?|Bạn có thích chạy bộ không?
+B|No. I can't stand running.|Không. Tôi không chịu nổi chạy bộ.
+A|Do you like swimming?|Bạn có thích bơi không?
+B|Yes! I love swimming.|Có! Tôi rất thích bơi.
+-- Tần suất
+every day|mỗi ngày
+once a week|một lần một tuần
+twice a week|hai lần một tuần
+three times a week|ba lần một tuần
+-- Môn và nơi tập
+golf|môn golf
+windsurfing|lướt ván buồm
+chess|cờ vua
+gym|phòng tập
+pool|bể bơi
+sports club|câu lạc bộ thể thao
+-- Cụm trong bài nghe
+work out|tập thể dục
+ride a bike|đạp xe
+energetic|tràn đầy năng lượng
+football fan|người mê bóng bầu dục
+not really|không hẳn
+Let's see.|Để xem nào.
+@@ Hẹn nhau cuối tuần
+A|Do you play tennis?|Bạn có chơi quần vợt không?
+B|No. I don't like playing tennis.|Không. Tôi không thích chơi quần vợt.
+A|Do you like cycling?|Bạn có thích đạp xe không?
+B|Yes! I love cycling.|Có! Tôi rất thích đạp xe.
+A|How often do you go cycling?|Bạn đi đạp xe bao lâu một lần?
+B|I go cycling twice a week. Come with me on Sunday!|Tôi đi đạp xe hai lần một tuần. Chủ nhật đi với tôi nhé!
+~~ Nhấn từ quan trọng|Nhấn từ mang nghĩa, lướt nhanh từ nhỏ như do, you, a.
+How often do you go swimming?|nhấn often, swimming
+I go swimming twice a week.|nhấn swimming, twice, week
+I can't stand running.|nhấn can't stand, running

@@ -1,0 +1,329 @@
+# 1|Introductions and Names|Giới thiệu và tên|👋🪪📧📱
+> Hỏi và nói tên, đánh vần tên; Hỏi email, số điện thoại; Sửa lại khi người khác nghe nhầm tên
+== Thông tin cá nhân
+name|n|🪪|tên|Có âm m cuối, nhớ ngậm môi.|My name is Linh.|Tôi tên là Linh.
+email address|n|📧|địa chỉ email|@ đọc là “at”, dấu chấm đọc là “dot”.|What's your email address?|Địa chỉ email của bạn là gì?
+phone number|n|📱|số điện thoại|Số 0 đọc là “oh” hoặc “zero”.|Can I have your phone number?|Cho tôi xin số điện thoại nhé?
+spell|v|🔤|đánh vần|Giữ lưỡi ở âm l cuối.|How do you spell your name?|Tên bạn đánh vần thế nào?
+== Nơi quen nhau
+university|n|🎓|trường đại học|Đọc là “you-ni…”, nên dùng a, không dùng an.|She goes to a big university.|Cô ấy học ở một trường đại học lớn.
+department|n|🏢|phòng ban|sales department: phòng kinh doanh.|I work in the sales department.|Tôi làm ở phòng kinh doanh.
+accounting|n|🧮|kế toán|accounting là nghề, accountant là người.|He works in accounting.|Anh ấy làm kế toán.
+semester|n|🗓️|học kỳ|Nhấn âm hai: se-MES-ter.|I have five classes this semester.|Kỳ này tôi học năm môn.
+== Việc cần làm
+register|v|📝|đăng ký|register for + khóa học.|I want to register for a yoga class.|Tôi muốn đăng ký một lớp yoga.
+reservation|n|🍽️|đặt chỗ trước|make a reservation: đặt chỗ.|I have a reservation for two.|Tôi có đặt bàn cho hai người.
+assignment|n|📚|bài tập được giao|Chữ g câm: a-SIGN-ment.|The assignment is due on Monday.|Bài tập phải nộp vào thứ Hai.
+forget|v|🤔|quên|forget, forgot, forgotten.|Sorry, I always forget names.|Xin lỗi, tôi hay quên tên lắm.
+-- Cụm hay gặp
+It's nice to meet you.|Rất vui được gặp bạn.
+give someone a call|gọi điện cho ai
+get together|gặp gỡ, tụ tập
+check in|làm thủ tục nhận phòng
+pretty good|khá ổn
+Wait a minute.|Đợi chút đã.
+by the way|nhân tiện
+weekend|cuối tuần
+** Hỏi tên, email, số điện thoại|What's your + name / email address / phone number?|Lịch sự hơn: May I have your name, please?
+What's your last name?|Họ của bạn là gì?
+May I have your email address, please?|Cho tôi xin địa chỉ email được không ạ?
+Could you spell that, please?|Bạn đánh vần giúp tôi nhé?
+** Sửa lại khi bị nghe nhầm|Actually, it's + thông tin đúng|Actually giúp câu sửa nghe nhẹ nhàng.
+Actually, it's Mai, not May.|Thật ra là Mai, không phải May.
+Actually, it's seven, not eleven.|Thật ra là số bảy, không phải mười một.
+Oh, sorry about that.|Ồ, xin lỗi bạn nhé.
+** Nói mình quen ai thế nào|I'm + tên. I + work / study + with …|Dùng khi gặp bạn của bạn bè.
+I'm Nam. I work with your sister.|Tôi là Nam. Tôi làm cùng chị gái bạn.
+We met at Hoa's party.|Mình gặp nhau ở tiệc của Hoa.
+Don't I know you from somewhere?|Hình như mình gặp nhau ở đâu rồi?
+@@ Gặp nhau ở lớp yoga
+A|Hi, I'm Trang. Is this your first class?|Chào bạn, mình là Trang. Đây là buổi đầu của bạn à?
+B|Yes, it is. My name's Ken.|Đúng rồi. Mình tên Ken.
+A|Nice to meet you, Ben.|Rất vui được gặp bạn, Ben.
+B|Actually, it's Ken, with a K.|Thật ra là Ken, chữ K nhé.
+A|Oh, sorry about that, Ken!|Ồ, xin lỗi Ken nhé!
+B|No problem. Nice to meet you too.|Không sao. Mình cũng rất vui được gặp bạn.
+~~ Nối âm|Phụ âm cuối nối thẳng sang nguyên âm đầu của từ sau.
+My name is Lan.|name is đọc liền: “nây-miz”
+I live in Hanoi.|live in đọc liền: “li-vin”
+Have a great time.|Have a đọc liền: “ha-və”
+
+# 2|Describing People|Miêu tả người|👩‍🦱🧔👓📏
+> Nói tuổi, chiều cao; Tả mái tóc và ngoại hình; Hỏi ai đó trông thế nào
+== Tuổi và chiều cao
+tall|adj|🦒|cao|tall dùng cho người, cây, tòa nhà.|My brother is very tall.|Anh trai tôi rất cao.
+short|adj|📏|thấp, ngắn|Vừa là thấp (người) vừa là ngắn (tóc).|She's short, but she runs fast.|Cô ấy thấp nhưng chạy nhanh.
+average|adj|⚖️|trung bình|about average: tầm trung bình.|He's about average height.|Anh ấy cao tầm trung bình.
+height|n|📐|chiều cao|Đọc “hait”, vần với right.|What's your height?|Bạn cao bao nhiêu?
+== Mái tóc
+straight|adj|💇|thẳng|gh câm, đọc giống “strate”.|I have long, straight hair.|Tôi có mái tóc dài và thẳng.
+curly|adj|👩‍🦱|xoăn|Nhấn CUR, cong lưỡi âm r.|Her hair is short and curly.|Tóc cô ấy ngắn và xoăn.
+blond|adj|👱|vàng (tóc)|Âm d cuối rất nhẹ.|The blond man is my teacher.|Người đàn ông tóc vàng là thầy tôi.
+shoulder-length|adj|💁|dài ngang vai|length có âm th cuối.|She has shoulder-length hair.|Cô ấy có mái tóc ngang vai.
+== Ngoại hình
+glasses|n|👓|kính mắt|Luôn số nhiều: wear glasses.|My dad wears glasses.|Bố tôi đeo kính.
+good-looking|adj|😎|ưa nhìn|Dùng được cho cả nam và nữ.|Your friend is really good-looking.|Bạn của cậu ưa nhìn thật.
+cute|adj|🥰|dễ thương|Đọc “kiut”, có âm t cuối.|Your baby is so cute!|Em bé nhà bạn dễ thương quá!
+cousin|n|👭|anh chị em họ|Đọc “CƠ-zn”, dùng cho cả nam và nữ.|My cousin is an actress.|Chị họ tôi là diễn viên.
+-- Tuổi và màu tóc
+teens|tuổi 13 đến 19
+in his twenties|ngoài hai mươi tuổi
+in her thirties|ngoài ba mươi tuổi
+almost 25|gần 25 tuổi
+look about 17|trông tầm 17 tuổi
+dark brown|nâu đậm
+light brown|nâu nhạt
+rock band|ban nhạc rock
+drive someone crazy|làm ai phát điên
+lost|bị lạc
+** Hỏi ngoại hình|What does he / she + look like?|Hỏi vẻ ngoài. Đừng nhầm với What does she like? (thích gì).
+What does your boss look like?|Sếp bạn trông thế nào?
+She's tall and she has long hair.|Chị ấy cao và tóc dài.
+He's good-looking, but he isn't tall.|Anh ấy ưa nhìn nhưng không cao.
+** Tả bằng be và have|be + tính từ · have / has + hair|Chiều cao, tuổi dùng be. Tóc dùng have.
+He has short, dark hair.|Anh ấy có mái tóc ngắn, sẫm màu.
+She's in her twenties.|Cô ấy ngoài hai mươi tuổi.
+He has curly brown hair.|Anh ấy có mái tóc nâu xoăn.
+** Hỏi tuổi và màu tóc|How old is …? · What color is … hair?|Với người lớn, hỏi tuổi thẳng có thể bất lịch sự.
+How old is your son?|Con trai bạn mấy tuổi?
+What color is her hair?|Tóc cô ấy màu gì?
+He looks about thirty.|Anh ấy trông tầm ba mươi.
+@@ Đón bạn ở sân bay
+A|Can you pick up my cousin at the airport?|Bạn đón em họ mình ở sân bay được không?
+B|Sure. What does she look like?|Được chứ. Em ấy trông thế nào?
+A|She's pretty tall, and she has short, curly hair.|Em ấy khá cao, tóc ngắn và xoăn.
+B|Does she wear glasses?|Em ấy có đeo kính không?
+A|Yes, she does. She's about nineteen.|Có. Em ấy tầm mười chín tuổi.
+B|Okay, I'll find her!|Được rồi, mình sẽ tìm ra!
+~~ Lên giọng, xuống giọng|Câu hỏi Yes/No lên giọng ở cuối, câu trả lời xuống giọng.
+Is he tall?|lên giọng ở tall
+Yes, he is.|xuống giọng ở is
+Does she wear glasses?|lên giọng ở glasses
+
+# 3|Clothes|Quần áo|👕👖👗🧣
+> Gọi tên quần áo, phụ kiện; Nói ai đang mặc gì; Nói đồ vừa, chật hay rộng
+== Đồ mặc
+shirt|n|👔|áo sơ mi|Cong lưỡi âm r, đừng đọc thành “short”.|He's wearing a white shirt.|Anh ấy đang mặc áo sơ mi trắng.
+jacket|n|🧥|áo khoác|Nhấn JACK, âm t cuối nhẹ.|Take a jacket. It's cold.|Mang áo khoác đi. Trời lạnh đấy.
+pants|n|👖|quần dài|Luôn số nhiều: these pants.|These pants are too long.|Cái quần này dài quá.
+dress|n|👗|váy liền|skirt là chân váy, dress là váy liền.|I love your new dress.|Mình thích váy mới của bạn lắm.
+skirt|n|💃|chân váy|Có đủ ba âm sk-ir-t.|She has a short black skirt.|Cô ấy có chân váy đen ngắn.
+suit|n|🤵|bộ com lê|Đọc “sut” dài, chữ i câm.|He wears a suit to work.|Anh ấy mặc com lê đi làm.
+== Phụ kiện
+sneakers|n|👟|giày thể thao|Số nhiều, s cuối đọc /z/.|My sneakers are dirty.|Giày thể thao của tôi bẩn rồi.
+sandals|n|👡|dép quai, xăng đan|Nhấn SAN.|I wear sandals in summer.|Mùa hè tôi đi xăng đan.
+scarf|n|🧣|khăn quàng|Số nhiều: scarves.|This scarf is really warm.|Cái khăn này ấm thật.
+necklace|n|📿|vòng cổ|Đọc “NECK-ləs”, không đọc “lace”.|That's a beautiful necklace.|Vòng cổ đẹp quá.
+== Vừa hay không
+tight|adj|🤏|chật|Trái nghĩa: loose (rộng).|These jeans are too tight.|Cái quần bò này chật quá.
+comfortable|adj|😌|thoải mái|Chỉ đọc 3 âm: COMF-tər-bl.|These shoes are comfortable.|Đôi giày này đi thoải mái.
+-- Từ thêm
+blouse|áo kiểu nữ
+hat|mũ
+jeans|quần bò
+shorts|quần soóc
+T-shirt|áo phông
+tie|cà vạt
+windbreaker|áo gió
+shoulder bag|túi đeo vai
+earrings|khuyên tai
+ring|nhẫn
+try on|mặc thử
+fit|vừa người
+muscles|cơ bắp
+** Đang mặc gì|be + wearing + quần áo|wear: đang mặc trên người. put on: hành động mặc vào.
+What are you wearing tonight?|Tối nay bạn mặc gì?
+She's wearing jeans and a T-shirt.|Cô ấy đang mặc quần bò và áo phông.
+He isn't wearing a tie.|Anh ấy không đeo cà vạt.
+** Chê không vừa|too + tính từ|too là “quá” theo nghĩa không ổn. Khen thì dùng so hoặc really.
+It's too big for me.|Nó rộng quá so với tôi.
+These shoes are too small.|Đôi giày này chật quá.
+This jacket doesn't fit.|Áo khoác này không vừa.
+** Xin thử đồ|Can I + try on + đồ?|Với it, them thì chen vào giữa: try it on, try them on.
+Can I try on this jacket?|Tôi thử áo khoác này được không?
+Do you want to try it on?|Bạn muốn mặc thử không?
+Try them on. They look great.|Thử đi. Trông đẹp lắm.
+@@ Chọn đồ đi tiệc
+A|How do I look?|Trông mình thế nào?
+B|I like the shirt, but the pants are too long.|Mình thích áo, nhưng quần dài quá.
+A|Should I wear the black jeans?|Hay mình mặc quần bò đen?
+B|Yes, and your white sneakers.|Ừ, với đôi giày thể thao trắng.
+A|Do I need a jacket?|Mình có cần áo khoác không?
+B|Take one. It's cold outside.|Mang theo đi. Ngoài trời lạnh.
+~~ Đuôi s số nhiều|Sau âm vô thanh đọc /s/, sau âm hữu thanh đọc /z/, sau s, sh, ch, x đọc /ɪz/.
+hats|/s/
+rings|/z/
+dresses|/ɪz/
+boots|/s/
+shoes|/z/
+watches|/ɪz/
+
+# 4|Routines|Thói quen hằng ngày|⏰🌅🌙🚇
+> Hỏi và nói giờ; Kể việc làm hằng ngày; Nói mình là người dậy sớm hay thức khuya
+== Một ngày
+get up|v|⏰|thức dậy, ra khỏi giường|Nối âm: “ge-tup”.|I get up at six thirty.|Tôi dậy lúc sáu rưỡi.
+fall asleep|v|😴|ngủ thiếp đi|Quá khứ: fell asleep.|I fall asleep very fast.|Tôi ngủ rất nhanh.
+stay up late|v|🦉|thức khuya|stay up: không đi ngủ.|Don't stay up late tonight.|Tối nay đừng thức khuya nhé.
+night shift|n|🌃|ca đêm|shift có cụm ft cuối.|My dad works the night shift.|Bố tôi làm ca đêm.
+== Đồ dùng, việc quen
+cereal|n|🥣|ngũ cốc ăn sáng|Đọc “SIA-ri-əl”.|I have cereal for breakfast.|Tôi ăn ngũ cốc buổi sáng.
+newspaper|n|📰|báo giấy|news + paper, nhấn NEWS.|He reads the newspaper every day.|Ngày nào ông ấy cũng đọc báo.
+subway|n|🚇|tàu điện ngầm|take the subway: đi tàu điện ngầm.|I take the subway to work.|Tôi đi làm bằng tàu điện ngầm.
+video games|n|🎮|trò chơi điện tử|play video games, không có the.|They play video games at night.|Buổi tối họ chơi điện tử.
+== Giữ liên lạc
+text|v|💬|nhắn tin|Quá khứ: texted.|Text me when you get home.|Về đến nhà nhắn mình nhé.
+chat|v|🗣️|trò chuyện|chat with + ai.|I chat with my friends online.|Tôi trò chuyện với bạn bè trên mạng.
+hang out|v|🍹|đi chơi, tụ tập|hang out with + ai.|We hang out on Saturdays.|Thứ Bảy chúng tôi đi chơi với nhau.
+it depends|phr|🤷|còn tùy|it depends on + điều gì.|It depends on the weather.|Còn tùy thời tiết.
+-- Nói giờ
+ten after ten|10 giờ 10
+twenty to two|2 giờ kém 20
+a quarter to eight|8 giờ kém 15
+a quarter after ten|10 giờ 15
+half past six|6 giờ 30
+noon|12 giờ trưa
+midnight|12 giờ đêm
+a morning person|người hợp buổi sáng
+a night person|người hợp buổi tối
+New Year|năm mới
+** Hỏi giờ|What time is it? · Do you have the time?|Do you have the time? là hỏi mấy giờ, không phải hỏi có rảnh không.
+Excuse me, do you have the time?|Xin lỗi, mấy giờ rồi ạ?
+It's a quarter to four.|Bốn giờ kém mười lăm.
+It's almost noon.|Gần mười hai giờ trưa rồi.
+** Hỏi giờ làm việc gì|What time do you + động từ?|Trả lời dùng at + giờ.
+What time do you get up?|Bạn dậy lúc mấy giờ?
+I usually get up at seven.|Tôi thường dậy lúc bảy giờ.
+She goes to bed around eleven.|Cô ấy đi ngủ khoảng mười một giờ.
+** Nói mức độ thường xuyên|always · usually · sometimes · never + động từ|Đứng trước động từ thường, sau be.
+I always have coffee in the morning.|Sáng nào tôi cũng uống cà phê.
+He never stays up late.|Anh ấy không bao giờ thức khuya.
+I'm usually home by six.|Tôi thường về nhà trước sáu giờ.
+@@ Người buổi sáng, người buổi tối
+A|What time do you get up?|Bạn dậy lúc mấy giờ?
+B|Around five thirty. I'm a morning person.|Khoảng năm rưỡi. Mình hợp buổi sáng.
+A|Wow! I usually go to bed at two.|Ôi! Mình thường hai giờ mới ngủ.
+B|Two? What do you do so late?|Hai giờ? Khuya thế bạn làm gì?
+A|I text my friends and play video games.|Mình nhắn tin với bạn và chơi điện tử.
+B|You're a real night person!|Bạn đúng là cú đêm!
+~~ Phân biệt -teen và -ty|-teen nhấn cuối và kéo dài, -ty nhấn đầu và đọc ngắn.
+thirteen|thir-TEEN, 13
+thirty|THIR-ty, 30
+fifteen|fif-TEEN, 15
+fifty|FIF-ty, 50
+eighteen|eigh-TEEN, 18
+eighty|EIGH-ty, 80
+
+# 5|Dates|Ngày tháng|📅🎂✈️🎄
+> Đọc ngày tháng và số thứ tự; Đặt và đổi lịch hẹn; Nói lịch đi, lịch về
+== Lịch hẹn
+appointment|n|📅|cuộc hẹn|Dùng với bác sĩ, khách hàng. Hẹn bạn bè thì nói plans.|I have an appointment at nine.|Tôi có hẹn lúc chín giờ.
+dental|adj|🦷|thuộc về răng|dental appointment: lịch khám răng.|I have a dental appointment today.|Hôm nay tôi có lịch khám răng.
+confirm|v|✅|xác nhận|Nhấn âm hai: con-FIRM.|I'd like to confirm my flight.|Tôi muốn xác nhận chuyến bay.
+free|adj|🆓|rảnh|Nghĩa khác: miễn phí.|Are you free on Friday?|Thứ Sáu bạn rảnh không?
+== Đi lại
+book|v|🎫|đặt (vé, phòng)|Nghĩa động từ, không phải quyển sách.|I need to book a flight.|Tôi cần đặt vé máy bay.
+arrive|v|🛬|đến nơi|arrive in + thành phố, arrive at + địa điểm nhỏ.|We arrive in Da Nang at noon.|Chúng tôi đến Đà Nẵng lúc trưa.
+leave|v|🛫|rời đi|Âm i dài. Ngắn lại sẽ thành live.|When do you leave?|Khi nào bạn đi?
+vacation|n|🏖️|kỳ nghỉ|on vacation: đang đi nghỉ.|My vacation starts next week.|Tuần sau kỳ nghỉ của tôi bắt đầu.
+== Học tập
+exam|n|✍️|kỳ thi|take an exam: đi thi.|I have two exams in June.|Tháng Sáu tôi có hai kỳ thi.
+study|v|📖|học bài|study for + kỳ thi.|I have to study tonight.|Tối nay tôi phải học bài.
+-- Số thứ tự và cụm
+first|thứ nhất
+second|thứ hai
+third|thứ ba
+fourth|thứ tư
+fifth|thứ năm
+tenth|thứ mười
+thirteenth|thứ mười ba
+thirty-first|thứ ba mươi mốt
+next month|tháng sau
+this month|tháng này
+in two months|hai tháng nữa
+Let me know.|Cho tôi biết nhé.
+leave from|khởi hành từ
+** Hỏi ngày|What's the date today? · When is …?|Mỹ viết tháng trước ngày: 8/3 là ngày 3 tháng 8.
+When is your birthday?|Sinh nhật bạn ngày nào?
+It's on March fifteenth.|Ngày mười lăm tháng Ba.
+What's the date today?|Hôm nay ngày bao nhiêu?
+** On, in, at|on + ngày · in + tháng · at + giờ|Nhỏ dùng at, vừa dùng on, lớn dùng in.
+The party is on May second.|Bữa tiệc vào ngày mùng hai tháng Năm.
+My exam is in October.|Kỳ thi của tôi vào tháng Mười.
+The flight leaves at eight.|Chuyến bay cất cánh lúc tám giờ.
+** Hẹn lịch|Are you free on …? · How about …?|How about dùng để gợi ý ngày khác.
+Are you free on the tenth?|Ngày mùng mười bạn rảnh không?
+Sorry, I'm busy that day.|Xin lỗi, hôm đó tôi bận.
+How about the next day?|Hôm sau thì sao?
+@@ Đổi lịch khám răng
+A|Good morning. How can I help you?|Chào buổi sáng. Tôi giúp gì được ạ?
+B|Hi. I have an appointment on the third, but I can't come.|Chào chị. Tôi có hẹn ngày mùng ba nhưng không đến được.
+A|No problem. Are you free on the thirteenth?|Không sao ạ. Ngày mười ba anh rảnh không?
+B|Yes. What time?|Có. Mấy giờ ạ?
+A|How about nine thirty?|Chín rưỡi được không ạ?
+B|Great. See you on the thirteenth!|Tốt quá. Hẹn gặp chị ngày mười ba!
+~~ Số thứ tự|Kết thúc bằng âm th /θ/: đặt lưỡi giữa hai răng, thổi nhẹ.
+fourth|thứ tư
+fifth|thứ năm, f + th
+sixth|thứ sáu, s + th
+twelfth|thứ mười hai
+thirtieth|thứ ba mươi: THIR-ti-əth
+
+# 6|Jobs|Nghề nghiệp|👩‍🍳👨‍⚕️👷‍♀️🚕
+> Gọi tên nghề; Hỏi và nói mình làm gì; Nói điều thích và không thích ở công việc
+== Nghề 1
+nurse|n|👩‍⚕️|y tá|Cong lưỡi âm r.|My mother is a nurse.|Mẹ tôi là y tá.
+chef|n|👨‍🍳|đầu bếp|ch đọc là /ʃ/ (sh), không phải “chép”.|The chef is from Italy.|Đầu bếp là người Ý.
+lawyer|n|⚖️|luật sư|Đọc “LOI-ər”.|She wants to be a lawyer.|Cô ấy muốn làm luật sư.
+architect|n|📐|kiến trúc sư|ch đọc là /k/: AR-ki-tect.|An architect designed this house.|Một kiến trúc sư đã thiết kế ngôi nhà này.
+== Nghề 2
+flight attendant|n|✈️|tiếp viên hàng không|Cabin crew là cả tổ bay.|Flight attendants travel a lot.|Tiếp viên hàng không đi lại nhiều.
+receptionist|n|🛎️|lễ tân|Nhấn re-CEP-tion-ist.|The receptionist is very friendly.|Cô lễ tân rất thân thiện.
+salesperson|n|🛍️|nhân viên bán hàng|Số nhiều: salespeople.|He's a good salesperson.|Anh ấy bán hàng giỏi.
+electrician|n|💡|thợ điện|Nhấn TRI: elec-TRI-cian.|We need an electrician today.|Hôm nay chúng tôi cần thợ điện.
+== Nói về công việc
+boss|n|👔|sếp|Dùng cho cả nam và nữ.|My boss is really nice.|Sếp tôi rất tốt.
+uniform|n|🥋|đồng phục|Đọc “you-ni…”: a uniform.|I wear a uniform at work.|Tôi mặc đồng phục khi đi làm.
+tiring|adj|🥱|gây mệt|Việc thì tiring, người thì tired.|My job is fun but tiring.|Việc của tôi vui nhưng mệt.
+well-paid|adj|💰|lương cao|Trái nghĩa: low-paid.|It's a well-paid job.|Đó là công việc lương cao.
+-- Từ thêm
+businessperson|người kinh doanh
+construction worker|công nhân xây dựng
+taxi driver|tài xế taxi
+office worker|nhân viên văn phòng
+actor|diễn viên
+musician|nhạc công
+police officer|cảnh sát
+long hours|làm nhiều giờ
+be on your feet|phải đứng suốt
+be sick of something|chán ngấy điều gì
+find a job|tìm được việc
+tips|tiền boa
+distance|quãng đường
+graduate|tốt nghiệp
+perfect|hoàn hảo
+bookstore|hiệu sách
+** Hỏi nghề|What do you do?|Không cần nói for a living. Đừng hỏi What's your job? với người mới gặp.
+What do you do?|Bạn làm nghề gì?
+I'm a nurse. I work at a hospital.|Tôi là y tá. Tôi làm ở bệnh viện.
+My sister works for a bank.|Chị tôi làm cho ngân hàng.
+** Còn làm không|still · not … anymore|still đứng trước động từ, anymore đứng cuối câu phủ định.
+Do you still work at the bank?|Bạn còn làm ở ngân hàng không?
+No, I don't work there anymore.|Không, tôi không làm ở đó nữa.
+I just started a new job.|Tôi vừa bắt đầu công việc mới.
+** Thích và không thích|I like + việc, but I don't like + việc|Sau like có thể dùng động từ thêm ing.
+I like helping people.|Tôi thích giúp người khác.
+I don't like working at night.|Tôi không thích làm ban đêm.
+The pay is good, but the hours are long.|Lương tốt nhưng làm nhiều giờ.
+@@ Gặp lại bạn học cũ
+A|Hi, Minh! Are you still a taxi driver?|Chào Minh! Bạn vẫn lái taxi à?
+B|Not anymore. I'm a chef now.|Không còn nữa. Giờ mình là đầu bếp.
+A|Really? Do you like it?|Thật à? Bạn có thích không?
+B|I love cooking, but I'm on my feet all day.|Mình mê nấu ăn, nhưng phải đứng cả ngày.
+A|Sounds tiring!|Nghe mệt nhỉ!
+B|It is, but my boss is great.|Mệt thật, nhưng sếp mình rất tuyệt.
+~~ Trọng âm nghề nghiệp|Đuôi -er, -or không nhấn. Đuôi -cian nhấn ngay trước nó.
+doctor|DOC-tor
+actor|AC-tor
+musician|mu-SI-cian
+electrician|elec-TRI-cian
+police officer|po-LICE officer

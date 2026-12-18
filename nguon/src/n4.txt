@@ -1,0 +1,538 @@
+# 19|Shopping|Mua sắm|🛍️👔💳🎁
+> Hỏi mua đồ ở cửa hàng nào; Chọn chất liệu; Hỏi cách giặt
+= Mua gì, ở đâu
+grocery store|n|🛒|cửa hàng thực phẩm|Nhấn GRO.
+drugstore|n|💊|hiệu thuốc, tạp hóa|Người Anh nói chemist's.
+bookstore|n|📚|hiệu sách|library cho mượn, bookstore bán.
+jewelry store|n|💍|tiệm trang sức|jewelry đọc “JU-əl-ri”.
+? Where can I buy [đồ]?|You can buy [đồ] at the [cửa hàng].
+Where can I buy [vegetables]?|Tôi mua rau ở đâu được?|You can buy [vegetables] at the [grocery store].|Bạn mua rau ở cửa hàng thực phẩm.
+Where can I buy [shampoo]?|Tôi mua dầu gội ở đâu được?|You can buy [shampoo] at the [drugstore].|Bạn mua dầu gội ở hiệu thuốc.
+Where can I buy [magazines]?|Tôi mua tạp chí ở đâu được?|You can buy [magazines] at the [bookstore].|Bạn mua tạp chí ở hiệu sách.
+Where can I buy [a necklace]?|Tôi mua vòng cổ ở đâu được?|You can buy [a necklace] at the [jewelry store].|Bạn mua vòng cổ ở tiệm trang sức.
+@ Mới chuyển đến
+A|Where can I buy vegetables?|Tôi mua rau ở đâu được?
+B|You can buy vegetables at the grocery store.|Bạn mua rau ở cửa hàng thực phẩm.
+A|Where can I buy shampoo?|Tôi mua dầu gội ở đâu được?
+B|You can buy shampoo at the drugstore.|Bạn mua dầu gội ở hiệu thuốc.
+= Chất liệu
+cotton|n|🧶|vải cotton|Người Mỹ nuốt âm t giữa.
+silk|n|🎀|lụa|Đủ âm l và k.
+linen|n|🌿|vải lanh|Nhấn LI.
+leather|n|👜|da|th rung /ð/.
+? Is this [chất liệu]?|Yes, it's one hundred percent [chất liệu].
+Is this [cotton]?|Cái này có phải cotton không?|Yes, it's one hundred percent [cotton].|Vâng, 100% cotton.
+Is this [silk]?|Cái này có phải lụa không?|Yes, it's one hundred percent [silk].|Vâng, 100% lụa.
+Is this [linen]?|Cái này có phải vải lanh không?|Yes, it's one hundred percent [linen].|Vâng, 100% vải lanh.
+Is this [leather]?|Cái này có phải da không?|Yes, it's one hundred percent [leather].|Vâng, 100% da.
+@ Khăn lụa
+A|This scarf is beautiful. Is this silk?|Khăn này đẹp quá. Có phải lụa không?
+B|Yes, it's one hundred percent silk.|Vâng, 100% lụa.
+A|Is this bag leather?|Cái túi này là da à?
+B|No, it's plastic.|Không, là nhựa.
+= Cách giặt
+machine wash|v|🌀|giặt máy|Nhấn machine: mə-SHEEN.
+hand wash|v|🧼|giặt tay|Âm d gần như câm.
+dry clean|v|👔|giặt khô|Mang ra tiệm giặt.
+iron|v|♨️|là, ủi|Đọc “AI-ərn”, chữ r không đọc trước o.
+? Can I [cách giặt] this shirt?|Yes, you can [cách giặt] it.
+Can I [machine wash] this shirt?|Áo này giặt máy được không?|Yes, you can [machine wash] it.|Được, bạn giặt máy được.
+Can I [hand wash] this shirt?|Áo này giặt tay được không?|Yes, you can [hand wash] it.|Được, bạn giặt tay được.
+Can I [dry clean] this shirt?|Áo này giặt khô được không?|Yes, you can [dry clean] it.|Được, bạn giặt khô được.
+Can I [iron] this shirt?|Áo này là được không?|Yes, you can [iron] it.|Được, bạn là được.
+@ Hỏi trước khi mua
+A|Can I machine wash this shirt?|Áo này giặt máy được không?
+B|No, but you can hand wash it.|Không, nhưng bạn giặt tay được.
+A|Can I iron this shirt?|Áo này là được không?
+B|Yes, you can iron it.|Được, bạn là được.
+-- Cửa hàng khác
+clothing store|cửa hàng quần áo
+stationery store|cửa hàng văn phòng phẩm
+sporting goods store|cửa hàng đồ thể thao
+-- Món đồ
+running shoes|giày chạy bộ
+envelopes|phong bì
+tie|cà vạt
+mystery|truyện trinh thám
+a pair of shoes|một đôi giày
+watch band|dây đồng hồ
+-- Tả quần áo
+fabric|chất vải
+blend|vải pha
+stripes|sọc kẻ
+short sleeves|tay ngắn
+pockets|túi áo, túi quần
+wide|rộng bề ngang
+narrow|hẹp
+-- Khi thanh toán
+customer|khách hàng
+salespeople|nhân viên bán hàng
+cash|tiền mặt
+Cash or credit?|Tiền mặt hay thẻ?
+ring something up|tính tiền
+just looking around|chỉ xem thôi
+-- Cụm khác
+look nice on you|hợp với bạn
+be crazy about|mê mẩn
+air mail|gửi đường hàng không
+regular mail|gửi thường
+fresh|tươi
+play a CD|mở đĩa CD
+@@ Mua quà cho mẹ
+A|Excuse me. Where can I buy a scarf?|Xin lỗi. Tôi mua khăn ở đâu được?
+B|You can buy a scarf here. How about this one?|Bạn mua khăn ở đây được. Cái này thì sao?
+A|It's beautiful. Is this silk?|Đẹp quá. Có phải lụa không?
+B|Yes, it's one hundred percent silk.|Vâng, 100% lụa.
+A|Can I machine wash it?|Giặt máy được không?
+B|No, but you can hand wash it.|Không, nhưng bạn giặt tay được.
+
+# 20|Describing Things|Miêu tả đồ vật|🎒👜🕶️🔑
+> Báo mất đồ; Tả chất liệu; Tả họa tiết
+= Đồ để quên: I left
+backpack|n|🎒|ba lô|Nhấn BACK.
+wallet|n|👛|ví|Nhấn WAL.
+passport|n|🛂|hộ chiếu|Nhấn PASS.
+suitcase|n|🧳|va li|suit đọc “sut”.
+? What did you lose?|I left my [đồ] on the bus.|leave, left: để quên. lose, lost: làm mất.
+What did you lose?|Bạn bị mất gì?|I left my [backpack] on the bus.|Tôi để quên ba lô trên xe buýt.
+What did you lose?|Bạn bị mất gì?|I left my [wallet] on the bus.|Tôi để quên ví trên xe buýt.
+What did you lose?|Bạn bị mất gì?|I left my [passport] on the bus.|Tôi để quên hộ chiếu trên xe buýt.
+What did you lose?|Bạn bị mất gì?|I left my [suitcase] on the bus.|Tôi để quên va li trên xe buýt.
+@ Ở quầy đồ thất lạc
+A|What did you lose?|Anh bị mất gì ạ?
+B|I left my suitcase on the bus.|Tôi để quên va li trên xe buýt.
+A|When did you lose it?|Anh để quên khi nào ạ?
+B|This morning.|Sáng nay.
+= Chất liệu: made of
+leather|n|🐂|da|th rung /ð/.
+plastic|n|🥤|nhựa|Nhấn PLAS.
+metal|n|🔩|kim loại|Nhấn ME.
+paper|n|📄|giấy|Nhấn PA.
+? Is it made of [chất liệu]?|Yes, it's made of [chất liệu].|made of: làm bằng.
+Is it made of [leather]?|Nó làm bằng da à?|Yes, it's made of [leather].|Vâng, nó làm bằng da.
+Is it made of [plastic]?|Nó làm bằng nhựa à?|Yes, it's made of [plastic].|Vâng, nó làm bằng nhựa.
+Is it made of [metal]?|Nó làm bằng kim loại à?|Yes, it's made of [metal].|Vâng, nó làm bằng kim loại.
+Is it made of [paper]?|Nó làm bằng giấy à?|Yes, it's made of [paper].|Vâng, nó làm bằng giấy.
+@ Cái túi nào
+A|Is your bag made of plastic?|Túi của anh làm bằng nhựa à?
+B|No, it's made of leather.|Không, nó làm bằng da.
+A|Is the handle made of metal?|Tay cầm làm bằng kim loại à?
+B|Yes, it's made of metal.|Vâng, nó làm bằng kim loại.
+= Họa tiết và màu
+striped|adj|🦓|kẻ sọc|Một âm: “straipt”.
+checked|adj|🏁|kẻ ca rô|Một âm: “chekt”.
+plain|adj|⬜|trơn một màu|Trái nghĩa: có họa tiết.
+colorful|adj|🌈|nhiều màu|Nhấn CO.
+? What does it look like?|It's a [họa tiết] bag.|Hỏi đồ vật trông thế nào.
+What does it look like?|Nó trông thế nào?|It's a [striped] bag.|Đó là cái túi kẻ sọc.
+What does it look like?|Nó trông thế nào?|It's a [checked] bag.|Đó là cái túi kẻ ca rô.
+What does it look like?|Nó trông thế nào?|It's a [plain] bag.|Đó là cái túi trơn một màu.
+What does it look like?|Nó trông thế nào?|It's a [colorful] bag.|Đó là cái túi nhiều màu.
+@ Tìm được túi
+A|What does it look like?|Nó trông thế nào ạ?
+B|It's a striped bag.|Đó là cái túi kẻ sọc.
+A|Is this your bag?|Đây có phải túi của anh không?
+B|Yes! Thank you so much.|Đúng rồi! Cảm ơn chị nhiều.
+-- Túi và bộ phận của túi
+briefcase|cặp tài liệu
+handbag|túi xách tay
+beach bag|túi đi biển
+strap|dây đeo
+handle|tay cầm
+wheels|bánh xe
+initials|chữ cái đầu của tên
+design|họa tiết
+case|hộp, bao
+-- Đồ hay quên
+keys|chìa khóa
+sunglasses|kính râm
+frames|gọng kính
+credit card|thẻ tín dụng
+pocket knife|dao bỏ túi
+rings|nhẫn
+letter|lá thư
+novel|tiểu thuyết
+business papers|giấy tờ công việc
+-- Nơi để quên
+lost and found|quầy đồ thất lạc
+coffee shop|quán cà phê
+newsstand|quầy báo
+subway|tàu điện ngầm
+aircraft|máy bay
+on board|trên máy bay, trên tàu
+-- Động từ và cụm
+get off the bus|xuống xe buýt
+pull out|rút ra
+travel abroad|đi nước ngoài
+drive, drove, driven|lái xe
+hurt|đau
+cheap-looking|trông rẻ tiền
+attractive|bắt mắt
+@@ Báo mất ba lô
+A|Hello. What did you lose?|Xin chào. Anh bị mất gì ạ?
+B|I left my backpack on the bus.|Tôi để quên ba lô trên xe buýt.
+A|What does it look like?|Nó trông thế nào ạ?
+B|It's a plain black backpack.|Đó là cái ba lô trơn màu đen.
+A|Is it made of leather?|Nó làm bằng da à?
+B|Yes, it's made of leather.|Vâng, nó làm bằng da.
+
+# 21|Directions|Chỉ đường|🗺️🚦🧭🌉
+> Hỏi đường; Chỉ đường từng bước; Tả vị trí của một nơi
+= Hỏi đường
+bank|n|🏦|ngân hàng|nk đọc /ŋk/.
+supermarket|n|🛒|siêu thị|Nhấn SU.
+gas station|n|⛽|trạm xăng|Người Anh nói petrol station.
+train station|n|🚉|ga tàu|station đọc “STAY-shn”.
+? How do I get to the [nơi]?|The [nơi]? Go straight for two blocks.|block: một dãy phố, đơn vị chỉ đường ở Mỹ.
+How do I get to the [bank]?|Đến ngân hàng đi thế nào?|The [bank]? Go straight for two blocks.|Ngân hàng à? Đi thẳng hai dãy phố.
+How do I get to the [supermarket]?|Đến siêu thị đi thế nào?|The [supermarket]? Go straight for two blocks.|Siêu thị à? Đi thẳng hai dãy phố.
+How do I get to the [gas station]?|Đến trạm xăng đi thế nào?|The [gas station]? Go straight for two blocks.|Trạm xăng à? Đi thẳng hai dãy phố.
+How do I get to the [train station]?|Đến ga tàu đi thế nào?|The [train station]? Go straight for two blocks.|Ga tàu à? Đi thẳng hai dãy phố.
+@ Khách du lịch
+A|Excuse me. How do I get to the bank?|Xin lỗi. Đến ngân hàng đi thế nào ạ?
+B|The bank? Go straight for two blocks.|Ngân hàng à? Đi thẳng hai dãy phố.
+A|Two blocks?|Hai dãy phố ạ?
+B|Yes. It's on the right.|Vâng. Nó ở bên phải.
+= Rẽ ở đâu
+corner|n|📍|góc đường|Nhấn COR.
+traffic light|n|🚦|đèn giao thông|Nói gọn: the light.
+intersection|n|🚧|ngã tư|Nhấn SEC: inter-SEC-tion.
+bridge|n|🌉|cây cầu|Âm cuối /dʒ/.
+? Do I turn left at the [mốc]?|Yes. Turn left at the [mốc].|Hỏi lại để chắc chắn. Rẽ phải: turn right.
+Do I turn left at the [corner]?|Tôi rẽ trái ở góc đường à?|Yes. Turn left at the [corner].|Vâng. Rẽ trái ở góc đường.
+Do I turn left at the [traffic light]?|Tôi rẽ trái ở đèn giao thông à?|Yes. Turn left at the [traffic light].|Vâng. Rẽ trái ở đèn giao thông.
+Do I turn left at the [intersection]?|Tôi rẽ trái ở ngã tư à?|Yes. Turn left at the [intersection].|Vâng. Rẽ trái ở ngã tư.
+Do I turn left at the [bridge]?|Tôi rẽ trái ở cây cầu à?|Yes. Turn left at the [bridge].|Vâng. Rẽ trái ở cây cầu.
+@ Hỏi lại cho chắc
+A|Go straight. Then turn left at the traffic light.|Đi thẳng. Rồi rẽ trái ở đèn giao thông.
+B|Do I turn left at the traffic light?|Tôi rẽ trái ở đèn giao thông à?
+A|Yes. Turn left at the traffic light.|Vâng. Rẽ trái ở đèn giao thông.
+B|Got it. Thank you!|Tôi nhớ rồi. Cảm ơn!
+= Vị trí của nơi đó
+next to|phr|↔️|bên cạnh|Âm t cuối của next gần như câm.
+across from|phr|🔛|đối diện|Nhấn CROSS.
+behind|phr|🔙|phía sau|Nhấn âm hai: be-HIND.
+in front of|phr|🔜|phía trước|front đọc “frunt”.
+? Is it [giới từ] the hotel?|Yes, it's [giới từ] the hotel.
+Is it [next to] the hotel?|Nó ở cạnh khách sạn à?|Yes, it's [next to] the hotel.|Vâng, nó ở cạnh khách sạn.
+Is it [across from] the hotel?|Nó đối diện khách sạn à?|Yes, it's [across from] the hotel.|Vâng, nó đối diện khách sạn.
+Is it [behind] the hotel?|Nó ở sau khách sạn à?|Yes, it's [behind] the hotel.|Vâng, nó ở sau khách sạn.
+Is it [in front of] the hotel?|Nó ở trước khách sạn à?|Yes, it's [in front of] the hotel.|Vâng, nó ở trước khách sạn.
+@ Tìm nhà hàng
+A|I can't find the restaurant. Is it behind the hotel?|Tôi không tìm thấy nhà hàng. Nó ở sau khách sạn à?
+B|No, it's across from the hotel.|Không, nó đối diện khách sạn.
+A|Is it next to the bank?|Nó ở cạnh ngân hàng à?
+B|Yes, it's next to the bank.|Vâng, nó ở cạnh ngân hàng.
+-- Đi và rẽ
+go straight|đi thẳng
+turn left|rẽ trái
+turn right|rẽ phải
+take a left|rẽ trái
+take a right|rẽ phải
+go through the park|đi xuyên qua công viên
+cross the street|băng qua đường
+go up the street|đi ngược lên phố
+go down the street|đi xuôi xuống phố
+come out of the subway|ra khỏi ga tàu điện
+-- Vị trí
+on the right|ở bên phải
+on the left|ở bên trái
+end of the block|cuối dãy phố
+on the corner of|ở góc phố
+-- Mốc trên đường
+block|dãy phố
+footbridge|cầu đi bộ
+river|con sông
+glass building|tòa nhà kính
+hotel|khách sạn
+-- Cụm khác
+my place|chỗ tôi ở
+pick up|đón, mua
+snacks|đồ ăn vặt
+tennis racket|vợt tennis
+@@ Đến nhà bạn
+A|How do I get to the train station?|Đến ga tàu đi thế nào?
+B|The train station? Go straight for three blocks.|Ga tàu à? Đi thẳng ba dãy phố.
+A|Do I turn left at the bridge?|Tôi rẽ trái ở cây cầu à?
+B|No. Turn left at the corner.|Không. Rẽ trái ở góc đường.
+A|Is it next to the hotel?|Nó ở cạnh khách sạn à?
+B|Yes, it's next to the hotel.|Vâng, nó ở cạnh khách sạn.
+~~ Nhắc lại để xác nhận|Nhắc lại thông tin và lên giọng ở cuối để hỏi lại cho chắc.
+Two blocks?|lên giọng, hỏi lại
+At the corner?|lên giọng, hỏi lại
+Next to the hotel?|lên giọng, hỏi lại
+
+# 22|People We Know|Tính cách|😄🤓😴🤝
+> Hỏi tính cách; Tả thói quen với always; Nói người mình thích chơi cùng
+= Tính cách tốt
+kind|adj|💝|tốt bụng|kind to + ai.
+funny|adj|😂|hài hước|fun: vui. funny: gây cười.
+generous|adj|🎁|hào phóng|Nhấn GEN.
+hardworking|adj|🐝|chăm chỉ|Không nói work hardly.
+? What's your friend like?|She's really [tính cách].|What's … like? hỏi tính cách. What does … look like? hỏi ngoại hình.
+What's your friend like?|Bạn của bạn là người thế nào?|She's really [kind].|Cô ấy rất tốt bụng.
+What's your friend like?|Bạn của bạn là người thế nào?|She's really [funny].|Cô ấy rất hài hước.
+What's your friend like?|Bạn của bạn là người thế nào?|She's really [generous].|Cô ấy rất hào phóng.
+What's your friend like?|Bạn của bạn là người thế nào?|She's really [hardworking].|Cô ấy rất chăm chỉ.
+@ Bạn cùng phòng
+A|What's your roommate like?|Bạn cùng phòng của bạn là người thế nào?
+B|She's really kind.|Cô ấy rất tốt bụng.
+A|Is she hardworking?|Cô ấy có chăm chỉ không?
+B|Yes, she's really hardworking.|Có, cô ấy rất chăm chỉ.
+= Nét tính khác nhau
+shy|adj|🙈|nhút nhát|Trái nghĩa: outgoing.
+quiet|adj|🤫|ít nói|Hai âm: KWAI-ət. Khác quite.
+serious|adj|🧐|nghiêm túc|Nhấn SE.
+lazy|adj|🦥|lười|z rung.
+? Is he [tính cách]?|Yes. He's a little [tính cách].|a little giúp câu nhận xét nhẹ hơn.
+Is he [shy]?|Anh ấy có nhút nhát không?|Yes. He's a little [shy].|Có. Anh ấy hơi nhút nhát.
+Is he [quiet]?|Anh ấy có ít nói không?|Yes. He's a little [quiet].|Có. Anh ấy hơi ít nói.
+Is he [serious]?|Anh ấy có nghiêm túc không?|Yes. He's a little [serious].|Có. Anh ấy hơi nghiêm túc.
+Is he [lazy]?|Anh ấy có lười không?|Yes. He's a little [lazy].|Có. Anh ấy hơi lười.
+@ Em trai bạn
+A|Is your brother quiet?|Em trai bạn có ít nói không?
+B|Yes. He's a little quiet.|Có. Em ấy hơi ít nói.
+A|Is he shy?|Em ấy có nhút nhát không?
+B|No, he's just serious.|Không, em ấy chỉ nghiêm túc thôi.
+= Thói quen: always + động từ thêm s
+tells jokes|v|🤣|kể chuyện cười|tell a joke, không nói say a joke.
+makes people laugh|v|😆|làm người khác cười|laugh: gh đọc là f.
+helps people|v|🤝|giúp người khác|Đủ cụm lps.
+smiles at everyone|v|😊|cười với mọi người|smile at + ai.
+? Why do you like her?|She always [thói quen].|Ngôi thứ ba số ít: động từ thêm s.
+Why do you like her?|Sao bạn quý cô ấy?|She always [tells jokes].|Cô ấy luôn kể chuyện cười.
+Why do you like her?|Sao bạn quý cô ấy?|She always [makes people laugh].|Cô ấy luôn làm người khác cười.
+Why do you like her?|Sao bạn quý cô ấy?|She always [helps people].|Cô ấy luôn giúp người khác.
+Why do you like her?|Sao bạn quý cô ấy?|She always [smiles at everyone].|Cô ấy luôn cười với mọi người.
+@ Cô giáo vui tính
+A|Why do you like your teacher?|Sao bạn quý cô giáo?
+B|She always tells jokes.|Cô luôn kể chuyện cười.
+A|My teacher is a little serious.|Cô giáo tôi hơi nghiêm túc.
+B|Come to my class!|Đến lớp tôi đi!
+-- Tính cách khác
+smart|thông minh
+easygoing|dễ tính
+friendly|thân thiện
+outgoing|hướng ngoại
+sociable|hòa đồng
+talkative|nói nhiều
+easy to talk to|dễ nói chuyện
+a little crazy at times|đôi lúc hơi điên
+-- Thói quen khác
+forget things|hay quên
+share|chia sẻ
+chew gum|nhai kẹo cao su
+talk to yourself|tự nói một mình
+make funny faces|làm mặt hề
+skip class|trốn học
+party|tiệc tùng
+be in a bad mood|đang bực mình
+-- Hợp và giống nhau
+get along|hòa hợp
+just like|giống hệt
+similar|giống nhau
+perfect for someone|rất hợp với ai
+kind of|hơi hơi
+-- Từ trong bài nghe
+top student|học sinh giỏi nhất
+life story|chuyện đời
+present|món quà
+expect something in return|mong được đáp lại
+@@ Giới thiệu bạn cho bạn
+A|You should meet my friend Linh.|Bạn nên gặp bạn tôi, Linh.
+B|What's she like?|Cô ấy là người thế nào?
+A|She's really funny. She always makes people laugh.|Cô ấy rất hài hước. Cô ấy luôn làm người khác cười.
+B|Is she shy?|Cô ấy có nhút nhát không?
+A|No, she's really friendly.|Không, cô ấy rất thân thiện.
+B|Great. I'm a little shy!|Hay quá. Tôi thì hơi nhút nhát!
+~~ Đuôi s của động từ|Sau âm vô thanh đọc /s/, sau âm hữu thanh đọc /z/, sau s, sh, ch, x đọc /ɪz/.
+helps|/s/
+laughs|/s/
+tells|/z/
+smiles|/z/
+watches|/ɪz/
+
+# 23|Places|Địa điểm|🏙️🏖️🗼🚠
+> Hỏi một thành phố thế nào; So sánh hai nơi; Gợi ý nơi nên đi
+= Tả thành phố
+modern|adj|🏙️|hiện đại|Nhấn MOD.
+crowded|adj|👥|đông đúc|Nhấn CROW.
+quiet|adj|🤫|yên tĩnh|Hai âm: KWAI-ət.
+beautiful|adj|🌸|đẹp|Nhấn BEAU.
+? What's your city like?|My city is very [tính từ].
+What's your city like?|Thành phố của bạn thế nào?|My city is very [modern].|Thành phố của tôi rất hiện đại.
+What's your city like?|Thành phố của bạn thế nào?|My city is very [crowded].|Thành phố của tôi rất đông đúc.
+What's your city like?|Thành phố của bạn thế nào?|My city is very [quiet].|Thành phố của tôi rất yên tĩnh.
+What's your city like?|Thành phố của bạn thế nào?|My city is very [beautiful].|Thành phố của tôi rất đẹp.
+@ Quê bạn ở đâu
+A|What's your city like?|Thành phố của bạn thế nào?
+B|My city is very modern. What's your city like?|Thành phố của tôi rất hiện đại. Còn thành phố của bạn?
+A|My city is very quiet.|Thành phố của tôi rất yên tĩnh.
+B|I'd like to visit it.|Tôi muốn đến thăm.
+= So sánh: er + than
+cleaner|adj|✨|sạch hơn|clean + er.
+safer|adj|🛡️|an toàn hơn|safe + r.
+bigger|adj|🐘|lớn hơn|big + g + er: thêm một chữ g.
+noisier|adj|📢|ồn ào hơn|noisy đổi y thành i + er.
+? Is your city [tính từ + er] than this one?|Yes. My city is [tính từ + er] than this one.|Tính từ dài dùng more: more beautiful than.
+Is your city [cleaner] than this one?|Thành phố bạn có sạch hơn ở đây không?|Yes. My city is [cleaner] than this one.|Có. Thành phố tôi sạch hơn ở đây.
+Is your city [safer] than this one?|Thành phố bạn có an toàn hơn ở đây không?|Yes. My city is [safer] than this one.|Có. Thành phố tôi an toàn hơn ở đây.
+Is your city [bigger] than this one?|Thành phố bạn có lớn hơn ở đây không?|Yes. My city is [bigger] than this one.|Có. Thành phố tôi lớn hơn ở đây.
+Is your city [noisier] than this one?|Thành phố bạn có ồn ào hơn ở đây không?|Yes. My city is [noisier] than this one.|Có. Thành phố tôi ồn ào hơn ở đây.
+@ Chọn nơi sống
+A|Is Hanoi bigger than Hue?|Hà Nội có lớn hơn Huế không?
+B|Yes. Hanoi is bigger than Hue.|Có. Hà Nội lớn hơn Huế.
+A|Is Hanoi noisier than Hue?|Hà Nội có ồn ào hơn Huế không?
+B|Yes. But the food is great!|Có. Nhưng đồ ăn thì tuyệt!
+= Nơi nên đi
+the beach|n|🏖️|bãi biển|Âm i dài.
+the museum|n|🏛️|bảo tàng|Nhấn SE: mu-SE-um.
+the night market|n|🏮|chợ đêm|Nhấn NIGHT.
+the opera house|n|🎭|nhà hát opera|opera đọc “AH-prə”.
+? What should I see?|You should see [nơi].|should + động từ nguyên mẫu, không có to.
+What should I see?|Tôi nên xem gì?|You should see [the beach].|Bạn nên ra bãi biển.
+What should I see?|Tôi nên xem gì?|You should see [the museum].|Bạn nên xem bảo tàng.
+What should I see?|Tôi nên xem gì?|You should see [the night market].|Bạn nên đi chợ đêm.
+What should I see?|Tôi nên xem gì?|You should see [the opera house].|Bạn nên xem nhà hát opera.
+@ Hỏi lễ tân
+A|I have one free day. What should I see?|Tôi có một ngày rảnh. Tôi nên xem gì?
+B|You should see the museum.|Chị nên xem bảo tàng.
+A|What should I see at night?|Buổi tối tôi nên xem gì?
+B|You should see the night market.|Chị nên đi chợ đêm.
+-- Khen một nơi
+romantic|lãng mạn
+lovely|đẹp, dễ thương
+scenic|cảnh đẹp
+safe|an toàn
+popular|được ưa chuộng
+relaxing|thư thái
+fantastic|tuyệt vời
+reasonable prices|giá hợp lý
+fresh air|không khí trong lành
+-- Chê một nơi
+noisy|ồn ào
+polluted|ô nhiễm
+dangerous|nguy hiểm
+ugly|xấu
+fast-moving|nhịp sống nhanh
+pay a fortune for something|trả cả gia tài cho thứ gì
+-- Cảnh và điểm đến
+harbor|bến cảng
+tower|tòa tháp
+cable car|cáp treo
+theater|nhà hát, rạp
+sea|biển
+Carnival|lễ hội hóa trang
+nightclubs|hộp đêm
+nightlife|đời sống về đêm
+-- Đi lại và đời sống
+tourist|khách du lịch
+climate|khí hậu
+government|chính phủ
+get around|đi lại trong thành phố
+subway system|hệ thống tàu điện ngầm
+transportation system|hệ thống giao thông
+for sure|chắc chắn rồi
+@@ Đi nghỉ ở đâu
+A|What's Da Nang like?|Đà Nẵng thế nào?
+B|It's very modern and beautiful.|Rất hiện đại và đẹp.
+A|Is Da Nang bigger than Hue?|Đà Nẵng có lớn hơn Huế không?
+B|Yes. Da Nang is bigger than Hue.|Có. Đà Nẵng lớn hơn Huế.
+A|What should I see?|Tôi nên xem gì?
+B|You should see the beach.|Bạn nên ra bãi biển.
+
+# 24|Health|Sức khỏe|🤕💊🩺🦵
+> Nói đau ở đâu; Nói bị bệnh gì; Khuyên người bị ốm
+= Đau ở đâu: hurts
+head|n|👤|đầu|ea đọc e: “hed”.
+back|n|🧍|lưng|Âm a bẹt /æ/.
+arm|n|💪|cánh tay|hand là bàn tay.
+leg|n|🦵|chân|foot là bàn chân.
+? What's the matter?|My [bộ phận] hurts.|Số nhiều thì bỏ s: My feet hurt.
+What's the matter?|Bạn bị sao thế?|My [head] hurts.|Tôi đau đầu.
+What's the matter?|Bạn bị sao thế?|My [back] hurts.|Tôi đau lưng.
+What's the matter?|Bạn bị sao thế?|My [arm] hurts.|Tôi đau cánh tay.
+What's the matter?|Bạn bị sao thế?|My [leg] hurts.|Tôi đau chân.
+@ Sau buổi đá bóng
+A|What's the matter?|Bạn bị sao thế?
+B|My leg hurts.|Tôi đau chân.
+A|Can you walk?|Bạn đi được không?
+B|Yes, but my back hurts, too.|Được, nhưng tôi đau cả lưng nữa.
+= Bị gì: have
+a headache|n|🤕|đau đầu|ache đọc “eik”.
+a stomachache|n|🤢|đau bụng|stomach: ch đọc /k/.
+a cold|n|🤧|cảm lạnh|Đủ cụm ld cuối.
+the flu|n|🤒|bệnh cúm|Dùng the, không dùng a.
+? Do you have [bệnh]?|Yes. I have [bệnh].
+Do you have [a headache]?|Bạn bị đau đầu à?|Yes. I have [a headache].|Ừ. Tôi bị đau đầu.
+Do you have [a stomachache]?|Bạn bị đau bụng à?|Yes. I have [a stomachache].|Ừ. Tôi bị đau bụng.
+Do you have [a cold]?|Bạn bị cảm lạnh à?|Yes. I have [a cold].|Ừ. Tôi bị cảm lạnh.
+Do you have [the flu]?|Bạn bị cúm à?|Yes. I have [the flu].|Ừ. Tôi bị cúm.
+@ Xin nghỉ làm
+A|You don't look well. Do you have a cold?|Trông bạn không khỏe. Bạn bị cảm lạnh à?
+B|No. I have the flu.|Không. Tôi bị cúm.
+A|Oh no! Go home and rest.|Ôi! Về nhà nghỉ đi.
+B|Thank you.|Cảm ơn.
+= Lời khuyên: should
+see a doctor|v|👩‍⚕️|đi khám bác sĩ|see hoặc go to the doctor.
+get some rest|v|🛌|nghỉ ngơi|rest có cụm st cuối.
+drink more water|v|💧|uống nhiều nước hơn|water: người Mỹ đọc “WAH-dər”.
+stay home|v|🏠|ở nhà|Không cần giới từ at.
+? I don't feel well. What should I do?|You should [lời khuyên].|should + động từ nguyên mẫu.
+I don't feel well. What should I do?|Tôi thấy không khỏe. Tôi nên làm gì?|You should [see a doctor].|Bạn nên đi khám.
+I don't feel well. What should I do?|Tôi thấy không khỏe. Tôi nên làm gì?|You should [get some rest].|Bạn nên nghỉ ngơi.
+I don't feel well. What should I do?|Tôi thấy không khỏe. Tôi nên làm gì?|You should [drink more water].|Bạn nên uống nhiều nước hơn.
+I don't feel well. What should I do?|Tôi thấy không khỏe. Tôi nên làm gì?|You should [stay home].|Bạn nên ở nhà.
+@ Gọi cho bạn
+A|I have a cold. What should I do?|Tôi bị cảm lạnh. Tôi nên làm gì?
+B|You should get some rest.|Bạn nên nghỉ ngơi.
+A|Should I see a doctor?|Tôi có nên đi khám không?
+B|Yes. You should see a doctor today.|Có. Hôm nay bạn nên đi khám.
+-- Bộ phận trên mặt
+eye|mắt
+ear|tai
+nose|mũi
+mouth|miệng
+teeth|răng
+-- Bộ phận cơ thể khác
+hand|bàn tay
+finger|ngón tay
+foot|bàn chân
+toe|ngón chân
+stomach|bụng, dạ dày
+ankle|mắt cá chân
+-- Bị thương
+hurt|đau, làm đau
+broken|bị gãy
+fall down|bị ngã
+cut yourself|bị đứt tay, chân
+deep cut|vết cắt sâu
+stitches|mũi khâu
+pull a muscle|căng cơ
+twist your ankle|trẹo mắt cá chân
+walk into something|đâm vào cái gì
+painful|đau đớn
+can hardly walk|gần như không đi nổi
+-- Thuốc và giấc ngủ
+pills|thuốc viên
+sleeping pills|thuốc ngủ
+vitamins|vitamin
+drugstore|hiệu thuốc
+fall asleep|ngủ thiếp đi
+have trouble sleeping|khó ngủ
+energy|năng lượng
+stressed out|căng thẳng
+-- Từ trong bài nghe
+splitting headache|đau đầu như búa bổ
+lately|gần đây
+make a difference|có tác dụng
+knife|con dao
+left-handed|thuận tay trái
+hiking|đi bộ đường dài
+@@ Thăm bạn ốm
+A|What's the matter?|Bạn bị sao thế?
+B|My head hurts.|Tôi đau đầu.
+A|Do you have the flu?|Bạn bị cúm à?
+B|No. I have a cold. What should I do?|Không. Tôi bị cảm lạnh. Tôi nên làm gì?
+A|You should drink more water and get some rest.|Bạn nên uống nhiều nước hơn và nghỉ ngơi.
+B|Thanks. I feel better already.|Cảm ơn. Tôi thấy đỡ rồi.
